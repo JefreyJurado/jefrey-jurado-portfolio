@@ -100,7 +100,7 @@ const filters = Object.entries(groups)
     z-index: 5;
     margin: 0 0 24px;
     padding: 10px 0;
-    background: rgba(242, 242, 242, 0.92);
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
   }
@@ -135,7 +135,7 @@ const filters = Object.entries(groups)
     padding: 9px 16px;
     border: 1px solid var(--line);
     border-radius: 999px;
-    background: #ffffff;
+    background: var(--surface);
     color: var(--ink);
     font: inherit;
     font-size: 15px;
@@ -148,25 +148,25 @@ const filters = Object.entries(groups)
     min-width: 22px;
     padding: 1px 7px;
     border-radius: 999px;
-    background: var(--light);
+    background: var(--bg);
     font-size: 12px;
     text-align: center;
     color: var(--muted);
   }
 
   .filter:hover {
-    border-color: var(--brand);
+    border-color: var(--brand-text);
   }
 
   .filter[aria-pressed='true'] {
     background: var(--ink);
     border-color: var(--ink);
-    color: var(--light);
+    color: var(--bg);
   }
 
   .filter[aria-pressed='true'] span {
-    background: rgba(242, 242, 242, 0.2);
-    color: var(--light);
+    background: color-mix(in srgb, var(--bg) 22%, transparent);
+    color: var(--bg);
   }
 
   /* The focus ring would be clipped by the scrolling row, so draw it inside the chip */

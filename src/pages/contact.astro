@@ -115,7 +115,7 @@ import { site } from '../data/site';
     gap: clamp(24px, 4vw, 56px);
     margin-top: clamp(28px, 4vw, 44px);
     padding: clamp(24px, 3.5vw, 44px);
-    background: #ffffff;
+    background: var(--surface);
     border-radius: 22px;
     color: var(--ink);
   }
@@ -150,9 +150,9 @@ import { site } from '../data/site';
     width: 100%;
     padding: 13px 15px;
     /* Field edges at 3.4:1 on white (WCAG 1.4.11) */
-    border: 1px solid var(--grey);
+    border: 1px solid var(--field);
     border-radius: 12px;
-    background: #ffffff;
+    background: var(--surface);
     color: var(--ink);
     font: inherit;
     font-size: 16px;
@@ -167,8 +167,8 @@ import { site } from '../data/site';
   input:focus,
   textarea:focus {
     outline: none;
-    border-color: var(--brand);
-    box-shadow: 0 0 0 2px var(--brand);
+    border-color: var(--brand-text);
+    box-shadow: 0 0 0 2px var(--brand-text);
   }
 
   .form__trap {
@@ -188,8 +188,8 @@ import { site } from '../data/site';
     padding: 13px 24px;
     border: 0;
     border-radius: 999px;
-    background: var(--brand);
-    color: var(--light);
+    background: var(--btn-bg);
+    color: var(--on-btn);
     font: inherit;
     font-size: 15px;
     font-weight: 500;
@@ -198,7 +198,7 @@ import { site } from '../data/site';
   }
 
   .form__send:hover {
-    background: var(--brand-2);
+    background: var(--btn-bg-hover);
   }
 
   .form__send:disabled {
@@ -241,7 +241,7 @@ import { site } from '../data/site';
     font-size: clamp(18px, 1.8vw, 22px);
     font-weight: 600;
     letter-spacing: -0.02em;
-    color: var(--brand);
+    color: var(--brand-text);
     overflow-wrap: anywhere;
   }
 
@@ -261,8 +261,8 @@ import { site } from '../data/site';
   }
 
   .direct__links a:hover {
-    border-color: var(--brand);
-    color: var(--brand);
+    border-color: var(--brand-text);
+    color: var(--brand-text);
   }
 
   @media (max-width: 860px) {

@@ -83,7 +83,7 @@ const sizes = {
     aspect-ratio: 4 / 3;
     padding: clamp(24px, 7%, 64px);
     position: relative;
-    background: var(--tint);
+    background: color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface));
     border-radius: 20px;
     overflow: hidden;
     transition: background 0.3s;
@@ -97,8 +97,8 @@ const sizes = {
     bottom: 16px;
     padding: 9px 16px;
     border-radius: 999px;
-    background: var(--brand);
-    color: var(--light);
+    background: var(--btn-bg);
+    color: var(--on-btn);
     font-size: 14px;
     font-weight: 500;
     opacity: 0;
@@ -126,7 +126,7 @@ const sizes = {
   }
 
   .card:hover .card__well {
-    background: color-mix(in srgb, var(--tint) 93%, #000);
+    background: color-mix(in srgb, color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface)) 93%, #000);
   }
 
   .card__well img {
@@ -168,7 +168,7 @@ const sizes = {
   }
 
   .card:hover h3 {
-    color: var(--brand);
+    color: var(--brand-text);
   }
 
   @media (max-width: 760px) {

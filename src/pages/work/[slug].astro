@@ -277,7 +277,7 @@ const lead = project.images.slice(0, 3);
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--brand);
+    color: var(--brand-text);
   }
 
   .head__row {
@@ -315,7 +315,7 @@ const lead = project.images.slice(0, 3);
     gap: clamp(16px, 3%, 40px);
     margin: 0;
     padding: clamp(24px, 5%, 72px) clamp(20px, 6%, 96px);
-    background: var(--tint);
+    background: color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface));
     border-radius: 24px;
   }
 
@@ -418,7 +418,7 @@ const lead = project.images.slice(0, 3);
     font-weight: 600;
     letter-spacing: -0.04em;
     line-height: 1;
-    color: var(--brand);
+    color: var(--brand-text);
   }
 
   .case__stats dt {
@@ -472,7 +472,7 @@ const lead = project.images.slice(0, 3);
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: var(--brand);
+    background: var(--brand-text);
   }
 
   @media (max-width: 760px) {
@@ -542,13 +542,13 @@ const lead = project.images.slice(0, 3);
     padding: 10%;
     border: 0;
     border-radius: 20px;
-    background: var(--tint);
+    background: color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface));
     cursor: zoom-in;
     transition: background 0.3s, transform 0.3s;
   }
 
   .tile:hover {
-    background: color-mix(in srgb, var(--tint) 93%, #000);
+    background: color-mix(in srgb, color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface)) 93%, #000);
     transform: translateY(-3px);
   }
 
@@ -569,7 +569,7 @@ const lead = project.images.slice(0, 3);
 
   .tile__caption span {
     font-variant-numeric: tabular-nums;
-    color: var(--brand);
+    color: var(--brand-text);
   }
 
   /* Previous / next project cards */
@@ -585,7 +585,7 @@ const lead = project.images.slice(0, 3);
     align-items: center;
     gap: 18px;
     padding: 16px;
-    background: #ffffff;
+    background: var(--surface);
     border-radius: 22px;
     box-shadow: 0 20px 50px -36px rgba(13, 13, 13, 0.4);
     transition: transform 0.25s, box-shadow 0.25s;
@@ -609,7 +609,7 @@ const lead = project.images.slice(0, 3);
     height: 88px;
     padding: 10px;
     border-radius: 14px;
-    background: var(--tint);
+    background: color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface));
   }
 
   .pager__thumb img {
@@ -633,7 +633,7 @@ const lead = project.images.slice(0, 3);
   }
 
   .pager__card:hover .pager__title {
-    color: var(--brand);
+    color: var(--brand-text);
   }
 
   @media (max-width: 640px) {

@@ -47,6 +47,15 @@ const person = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      // Theme before first paint (no flash): the visitor's saved choice, else the device setting.
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta property="og:title" content={pageTitle} />
@@ -79,9 +88,16 @@ const person = {
         <nav aria-label="Main">
           <a href="/work/" aria-current={path.startsWith('/work') ? 'page' : undefined}>Work</a>
           <a href="/#about">About</a>
-          <a href={site.resume} target="_blank">Résumé</a>
+          <a href={site.resume} target="_blank" class="nav__resume">Résumé</a>
           <a href="/contact/" aria-current={path.startsWith('/contact') ? 'page' : undefined}>Contact</a>
         </nav>
+        <button type="button" class="theme" data-theme-toggle aria-label="Dark mode" aria-pressed="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+            ><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path
+              d="M12 3.5a8.5 8.5 0 0 1 0 17z"
+              fill="currentColor"></path></svg
+          >
+        </button>
       </div>
     </header>
 
@@ -137,6 +153,31 @@ const person = {
     </div>
 
     <script>
+      // Light / dark switch: remembered on this device; the head script applies it before paint.
+      const root = document.documentElement;
+      const themeBtn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]')!;
+      const syncTheme = () => themeBtn.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+      syncTheme();
+      themeBtn.addEventListener('click', () => {
+        root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        try {
+          localStorage.setItem('theme', root.dataset.theme);
+        } catch {
+          // Private mode can block storage; the switch still works for this page.
+        }
+        syncTheme();
+      });
+
+      // Halftone background, loaded after the page so it never delays the first paint.
+      const startBackground = () =>
+        setTimeout(() => {
+          const go = () => import('../scripts/halftone').then((m) => m.mountHalftone());
+          if ('requestIdleCallback' in window) requestIdleCallback(go);
+          else go();
+        }, 2000);
+      if (document.readyState === 'complete') startBackground();
+      else addEventListener('load', startBackground, { once: true });
+
       const toast = document.querySelector<HTMLElement>('.mailtoast');
       let hideTimer: number | undefined;
 
@@ -170,7 +211,7 @@ const person = {
     position: sticky;
     top: 0;
     z-index: 10;
-    background: rgba(242, 242, 242, 0.92);
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
   }
@@ -184,6 +225,7 @@ const person = {
   }
 
   .top__name {
+    margin-right: auto;
     font-weight: 600;
     letter-spacing: -0.01em;
     white-space: nowrap;
@@ -193,6 +235,25 @@ const person = {
     display: flex;
     gap: clamp(16px, 3vw, 32px);
     font-size: 15px;
+  }
+
+  .theme {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    margin-left: -8px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .theme:hover {
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
   }
 
   nav a {
@@ -217,6 +278,26 @@ const person = {
     nav {
       gap: 12px;
       font-size: 14px;
+    }
+  }
+
+  /* The narrowest phones: the résumé stays one tap away in the hero and footer, so the theme switch fits */
+  @media (max-width: 400px) {
+    .nav__resume {
+      display: none;
+    }
+  }
+
+  @media (max-width: 340px) {
+    .top__inner,
+    nav {
+      gap: 8px;
+    }
+    nav {
+      font-size: 13px;
+    }
+    .theme {
+      margin-left: -4px;
     }
   }
 
@@ -280,7 +361,7 @@ const person = {
     padding: 22px 64px 22px 24px;
     background: var(--light);
     border-radius: 18px;
-    color: var(--ink);
+    color: var(--black);
     transition: transform 0.2s, box-shadow 0.2s;
   }
 
@@ -293,7 +374,7 @@ const person = {
     font-size: 13px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--muted);
+    color: #6e6e6e;
   }
 
   .contact__address {
@@ -371,6 +452,8 @@ const person = {
     border-radius: 18px;
     background: var(--black);
     color: var(--light);
+    /* The edge keeps the toast distinct on the dark theme too */
+    border: 1px solid rgba(242, 242, 242, 0.16);
     box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.5);
     transform: translateX(-50%);
     animation: toast-in 0.25s ease-out;

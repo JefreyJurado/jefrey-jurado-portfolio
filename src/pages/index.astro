@@ -1,5 +1,7 @@
 ---
+import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import me from '../assets/me.jpg';
 import WorkGrid from '../components/WorkGrid.astro';
 import { site } from '../data/site';
 import { projects } from '../data/projects';
@@ -35,6 +37,7 @@ const strengths = [
     <section class="hero">
       <h1>Graphic designer &amp; layout artist <span class="accent">for print, packaging and social.</span></h1>
       <div class="hero__side">
+        <Picture src={me} alt={`${site.name}`} formats={['avif', 'webp']} width={72} height={72} densities={[1, 2]} class="avatar" fetchpriority="low" />
         <p class="hero__lead">
           12+ years designing newspapers, magazines, packaging and social media content. Based in {site.location}.
         </p>
@@ -60,6 +63,7 @@ const strengths = [
 
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="about__head">
+        <Picture src={me} alt="" formats={['avif', 'webp']} width={120} height={120} densities={[1, 2]} class="avatar avatar--about" loading="lazy" />
         <h2 id="about-title">I make dense content clear, and I get it to the press on time.</h2>
       </div>
       <div class="about__body">
@@ -115,7 +119,25 @@ const strengths = [
   }
 
   .accent {
-    color: var(--brand);
+    color: var(--brand-text);
+  }
+
+  /* Owner photo: a round crop with a thin navy ring */
+  .avatar {
+    display: block;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 28%;
+    box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--brand-text);
+  }
+
+  .avatar--about {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 24px;
   }
 
   .hero__lead {
@@ -177,7 +199,7 @@ const strengths = [
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: var(--brand);
+    background: var(--brand-text);
   }
 
   @media (max-width: 900px) {
@@ -211,7 +233,7 @@ const strengths = [
     gap: clamp(24px, 4vw, 64px);
     margin-top: clamp(64px, 8vw, 112px);
     padding: clamp(28px, 4.5vw, 64px);
-    background: #ffffff;
+    background: var(--surface);
     border-radius: 24px;
   }
 
@@ -249,7 +271,7 @@ const strengths = [
 
   .strengths li {
     padding: 22px;
-    background: var(--light);
+    background: var(--bg);
     border-radius: 18px;
   }
 
@@ -261,8 +283,8 @@ const strengths = [
     margin-bottom: 16px;
     border: 1px solid var(--line);
     border-radius: 12px;
-    background: #ffffff;
-    color: var(--brand);
+    background: var(--surface);
+    color: var(--brand-text);
   }
 
   .strengths__icon svg {

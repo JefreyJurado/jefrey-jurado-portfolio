@@ -14,19 +14,46 @@
   --grey: #8c8c8c;
   --black: #0d0d0d;
 
+  /* Theme tokens (light). --brand and --light stay fixed: they are the navy panels and the text on them. */
+  color-scheme: light;
   --bg: var(--light);
-  --well: #e6e6e6;
-  --well-hover: #dcdcdc;
+  --surface: #ffffff;
   --ink: var(--black);
   /* The palette grey, darkened slightly so small text stays readable on the light background */
   --muted: #6e6e6e;
   --line: #d6d6d6;
-  --accent: var(--brand);
+  /* Field edges: 3.4:1 on the surface (WCAG 1.4.11) */
+  --field: var(--grey);
+  /* Navy as text, numbers and links; solid buttons */
+  --brand-text: var(--brand);
+  --btn-bg: var(--brand);
+  --btn-bg-hover: var(--brand-2);
+  --on-btn: var(--light);
+  --accent: var(--brand-text);
+  /* How strongly a project's sampled tint shows behind its pieces */
+  --tint-mix: 100%;
 
   --font: 'Schibsted Grotesk Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --gutter: clamp(20px, 4vw, 56px);
   --max: 1440px;
+}
+
+/* Dark theme: near-black page, the navy accents lifted to a light blue so text and the focus ring keep AA contrast.
+   Set on <html> before first paint (see Base.astro). */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f1115;
+  --surface: #181b21;
+  --ink: #ededed;
+  --muted: #a6a6a6;
+  --line: #2c3038;
+  --field: #7c828c;
+  --brand-text: #a8c2f0;
+  --btn-bg: #a8c2f0;
+  --btn-bg-hover: #c4d6f6;
+  --on-btn: #0b1a33;
+  --tint-mix: 22%;
 }
 
 *,
@@ -78,15 +105,15 @@ p {
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--light);
+  background: var(--btn-bg);
+  color: var(--on-btn);
 }
 
 :focus-visible {
   /* Two-tone ring: the navy outline shows on light backgrounds, the light halo on navy ones (WCAG 2.4.7, 1.4.11). */
   outline: 2px solid var(--accent);
   outline-offset: 3px;
-  box-shadow: 0 0 0 5px var(--light);
+  box-shadow: 0 0 0 5px var(--bg);
 }
 
 .wrap {
@@ -127,14 +154,35 @@ p {
 
 .btn:hover,
 .btn--solid {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--light);
+  background: var(--btn-bg);
+  border-color: var(--btn-bg);
+  color: var(--on-btn);
 }
 
 .btn--solid:hover {
-  background: var(--brand-2);
-  border-color: var(--brand-2);
+  background: var(--btn-bg-hover);
+  border-color: var(--btn-bg-hover);
+}
+
+/* A project's sampled pastel, toned down on the dark theme so the work, not the plate, stands out */
+.tinted {
+  background: color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface));
+}
+
+/* Halftone background (src/scripts/halftone.ts): fixed behind everything, faded in once drawn */
+.halftone {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+.halftone.in {
+  opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {
