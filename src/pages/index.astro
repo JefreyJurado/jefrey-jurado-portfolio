@@ -209,8 +209,22 @@ const strengths = [
     }
   }
 
-  /* Phones: the three facts stay on one row so the work starts sooner */
+  /* Phones: the photo sits beside the intro line, and the three facts stay on one row, so the work starts sooner */
   @media (max-width: 560px) {
+    .hero__side {
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr);
+      align-items: center;
+      gap: 0 14px;
+    }
+    .hero__side :global(.avatar) {
+      width: 56px;
+      height: 56px;
+      margin: 0;
+    }
+    .hero__actions {
+      grid-column: 1 / -1;
+    }
     .facts {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));

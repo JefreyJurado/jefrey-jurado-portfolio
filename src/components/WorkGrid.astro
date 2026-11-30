@@ -16,6 +16,8 @@ const filters = Object.entries(groups)
   .filter((f) => f.count > 0);
 ---
 
+<!-- One wrapper, so the sticky filter bar stops at the end of the grid instead of riding over the rest of the page -->
+<div class="workgrid">
 <div class="bar">
   <div class="filters" role="group" aria-label="Filter projects">
     <button type="button" class="filter" data-filter="all" aria-pressed="true">
@@ -60,6 +62,7 @@ const filters = Object.entries(groups)
     );
   })
 }
+</div>
 
 <script>
   import { sizesFor } from '../lib/layout';
@@ -100,9 +103,9 @@ const filters = Object.entries(groups)
     z-index: 5;
     margin: 0 0 24px;
     padding: 10px 0;
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    /* Solid, so cards and text never show through the chips while it is pinned */
+    background: var(--bg);
+    box-shadow: 0 1px 0 var(--line);
   }
 
   .filters {
@@ -116,12 +119,32 @@ const filters = Object.entries(groups)
     display: none;
   }
 
-  /* On narrower screens the chips scroll sideways; fade the right edge so it's clear there are more */
-  @media (max-width: 1100px) {
+  /* Tablets: the chips scroll sideways; fade the right edge so it's clear there are more */
+  @media (max-width: 1100px) and (min-width: 761px) {
     .filters {
       padding-right: 40px;
       -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
       mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+    }
+  }
+
+  /* Phones: every category in view, wrapped onto rows; the bar scrolls with the page instead of pinning */
+  @media (max-width: 760px) {
+    .bar {
+      position: static;
+      box-shadow: none;
+    }
+    .filters {
+      flex-wrap: wrap;
+      gap: 6px;
+      overflow: visible;
+    }
+    /* Compact chips so the full set fits in about two rows and the work still starts on the first screen */
+    .filter {
+      min-height: 40px;
+      gap: 6px;
+      padding: 7px 12px;
+      font-size: 14px;
     }
   }
 

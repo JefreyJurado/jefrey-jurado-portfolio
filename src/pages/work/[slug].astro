@@ -24,6 +24,13 @@ const meta = [
 ];
 // The lead plate shows the cover and up to two more pieces side by side, as the first thing on the page.
 const lead = project.images.slice(0, 3);
+// Gallery tiles are square with 10% padding, so a piece shows at most 80% of the tile wide, and a tall one
+// narrower still (its width = inner box x width/height). Tile width: about 90vw on phones (one column), 45vw on
+// desktop (two columns), about 650px past 1440. Lets each device download close to the size it shows.
+const tileSizes = (ratio: number) => {
+  const k = 0.8 * Math.min(1, ratio);
+  return `(max-width: 640px) ${Math.round(90 * k)}vw, (max-width: 1440px) ${Math.round(45 * k)}vw, ${Math.round(650 * k)}px`;
+};
 ---
 
 <Base
@@ -50,8 +57,13 @@ const lead = project.images.slice(0, 3);
             src={item.img}
             alt={item.alt}
             widths={[480, 800, 1200]}
-            sizes={lead.length === 1 ? '(max-width: 760px) 90vw, 70vw' : `(max-width: 760px) 90vw, ${Math.round(80 / lead.length)}vw`}
-            loading={i === 0 ? 'eager' : 'lazy'}
+            sizes={
+              lead.length === 1
+                ? '(max-width: 760px) 90vw, 70vw'
+                : // The extra pieces are hidden on phones, so they ask for the smallest file there.
+                  `(max-width: 760px) ${i === 0 ? '90vw' : '1px'}, ${Math.round(80 / lead.length)}vw`
+            }
+            loading="eager"
             fetchpriority={i === 0 ? 'high' : undefined}
             class:list={[{ plate__extra: i > 0 }]}
           />
@@ -165,8 +177,8 @@ const lead = project.images.slice(0, 3);
                 <Image
                   src={item.img}
                   alt={item.alt}
-                  widths={[400, 700, 1000]}
-                  sizes="(max-width: 640px) 90vw, (max-width: 1440px) 38vw, 540px"
+                  widths={[300, 500, 700, 1000]}
+                  sizes={tileSizes(item.img.width / item.img.height)}
                   loading="lazy"
                 />
               </button>
@@ -241,6 +253,8 @@ const lead = project.images.slice(0, 3);
   dialog.querySelector('.viewer__prev')!.addEventListener('click', () => show(current - 1));
   dialog.querySelector('.viewer__next')!.addEventListener('click', () => show(current + 1));
   dialog.querySelector('.viewer__close')!.addEventListener('click', () => dialog.close());
+  // Back to the thumbnail of the image last shown, so keyboard users keep their place.
+  dialog.addEventListener('close', () => tiles[current]?.focus());
   // Clicking the dark backdrop (not the image or buttons) closes the viewer.
   dialog.addEventListener('click', (e) => {
     if (e.target === dialog || (e.target as Element).classList.contains('viewer__figure')) dialog.close();

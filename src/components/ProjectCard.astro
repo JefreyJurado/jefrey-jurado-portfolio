@@ -18,13 +18,14 @@ const { slug, group, title, category, year, images, size, index } = Astro.props;
 const [cover, ...more] = images;
 // Full-width cards show up to three pieces side by side.
 const extras = more.slice(0, 2);
-// Rendered width of the cover in each card size (on phones about 70% of the screen, inside the tile's padding) (the grid is 12 columns: full 12, big 7, small 5), so phones and
-// desktops download an image close to the size they show. Filters can re-flow sizes; this is the first layout.
-const sizes = {
-  full: '(max-width: 760px) 70vw, 28vw',
-  big: '(max-width: 760px) 70vw, 46vw',
-  small: '(max-width: 760px) 70vw, 33vw',
-}[size];
+// How wide the cover actually shows, so each device downloads close to that size. The cover is contained in the
+// tile's inner box (tile minus padding), so a tall page is limited by the box height and a wide one by its width.
+// Inner boxes, in vw: phones (one column, 4:3 tile) 77 x 55; desktop big 45 x 31, small 32 x 31, full (3 pieces) 27 x 28.
+// Filters can re-flow card sizes; this is the first layout.
+const ratio = cover.img.width / cover.img.height;
+const shown = (w: number, h: number) => `${Math.max(12, Math.round(Math.min(w, ratio * h)))}vw`;
+const desktop = { full: shown(27, 28), big: shown(45, 31), small: shown(32, 31) }[size];
+const sizes = `(max-width: 760px) ${shown(77, 55)}, ${desktop}`;
 ---
 
 <a
@@ -38,7 +39,7 @@ const sizes = {
     <Image
       src={cover.img}
       alt={cover.alt}
-      widths={[400, 700, 1000, 1400]}
+      widths={[300, 500, 800, 1100, 1400]}
       sizes={sizes}
       loading={index === 0 ? 'eager' : 'lazy'}
     />
