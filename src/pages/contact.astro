@@ -281,4 +281,11 @@ import { site } from '../data/site';
       grid-template-columns: 1fr;
     }
   }
+
+  /* Small phones: less panel padding so the fields use more of the screen */
+  @media (max-width: 480px) {
+    .panel {
+      padding: 20px 16px;
+    }
+  }
 </style>

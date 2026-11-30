@@ -40,7 +40,7 @@ const sizes = {
       alt={cover.alt}
       widths={[400, 700, 1000, 1400]}
       sizes={sizes}
-      loading={index < 2 ? 'eager' : 'lazy'}
+      loading={index === 0 ? 'eager' : 'lazy'}
     />
     {
       extras.map((x) => (
