@@ -211,9 +211,8 @@ const person = {
     position: sticky;
     top: 0;
     z-index: 10;
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    /* Solid, so card text never ghosts behind the menu while scrolling */
+    background: var(--bg);
   }
 
   .top__inner {
