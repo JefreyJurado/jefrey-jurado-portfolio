@@ -22,17 +22,13 @@
       {
         "value": "25 kg",
         "label": "sack format"
-      },
-      {
-        "value": "1",
-        "label": "trading seal"
       }
     ],
     "brief": "WGomez Vegetables & Grain Trading, a rice wholesaler in Nueva Ecija, needed a trading logo and sacks for four rice brands: Ivy’s, Sofia’s, Wave Nher’s and Wency’s.",
     "did": "As Packaging Designer I designed the WGomez trading seal and the full family of 25 kg rice sacks.",
     "decisions": [
-      "Each sack uses a single bold colour field, so the varieties are easy to tell apart in a warehouse stack.",
-      "A shared front layout and an “Export Quality” back panel keep the four brands recognisable as one supplier."
+      "Each sack uses a single bold color field, so the varieties are easy to tell apart in a warehouse stack.",
+      "A shared front layout and an “Export Quality” back panel keep the four brands recognizable as one supplier."
     ],
     "result": ""
   },
@@ -79,7 +75,7 @@
     },
     {
       "image": "/src/assets/work/wgomez-rice/images/8/image.jpg",
-      "caption": "Wgomez Logo",
+      "caption": "WGomez Logo",
       "alt": "Round red and green WGomez Vegetables and Grain Trading logo from 2020, with sacks of rice, onions, chillies and grain at the centre."
     }
   ],

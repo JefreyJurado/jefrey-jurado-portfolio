@@ -14,7 +14,7 @@
   "summary": "A 2022 wall calendar featuring a different native Philippine bird each month.",
   "description": [
     "A landscape wall calendar where each month features a native Philippine bird, with a short note about the species.",
-    "Each month's accent colour is drawn from that bird's plumage, and a curved photo frame keeps the dates and the photo balanced on every page."
+    "Each month's accent color is drawn from that bird's plumage, and a curved photo frame keeps the dates and the photo balanced on every page."
   ],
   "caseStudy": {
     "stats": [],
@@ -37,7 +37,7 @@
     {
       "image": "/src/assets/work/birds-calendar/images/2/image.jpg",
       "caption": "February",
-      "alt": "February 2022 page with a Blue-capped Kingfisher, a colourful kingfisher found only on Mindanao."
+      "alt": "February 2022 page with a Blue-capped Kingfisher, a colorful kingfisher found only on Mindanao."
     },
     {
       "image": "/src/assets/work/birds-calendar/images/3/image.jpg",

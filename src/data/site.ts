@@ -12,5 +12,5 @@ export const site = {
   region: 'Laguna',
   country: 'PH',
   description:
-    'Jefrey Jurado — graphic designer and layout artist with 12+ years in newspaper, magazine, packaging and social media design. Open to full-time roles and freelance projects.',
+    'Jefrey Jurado — graphic designer and layout artist with 12+ years in newspaper, magazine, packaging and social media design. Open to full-time remote roles (US hours) and freelance projects.',
 };

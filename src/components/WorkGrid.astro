@@ -1,0 +1,219 @@
+---
+// Filter chips and the bento grid of project cards, shared by the home page and the Work page.
+import ProjectCard from './ProjectCard.astro';
+import { groups, type Project } from '../data/projects';
+import { sizesFor } from '../lib/layout';
+
+interface Props {
+  // One grid per section. A section without a title shows its heading to screen readers only.
+  sections: { id: string; title?: string; items: Project[] }[];
+}
+
+const { sections } = Astro.props;
+const all = sections.flatMap((s) => s.items);
+const filters = Object.entries(groups)
+  .map(([key, label]) => ({ key, label, count: all.filter((p) => p.group === key).length }))
+  .filter((f) => f.count > 0);
+---
+
+<div class="bar">
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button type="button" class="filter" data-filter="all" aria-pressed="true">
+      All <span>{all.length}</span>
+    </button>
+    {
+      filters.map((f) => (
+        <button type="button" class="filter" data-filter={f.key} aria-pressed="false">
+          {f.label} <span>{f.count}</span>
+        </button>
+      ))
+    }
+  </div>
+</div>
+
+{
+  sections.map((section, s) => {
+    const sizes = sizesFor(section.items.length);
+    return (
+      <section class="group" aria-labelledby={`group-${section.id}`}>
+        <div class:list={['group__head', { sr: !section.title }]}>
+          <h2 id={`group-${section.id}`}>{section.title ?? 'Work'}</h2>
+          <span class="muted" data-count>
+            {section.items.length} projects
+          </span>
+        </div>
+        <div class="grid">
+          {section.items.map((p, i) => (
+            <ProjectCard
+              slug={p.slug}
+              group={p.group}
+              title={p.title}
+              category={p.category}
+              year={p.year}
+              images={p.images}
+              size={sizes[i]}
+              index={s === 0 ? i : 99}
+            />
+          ))}
+        </div>
+      </section>
+    );
+  })
+}
+
+<script>
+  import { sizesFor } from '../lib/layout';
+
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.filter');
+  const groups = [...document.querySelectorAll<HTMLElement>('.group')];
+
+  function apply(filter: string) {
+    groups.forEach((group) => {
+      const cards = [...group.querySelectorAll<HTMLElement>('[data-group]')];
+      const visible = cards.filter((card) => filter === 'all' || card.dataset.group === filter);
+      cards.forEach((card) => (card.hidden = !visible.includes(card)));
+      // Re-flow the large/small rhythm for whichever cards are left, and hide a section left empty.
+      sizesFor(visible.length).forEach((size, i) => (visible[i].dataset.size = size));
+      group.hidden = visible.length === 0;
+      group.querySelector('[data-count]')!.textContent =
+        `${visible.length} ${visible.length === 1 ? 'project' : 'projects'}`;
+    });
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
+    // Keep the choice in the URL so a filtered view can be shared, e.g. /work/?type=packaging
+    const url = new URL(location.href);
+    if (filter === 'all') url.searchParams.delete('type');
+    else url.searchParams.set('type', filter);
+    history.replaceState(null, '', url);
+  }
+
+  buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.filter!)));
+
+  const initial = new URLSearchParams(location.search).get('type');
+  if (initial && [...buttons].some((b) => b.dataset.filter === initial)) apply(initial);
+</script>
+
+<style>
+  /* Filter chips, kept in view under the menu while scrolling */
+  .bar {
+    position: sticky;
+    top: 64px;
+    z-index: 5;
+    margin: 0 0 24px;
+    padding: 10px 0;
+    background: rgba(242, 242, 242, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .filters {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* On narrower screens the chips scroll sideways; fade the right edge so it's clear there are more */
+  @media (max-width: 1100px) {
+    .filters {
+      padding-right: 40px;
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+      mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+    }
+  }
+
+  .filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex: none;
+    /* 44px tall: a comfortable tap target on phones */
+    min-height: 44px;
+    padding: 9px 16px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 15px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+
+  .filter span {
+    min-width: 22px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: var(--light);
+    font-size: 12px;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  .filter:hover {
+    border-color: var(--brand);
+  }
+
+  .filter[aria-pressed='true'] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--light);
+  }
+
+  .filter[aria-pressed='true'] span {
+    background: rgba(242, 242, 242, 0.2);
+    color: var(--light);
+  }
+
+  /* The focus ring would be clipped by the scrolling row, so draw it inside the chip */
+  .filter:focus-visible {
+    outline-offset: -4px;
+    box-shadow: none;
+  }
+
+  .group + .group {
+    margin-top: clamp(64px, 8vw, 112px);
+  }
+
+  .group[hidden] {
+    display: none;
+  }
+
+  .group__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding: 0 4px;
+  }
+
+  .group__head.sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  h2 {
+    font-size: clamp(24px, 2.4vw, 32px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: clamp(40px, 5vw, 72px) clamp(16px, 2vw, 28px);
+  }
+
+  .grid :global([hidden]) {
+    display: none;
+  }
+</style>

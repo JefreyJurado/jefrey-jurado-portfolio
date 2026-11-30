@@ -3,6 +3,8 @@ import type { ImageMetadata } from 'astro';
 import { getImage } from 'astro:assets';
 import '../styles/global.css';
 import { site } from '../data/site';
+// The Latin subset of the self-hosted font, preloaded so the headline (the largest text on most pages) renders sooner.
+import fontLatin from '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2?url';
 
 interface Props {
   title?: string;
@@ -59,15 +61,10 @@ const person = {
     <meta property="og:image:alt" content={ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={pageUrl} />}
+    <link rel="preload" href={fontLatin} as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body>
     <script is:inline>
@@ -80,8 +77,8 @@ const person = {
       <div class="wrap top__inner">
         <a href="/" class="top__name">Jefrey Jurado</a>
         <nav aria-label="Main">
-          <a href="/" aria-current={path === '/' ? 'page' : undefined}>About</a>
           <a href="/work/" aria-current={path.startsWith('/work') ? 'page' : undefined}>Work</a>
+          <a href="/#about">About</a>
           <a href={site.resume} target="_blank">Résumé</a>
           <a href="/contact/" aria-current={path.startsWith('/contact') ? 'page' : undefined}>Contact</a>
         </nav>
@@ -93,11 +90,12 @@ const person = {
     </main>
 
     <footer class="wrap footer" id="contact">
-      <div class="contact">
+      {/* The contact page already has the form and every way to reach him, so the card would only repeat it. */}
+      {!path.startsWith('/contact') && <div class="contact">
         <div class="contact__text">
           <p class="contact__tag">Let's talk</p>
-          <p class="contact__lead">Open to full&#8209;time roles and freelance projects.</p>
-          <p class="contact__sub">Based in {site.location} · willing to relocate</p>
+          <p class="contact__lead">Open to full&#8209;time remote roles and freelance projects.</p>
+          <p class="contact__sub">Based in {site.location} · works US hours</p>
         </div>
         <div class="contact__actions">
           <a href={`mailto:${site.email}`} class="contact__email">
@@ -113,7 +111,7 @@ const person = {
             <a href={site.resume} target="_blank">Résumé (PDF) ↗</a>
           </div>
         </div>
-      </div>
+      </div>}
       <div class="footer__row muted">
         <span>© {new Date().getFullYear()} {site.name}</span>
         <span>Graphic Designer &amp; Layout Artist</span>

@@ -24,8 +24,8 @@
         "label": "issues a year"
       },
       {
-        "value": "0",
-        "label": "missed print deadlines"
+        "value": "On time",
+        "label": "every print deadline"
       }
     ],
     "brief": "A regional weekly newspaper publishes separate Laguna, Batangas and Cavite editions, and all three have to reach the press as print-ready files every Friday.",

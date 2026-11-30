@@ -1,17 +1,16 @@
 ---
-import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import WorkGrid from '../components/WorkGrid.astro';
 import { site } from '../data/site';
 import { projects } from '../data/projects';
 
 const facts = [
   { value: '12+', label: 'years in print & digital design' },
-  { value: '156', label: 'newspaper issues laid out a year' },
-  { value: '0', label: 'missed print deadlines' },
-  { value: String(projects.length), label: 'portfolio projects to explore' },
+  { value: '156', label: 'newspaper issues a year' },
+  { value: 'On time', label: 'every print deadline' },
 ];
 
-// Highlight tiles in the About section. Icons are simple 24px line drawings.
+// What he does, in three short tiles under About. Icons are simple 24px line drawings.
 const strengths = [
   {
     title: 'Publishing',
@@ -24,67 +23,59 @@ const strengths = [
     icon: '<path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
   },
   {
-    title: 'Digital',
-    text: 'Social media campaigns and posts, with an IT background for working alongside web teams.',
+    title: 'Social media',
+    text: 'Social media campaigns, posters and event graphics for insurance, education and faith-based clients.',
     icon: '<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/>',
   },
 ];
-
-// Small previews on the "See my work" card at the bottom of the page.
-const previews = ['southern-tagalog-herald', 'balwik-magazine', 'noors-gourmet-food']
-  .map((slug) => projects.find((p) => p.slug === slug))
-  .filter((p) => p !== undefined);
 ---
 
 <Base>
   <div class="wrap">
     <section class="hero">
-      <div class="hero__about">
-        <p class="hero__tag">About me</p>
-        <h1>Jefrey Jurado</h1>
-        <p class="hero__role">Graphic Designer &amp; Layout Artist · {site.location}</p>
-        <p class="hero__bio">
-          I've spent 12 years designing newspapers, magazines, packaging and social media content. Today I run
-          layout for three regional editions of a weekly newspaper: 156 issues a year, with no missed
-          deadlines. I'm looking for a full-time design role, and I take on freelance projects.
+      <h1>Graphic designer &amp; layout artist <span class="accent">for print, packaging and social.</span></h1>
+      <div class="hero__side">
+        <p class="hero__lead">
+          12+ years designing newspapers, magazines, packaging and social media content. Based in {site.location}.
         </p>
         <div class="hero__actions">
-          <a href="/work/" class="hero__btn hero__btn--light">View my work →</a>
-          <a href={site.resume} class="hero__btn" target="_blank">Download résumé</a>
-          <a href={`mailto:${site.email}`} class="hero__btn">Email me</a>
+          <a href={`mailto:${site.email}`} class="btn btn--solid">Email me</a>
+          <a href={site.resume} class="btn" target="_blank">Résumé (PDF)</a>
         </div>
       </div>
-
-      <div class="hero__side">
-        <ul class="facts">
-          {
-            facts.map((f) => (
-              <li>
-                <span class="facts__value">{f.value}</span>
-                <span class="facts__label">{f.label}</span>
-              </li>
-            ))
-          }
-        </ul>
-        <p class="hero__open">Open to full-time &amp; freelance work · willing to relocate</p>
-      </div>
+      <ul class="facts">
+        {
+          facts.map((f) => (
+            <li>
+              <span class="facts__value">{f.value}</span>
+              <span class="facts__label">{f.label}</span>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="hero__open"><span class="dot" aria-hidden="true"></span>Open to full-time remote roles (US hours) and freelance projects</p>
     </section>
 
-    <section class="about" aria-labelledby="about-title">
+    <WorkGrid sections={[{ id: 'all', items: projects }]} />
+
+    <section class="about" id="about" aria-labelledby="about-title">
       <div class="about__head">
-        <p class="about__tag">About</p>
         <h2 id="about-title">I make dense content clear, and I get it to the press on time.</h2>
       </div>
       <div class="about__body">
         <p class="about__lead">
-          Most of my career has been in publishing. I've designed weekly newspapers, monthly magazines, and the
-          legal and editorial pages in between, so I know how to make dense content clear and how to get files to
-          the press on time.
+          Most of my career has been in publishing. Today I'm the designer and editor-in-chief of a weekly newspaper
+          with three regional editions: 156 issues a year, with no missed deadlines. I've also designed monthly
+          magazines (including 36-page issues for ASEAN Times Magazine), and the legal and editorial pages in
+          between.
         </p>
         <p>
           Outside print, I've designed packaging for food brands, social media campaigns for insurance and
           education clients, logos for small businesses, and commemorative photo albums. I also studied IT
           (Software Development), so I'm comfortable working with web and app teams.
+        </p>
+        <p>
+          I'm available for a full-time remote design role on US hours, and I take on freelance projects.
         </p>
       </div>
       <ul class="strengths">
@@ -103,194 +94,128 @@ const previews = ['southern-tagalog-herald', 'balwik-magazine', 'noors-gourmet-f
         }
       </ul>
     </section>
-
-    <a href="/work/" class="next">
-      <span class="next__text">
-        <span class="muted">Newspapers, magazines, packaging, logos and more</span>
-        <span class="next__title">See my work →</span>
-      </span>
-      <span class="next__thumbs" aria-hidden="true">
-        {
-          previews.map((p) => (
-            <span class="next__thumb" style={`--tint: ${p.images[0].tint}`}>
-              <Image src={p.images[0].img} alt="" width={220} />
-            </span>
-          ))
-        }
-      </span>
-    </a>
   </div>
 </Base>
 
 <style>
-  /* Opening card: one brand gradient on the light page, with white fact cards */
+  /* Work first: a one-line headline, three facts, then straight into the projects. Navy only for accents. */
   .hero {
-    position: relative;
     display: grid;
-    grid-template-columns: 1.35fr 1fr;
-    gap: clamp(28px, 4vw, 56px);
-    margin: 12px 0 clamp(56px, 8vw, 104px);
-    padding: clamp(32px, 4.5vw, 64px);
-    border-radius: 28px;
-    background:
-      radial-gradient(120% 90% at 100% 0%, rgba(242, 242, 242, 0.12), transparent 55%),
-      linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
-    color: var(--light);
-    overflow: hidden;
-    box-shadow: 0 30px 60px -36px rgba(var(--brand-rgb), 0.6);
-  }
-
-  .hero__about {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .hero__tag {
-    align-self: flex-start;
-    padding: 6px 14px;
-    border: 1px solid rgba(242, 242, 242, 0.35);
-    border-radius: 999px;
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: rgba(242, 242, 242, 0.85);
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: end;
+    gap: clamp(20px, 3vw, 40px) clamp(28px, 5vw, 72px);
+    padding: clamp(28px, 5vw, 72px) 0 clamp(24px, 3vw, 36px);
   }
 
   h1 {
-    margin: clamp(20px, 3vw, 36px) 0 10px;
-    font-size: clamp(48px, 6vw, 92px);
+    font-size: clamp(40px, 5.6vw, 84px);
     font-weight: 600;
     letter-spacing: -0.045em;
-    line-height: 0.95;
+    line-height: 0.98;
   }
 
-  .hero__role {
-    font-size: clamp(16px, 1.4vw, 19px);
-    color: rgba(242, 242, 242, 0.78);
+  .accent {
+    color: var(--brand);
   }
 
-  .hero__bio {
-    max-width: 34em;
-    margin-top: clamp(20px, 3vw, 32px);
-    font-size: clamp(17px, 1.45vw, 20px);
-    line-height: 1.55;
-    color: rgba(242, 242, 242, 0.94);
+  .hero__lead {
+    max-width: 30em;
+    font-size: clamp(16px, 1.3vw, 18px);
+    color: var(--muted);
   }
 
   .hero__actions {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin-top: auto;
-    padding-top: clamp(28px, 4vw, 44px);
+    margin-top: 20px;
   }
 
-  .hero__btn {
-    padding: 12px 20px;
-    border: 1px solid rgba(242, 242, 242, 0.5);
-    border-radius: 999px;
-    font-size: 15px;
-    font-weight: 500;
-    transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
-  }
-
-  .hero__btn:hover {
-    background: rgba(242, 242, 242, 0.14);
-    border-color: var(--light);
-  }
-
-  .hero__btn--light {
-    background: var(--light);
-    border-color: var(--light);
-    color: var(--brand);
-  }
-
-  .hero__btn--light:hover {
-    background: #ffffff;
-    border-color: #ffffff;
-    transform: translateY(-1px);
-  }
-
-  .hero__side {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 16px;
+  .hero__actions .btn {
+    min-height: 44px;
   }
 
   .facts {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px clamp(32px, 5vw, 72px);
     margin: 0;
-    padding: 0;
+    padding: clamp(18px, 2.4vw, 28px) 0 0;
+    border-top: 1px solid var(--line);
     list-style: none;
   }
 
   .facts li {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    padding: clamp(18px, 2vw, 26px);
-    background: var(--light);
-    border-radius: 18px;
-    color: var(--ink);
-    box-shadow: 0 18px 36px -24px rgba(13, 13, 13, 0.55);
+    gap: 4px;
   }
 
   .facts__value {
-    font-size: clamp(40px, 4.4vw, 64px);
+    font-size: clamp(26px, 2.6vw, 38px);
     font-weight: 600;
-    letter-spacing: -0.045em;
+    letter-spacing: -0.035em;
     line-height: 1;
-    color: var(--brand);
   }
 
   .facts__label {
     font-size: 14px;
-    line-height: 1.35;
     color: var(--muted);
   }
 
   .hero__open {
-    padding: 12px 16px;
-    border-radius: 14px;
-    background: rgba(242, 242, 242, 0.12);
-    font-size: 14px;
-    text-align: center;
-    color: rgba(242, 242, 242, 0.9);
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+  }
+
+  .dot {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--brand);
   }
 
   @media (max-width: 900px) {
     .hero {
       grid-template-columns: 1fr;
+      align-items: start;
     }
   }
 
-  /* About section: headline and copy in a white card, with three strength tiles */
+  /* Phones: the three facts stay on one row so the work starts sooner */
+  @media (max-width: 560px) {
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .facts__value {
+      font-size: 22px;
+      white-space: nowrap;
+    }
+    .facts__label {
+      font-size: 12.5px;
+      line-height: 1.3;
+    }
+  }
+
+  /* About: headline and copy in a white card, with three tiles */
   .about {
     display: grid;
     grid-template-columns: 1fr 1.15fr;
     gap: clamp(24px, 4vw, 64px);
+    margin-top: clamp(64px, 8vw, 112px);
     padding: clamp(28px, 4.5vw, 64px);
     background: #ffffff;
     border-radius: 24px;
-    box-shadow: 0 20px 50px -36px rgba(13, 13, 13, 0.4);
-  }
-
-  .about__tag {
-    display: inline-block;
-    padding: 5px 14px;
-    border: 1px solid var(--brand);
-    border-radius: 999px;
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--brand);
   }
 
   .about h2 {
-    margin-top: 20px;
     font-size: clamp(30px, 3.4vw, 50px);
     font-weight: 600;
     letter-spacing: -0.035em;
@@ -326,12 +251,6 @@ const previews = ['southern-tagalog-herald', 'balwik-magazine', 'noors-gourmet-f
     padding: 22px;
     background: var(--light);
     border-radius: 18px;
-    transition: transform 0.25s, box-shadow 0.25s;
-  }
-
-  .strengths li:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 16px 30px -22px rgba(var(--brand-rgb), 0.5);
   }
 
   .strengths__icon {
@@ -340,9 +259,10 @@ const previews = ['southern-tagalog-herald', 'balwik-magazine', 'noors-gourmet-f
     width: 44px;
     height: 44px;
     margin-bottom: 16px;
+    border: 1px solid var(--line);
     border-radius: 12px;
-    background: linear-gradient(135deg, var(--brand), var(--brand-2));
-    color: var(--light);
+    background: #ffffff;
+    color: var(--brand);
   }
 
   .strengths__icon svg {
@@ -371,68 +291,4 @@ const previews = ['southern-tagalog-herald', 'balwik-magazine', 'noors-gourmet-f
       grid-template-columns: 1fr;
     }
   }
-
-  /* "See my work" card with three small previews */
-  .next {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 28px;
-    margin-top: clamp(40px, 6vw, 72px);
-    padding: clamp(28px, 4vw, 48px);
-    background: #ffffff;
-    border-radius: 24px;
-    box-shadow: 0 20px 50px -36px rgba(13, 13, 13, 0.4);
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
-
-  .next:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 28px 60px -34px rgba(var(--brand-rgb), 0.45);
-  }
-
-  .next__text {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .next__title {
-    font-size: clamp(30px, 3.6vw, 52px);
-    font-weight: 600;
-    letter-spacing: -0.035em;
-    color: var(--brand);
-  }
-
-  .next__thumbs {
-    display: flex;
-    gap: 12px;
-  }
-
-  .next__thumb {
-    display: grid;
-    place-items: center;
-    width: clamp(84px, 10vw, 130px);
-    aspect-ratio: 3 / 4;
-    padding: 12px;
-    background: var(--tint);
-    border-radius: 14px;
-    transition: transform 0.3s;
-  }
-
-  .next__thumb img {
-    max-height: 100%;
-    width: auto;
-    box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.4);
-  }
-
-  .next:hover .next__thumb:nth-child(1) {
-    transform: rotate(-4deg) translateY(-4px);
-  }
-
-  .next:hover .next__thumb:nth-child(3) {
-    transform: rotate(4deg) translateY(-4px);
-  }
-
 </style>

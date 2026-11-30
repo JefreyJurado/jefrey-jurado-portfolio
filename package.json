@@ -15,6 +15,7 @@
     "@astrojs/react": "^7.1.1",
     "@astrojs/sitemap": "^3.7.4",
     "@astrojs/vercel": "^11.0.16",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.0",
     "@keystatic/astro": "^6.0.0",
     "@keystatic/core": "^0.6.9",
     "astro": "^7.4.1",

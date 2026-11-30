@@ -22,8 +22,8 @@ const meta = [
   { label: 'Year', value: project.year },
   { label: 'Tools', value: project.tools.join(', ') },
 ];
-// Three equal columns when there are enough images to fill rows; two otherwise.
-const columns = project.images.length >= 5 ? 3 : 2;
+// The lead plate shows the cover and up to two more pieces side by side, as the first thing on the page.
+const lead = project.images.slice(0, 3);
 ---
 
 <Base
@@ -36,9 +36,30 @@ const columns = project.images.length >= 5 ? 3 : 2;
     <a href="/work/" class="back">← All work</a>
 
     <header class="head">
-      <p class="head__tag">{project.category}</p>
-      <h1>{project.title}</h1>
-      <p class="head__summary">{project.summary}</p>
+      <p class="head__tag">{project.category} · {project.year}</p>
+      <div class="head__row">
+        <h1>{project.title}</h1>
+        <p class="head__summary">{project.summary}</p>
+      </div>
+    </header>
+
+    <figure class="plate" style={`--tint: ${lead[0].tint}; --count: ${lead.length}`}>
+      {
+        lead.map((item, i) => (
+          <Image
+            src={item.img}
+            alt={item.alt}
+            widths={[480, 800, 1200]}
+            sizes={lead.length === 1 ? '(max-width: 760px) 90vw, 70vw' : `(max-width: 760px) 90vw, ${Math.round(80 / lead.length)}vw`}
+            loading={i === 0 ? 'eager' : 'lazy'}
+            fetchpriority={i === 0 ? 'high' : undefined}
+            class:list={[{ plate__extra: i > 0 }]}
+          />
+        ))
+      }
+    </figure>
+
+    <div class="body">
       <dl class="meta">
         {
           meta.map((m) => (
@@ -49,51 +70,55 @@ const columns = project.images.length >= 5 ? 3 : 2;
           ))
         }
       </dl>
-    </header>
 
-    {
-      cs ? (
-        <section class="case" aria-label="Case study">
-          <dl class="case__stats">
-            {cs.stats.map((st) => (
-              <div>
-                <dt>{st.label}</dt>
-                <dd>{st.value}</dd>
-              </div>
-            ))}
-          </dl>
-          <div class="case__row">
-            <h2>The brief</h2>
-            <p class="case__lead">{cs.brief}</p>
-          </div>
-          <div class="case__row">
-            <h2>What I did</h2>
-            <p>{cs.did}</p>
-          </div>
-          <div class="case__row">
-            <h2>Design decisions</h2>
-            <ul class="case__list">
-              {cs.decisions.map((d) => (
-                <li>{d}</li>
-              ))}
-            </ul>
-          </div>
-          {cs.result && (
+      {
+        cs ? (
+          <section class="case" aria-label="Case study">
+            {cs.stats.length > 0 && (
+              <dl class="case__stats">
+                {cs.stats.map((st) => (
+                  <div>
+                    <dt>{st.label}</dt>
+                    <dd>{st.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
             <div class="case__row">
-              <h2>Result</h2>
-              <p>{cs.result}</p>
+              <h2>The brief</h2>
+              <p class="case__lead">{cs.brief}</p>
             </div>
-          )}
-        </section>
-      ) : (
-        <section class="about">
-          <h2>About the project</h2>
-          <div class="about__text">
-            {project.description.map((para) => <p>{para}</p>)}
-          </div>
-        </section>
-      )
-    }
+            <div class="case__row">
+              <h2>What I did</h2>
+              <p>{cs.did}</p>
+            </div>
+            <div class="case__row">
+              <h2>Design decisions</h2>
+              <ul class="case__list">
+                {cs.decisions.map((d) => (
+                  <li>{d}</li>
+                ))}
+              </ul>
+            </div>
+            {cs.result && (
+              <div class="case__row">
+                <h2>Result</h2>
+                <p>{cs.result}</p>
+              </div>
+            )}
+          </section>
+        ) : (
+          <section class="case" aria-labelledby="about-project">
+            <div class="case__row">
+              <h2 id="about-project">About the project</h2>
+              <div class="about__text">
+                {project.description.map((para) => <p>{para}</p>)}
+              </div>
+            </div>
+          </section>
+        )
+      }
+    </div>
 
     {
       project.videos.length > 0 && (
@@ -126,7 +151,7 @@ const columns = project.images.length >= 5 ? 3 : 2;
         <h2>Gallery</h2>
         <span class="muted">{project.images.length} {project.images.length === 1 ? 'image' : 'images'} · click to enlarge</span>
       </div>
-      <ul class="gallery" style={`--cols: ${columns}`}>
+      <ul class="gallery">
         {
           project.images.map((item, i) => (
             <li>
@@ -141,8 +166,8 @@ const columns = project.images.length >= 5 ? 3 : 2;
                   src={item.img}
                   alt={item.alt}
                   widths={[400, 700, 1000]}
-                  sizes={`(max-width: 640px) 100vw, (max-width: 1000px) 50vw, ${Math.round(100 / columns)}vw`}
-                  loading={i < columns ? 'eager' : 'lazy'}
+                  sizes="(max-width: 640px) 90vw, 40vw"
+                  loading="lazy"
                 />
               </button>
               <p class="tile__caption">
@@ -242,30 +267,28 @@ const columns = project.images.length >= 5 ? 3 : 2;
     color: var(--accent);
   }
 
-  /* Header card, same gradient as the rest of the site */
+  /* Plain type header: category line, then the title and summary side by side */
   .head {
-    padding: clamp(32px, 4.5vw, 64px);
-    border-radius: 28px;
-    background:
-      radial-gradient(120% 90% at 100% 0%, rgba(242, 242, 242, 0.12), transparent 55%),
-      linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
-    color: var(--light);
-    box-shadow: 0 30px 60px -36px rgba(var(--brand-rgb), 0.6);
+    padding: clamp(8px, 2vw, 24px) 0 clamp(24px, 3vw, 36px);
   }
 
   .head__tag {
-    display: inline-block;
-    padding: 5px 14px;
-    border: 1px solid rgba(242, 242, 242, 0.35);
-    border-radius: 999px;
     font-size: 13px;
+    font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: rgba(242, 242, 242, 0.85);
+    color: var(--brand);
+  }
+
+  .head__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 16px clamp(28px, 5vw, 72px);
+    margin-top: 14px;
   }
 
   h1 {
-    margin: 18px 0 12px;
     font-size: clamp(40px, 5.6vw, 84px);
     font-weight: 600;
     letter-spacing: -0.045em;
@@ -273,23 +296,61 @@ const columns = project.images.length >= 5 ? 3 : 2;
   }
 
   .head__summary {
-    max-width: 34em;
+    max-width: 30em;
     font-size: clamp(17px, 1.5vw, 21px);
-    color: rgba(242, 242, 242, 0.88);
+    color: var(--muted);
+  }
+
+  @media (max-width: 860px) {
+    .head__row {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Lead plate: the work itself opens the page, on a tint sampled from the cover */
+  .plate {
+    display: grid;
+    grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+    place-items: center;
+    gap: clamp(16px, 3%, 40px);
+    margin: 0;
+    padding: clamp(24px, 5%, 72px) clamp(20px, 6%, 96px);
+    background: var(--tint);
+    border-radius: 24px;
+  }
+
+  .plate img {
+    width: auto;
+    max-width: 100%;
+    max-height: min(62vh, 640px);
+    object-fit: contain;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 18px 40px -18px rgba(0, 0, 0, 0.4);
+  }
+
+  @media (max-width: 760px) {
+    .plate {
+      grid-template-columns: 1fr;
+    }
+    .plate__extra {
+      display: none;
+    }
+  }
+
+  /* Meta sidebar beside the story */
+  .body {
+    display: grid;
+    grid-template-columns: minmax(180px, 1fr) minmax(0, 3fr);
+    gap: 24px clamp(28px, 5vw, 72px);
+    margin: clamp(32px, 4vw, 56px) 0 clamp(48px, 6vw, 80px);
   }
 
   .meta {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 12px;
-    margin: clamp(28px, 4vw, 44px) 0 0;
+    margin: 0;
   }
 
   .meta div {
-    padding: 16px 18px;
-    background: var(--light);
-    border-radius: 16px;
-    color: var(--ink);
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
   }
 
   .meta dt {
@@ -298,33 +359,29 @@ const columns = project.images.length >= 5 ? 3 : 2;
   }
 
   .meta dd {
-    margin: 4px 0 0;
-    font-size: 16px;
+    margin: 2px 0 0;
+    font-size: 15px;
     font-weight: 500;
-    line-height: 1.35;
+    line-height: 1.4;
   }
 
   @media (max-width: 860px) {
+    .body {
+      grid-template-columns: 1fr;
+    }
     .meta {
+      display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 20px;
     }
   }
 
-  .about {
-    display: grid;
-    grid-template-columns: 1fr 2.2fr;
-    gap: 16px clamp(24px, 5vw, 72px);
-    margin: 20px 0 clamp(48px, 6vw, 72px);
-    padding: clamp(28px, 4vw, 48px);
-    background: #ffffff;
-    border-radius: 24px;
-    box-shadow: 0 20px 50px -36px rgba(13, 13, 13, 0.4);
-  }
-
   h2 {
-    font-size: 20px;
+    font-size: 13px;
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
   }
 
   .about__text {
@@ -332,8 +389,6 @@ const columns = project.images.length >= 5 ? 3 : 2;
     flex-direction: column;
     gap: 1em;
     max-width: 44em;
-    font-size: 17px;
-    color: var(--muted);
   }
 
   .about__text p:first-child {
@@ -341,41 +396,25 @@ const columns = project.images.length >= 5 ? 3 : 2;
     color: var(--ink);
   }
 
-  @media (max-width: 760px) {
-    .about {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  /* Case study for featured projects: key numbers, then brief / what I did / decisions / result */
-  .case {
-    margin: 20px 0 clamp(48px, 6vw, 72px);
-    padding: clamp(28px, 4vw, 48px);
-    background: #ffffff;
-    border-radius: 24px;
-    box-shadow: 0 20px 50px -36px rgba(13, 13, 13, 0.4);
-  }
-
+  /* Key numbers, then brief / what I did / decisions / result */
   .case__stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 12px;
-    margin: 0 0 clamp(12px, 2vw, 20px);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px clamp(28px, 4vw, 56px);
+    margin: 0 0 clamp(16px, 2vw, 24px);
   }
 
   .case__stats div {
     display: flex;
     flex-direction: column-reverse;
     justify-content: flex-end;
-    gap: 6px;
-    padding: 20px 22px;
-    background: var(--light);
-    border-radius: 16px;
+    gap: 4px;
+    max-width: 14em;
   }
 
   .case__stats dd {
     margin: 0;
-    font-size: clamp(32px, 3.4vw, 44px);
+    font-size: clamp(32px, 3.4vw, 48px);
     font-weight: 600;
     letter-spacing: -0.04em;
     line-height: 1;
@@ -389,16 +428,16 @@ const columns = project.images.length >= 5 ? 3 : 2;
 
   .case__row {
     display: grid;
-    grid-template-columns: 1fr 2.2fr;
-    gap: 12px clamp(24px, 5vw, 72px);
-    padding: clamp(20px, 2.6vw, 28px) 0;
+    grid-template-columns: 1fr 3fr;
+    gap: 10px clamp(24px, 4vw, 56px);
+    padding: clamp(18px, 2.4vw, 26px) 0;
     border-top: 1px solid var(--line);
     font-size: 17px;
     color: var(--muted);
   }
 
-  .case__row:last-child {
-    padding-bottom: 0;
+  .case__row h2 {
+    padding-top: 4px;
   }
 
   .case__row p,
@@ -442,26 +481,6 @@ const columns = project.images.length >= 5 ? 3 : 2;
     }
   }
 
-  /* On phones, each key number sits beside its label in a compact row */
-  @media (max-width: 560px) {
-    .case__stats {
-      grid-template-columns: 1fr;
-      gap: 8px;
-    }
-    .case__stats div {
-      flex-direction: row-reverse;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 14px;
-      padding: 14px 18px;
-    }
-    .case__stats dd {
-      flex: none;
-      min-width: 2.2em;
-      font-size: 30px;
-    }
-  }
-
   .videos {
     margin-bottom: clamp(48px, 6vw, 72px);
   }
@@ -501,17 +520,11 @@ const columns = project.images.length >= 5 ? 3 : 2;
 
   .gallery {
     display: grid;
-    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(16px, 2vw, 24px);
     margin: 0;
     padding: 0;
     list-style: none;
-  }
-
-  @media (max-width: 1000px) {
-    .gallery {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
   }
 
   @media (max-width: 640px) {

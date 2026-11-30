@@ -6,7 +6,6 @@ import { site } from '../data/site';
 <Base title="Contact" description="Get in touch with Jefrey Jurado about a full-time role or a freelance project.">
   <div class="wrap">
     <section class="head">
-      <p class="head__tag">Contact</p>
       <h1>Let's talk.</h1>
       <p class="head__sub">
         Tell me about the role or project. I usually reply within a day or two.
@@ -91,27 +90,9 @@ import { site } from '../data/site';
 </script>
 
 <style>
-  /* Same brand gradient header card as the Work page, with the form on a white panel inside */
+  /* Plain type header on the light page, with the form on a white panel below */
   .head {
-    margin-top: 12px;
-    padding: clamp(32px, 4.5vw, 64px);
-    border-radius: 28px;
-    background:
-      radial-gradient(120% 90% at 100% 0%, rgba(242, 242, 242, 0.12), transparent 55%),
-      linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
-    color: var(--light);
-    box-shadow: 0 30px 60px -36px rgba(var(--brand-rgb), 0.6);
-  }
-
-  .head__tag {
-    display: inline-block;
-    padding: 5px 14px;
-    border: 1px solid rgba(242, 242, 242, 0.35);
-    border-radius: 999px;
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: rgba(242, 242, 242, 0.85);
+    padding-top: clamp(28px, 5vw, 64px);
   }
 
   h1 {
@@ -125,7 +106,7 @@ import { site } from '../data/site';
   .head__sub {
     max-width: 34em;
     font-size: clamp(16px, 1.4vw, 19px);
-    color: rgba(242, 242, 242, 0.85);
+    color: var(--muted);
   }
 
   .panel {
@@ -159,17 +140,19 @@ import { site } from '../data/site';
     display: flex;
     flex-direction: column;
     gap: 6px;
-    font-size: 14px;
-    color: var(--muted);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
   }
 
   input,
   textarea {
     width: 100%;
     padding: 13px 15px;
-    border: 1px solid var(--line);
+    /* Field edges at 3.4:1 on white (WCAG 1.4.11) */
+    border: 1px solid var(--grey);
     border-radius: 12px;
-    background: var(--light);
+    background: #ffffff;
     color: var(--ink);
     font: inherit;
     font-size: 16px;
@@ -185,7 +168,7 @@ import { site } from '../data/site';
   textarea:focus {
     outline: none;
     border-color: var(--brand);
-    background: #ffffff;
+    box-shadow: 0 0 0 2px var(--brand);
   }
 
   .form__trap {
@@ -201,6 +184,7 @@ import { site } from '../data/site';
   }
 
   .form__send {
+    min-height: 48px;
     padding: 13px 24px;
     border: 0;
     border-radius: 999px;

@@ -1,3 +1,5 @@
+@import '@fontsource-variable/schibsted-grotesk/index.css';
+
 /*
   Minimal design system: one typeface, and a five-colour palette
   (navy #0B2C5F, steel blue #2E4A7A, light grey #F2F2F2, grey #8C8C8C, near-black #0D0D0D).
@@ -21,7 +23,7 @@
   --line: #d6d6d6;
   --accent: var(--brand);
 
-  --font: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font: 'Schibsted Grotesk Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --gutter: clamp(20px, 4vw, 56px);
   --max: 1440px;
@@ -81,8 +83,10 @@ p {
 }
 
 :focus-visible {
+  /* Two-tone ring: the navy outline shows on light backgrounds, the light halo on navy ones (WCAG 2.4.7, 1.4.11). */
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+  box-shadow: 0 0 0 5px var(--light);
 }
 
 .wrap {
