@@ -2,11 +2,11 @@
   "title": "Roana @ 18 Debut Invitation",
   "group": "invitations",
   "featured": false,
-  "order": 30,
+  "order": 24,
   "client": "Private client",
   "category": "Debut Invitation",
   "year": "",
-  "summary": "Two-sided 5×7 lilac sparkle & violet rose card crafted for an 18th birthday celebration.",
+  "summary": "Two-sided 5×7 lilac sparkle & violet rose card crafted for an 18th birthday celebration. Print-ready artwork and styled mockups.",
   "products": [
     {
       "name": "Roana @ 18 Debut Invitation",
@@ -45,7 +45,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Places the debutante cover and full 18 Roses & 18 Candles roster side-by-side over softly lit white marble.",
-          "alt": "Overhead marble flat-lay mockup showing Roana at 18 front invitation and 18 Roses and 18 Candles back card beside a lavender envelope, lilac satin ribbon, and purple roses"
+          "alt": "Overhead marble flat-lay mockup showing Roana at 18 front invitation and 18 Roses and 18 Candles back card beside a lavender envelope, lilac satin ribbon, and purple roses",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/roana-debut/roana-debut-angled-mockup.jpg",
@@ -56,7 +58,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Shows how the violet glitter numerals and pearl debutante silhouette pop beside metallic lilac stationery.",
-          "alt": "Three-quarter studio mockup of Roana at 18 debut invitation leaned against a metallic lilac envelope with pastel purple roses and warm studio rim lighting"
+          "alt": "Three-quarter studio mockup of Roana at 18 debut invitation leaned against a metallic lilac envelope with pastel purple roses and warm studio rim lighting",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/roana-debut/roana-debut-front-print.jpg",
@@ -67,7 +71,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Preserves every sparkle gradient inside the Roana @ 18 script and crisp Marriott Hotel Slough venue lettering.",
-          "alt": "Front print artwork for Roana at 18 debut on July 2 2023 at 5pm at Marriott Hotel Ditton Road Langley Slough with debutante silhouette and purple rose bouquet"
+          "alt": "Front print artwork for Roana at 18 debut on July 2 2023 at 5pm at Marriott Hotel Ditton Road Langley Slough with debutante silhouette and purple rose bouquet",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/roana-debut/roana-debut-back-print.jpg",
@@ -78,7 +84,9 @@
           "stack": false,
           "craft": "studio",
           "pitch": "Demonstrates clean dual-column guest list alignment framed by soft lavender bokeh and rose artwork.",
-          "alt": "Back print artwork for Roana at 18 listing all 18 Roses and 18 Candles guests below a purple rose bouquet and bokeh backdrop"
+          "alt": "Back print artwork for Roana at 18 listing all 18 Roses and 18 Candles guests below a purple rose bouquet and bokeh backdrop",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

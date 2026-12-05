@@ -1,0 +1,80 @@
+{
+  "title": "Nena's-Herald Insulin Coffee (21g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 18,
+  "client": "Nena's-Herald Health & Beauty Products",
+  "category": "Packaging · Amazon A+",
+  "year": "2022 – 2024",
+  "summary": "Formulated with Insulin Plant, Banaba & Ampalaya for daily metabolic balance. Amazon A+ listing modules, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Nena's-Herald Insulin Coffee (21g)",
+      "format": "21g Single-Serve Herbal Balance Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Formulated with Insulin Plant, Banaba & Ampalaya for daily metabolic balance",
+        "Enriched with Serpentina, Agaricus Mushroom, Mangosteen & Garcinia Cambogia",
+        "FDA Philippines & Halal Certified 21g single-serve sachet sweetened with Stevia"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-insulin-coffee/insulin-coffee-aplus-01-lifestyle.jpg",
+          "title": "Daily Herbal Balance",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Botanical Balance Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the forest-green sachet directly to sliced bitter melon (ampalaya), insulin plant leaves, and Stevia sweetness.",
+          "alt": "Nena's-Herald Insulin Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, roasted coffee beans, sliced green ampalaya, and botanical leaves",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-insulin-coffee/insulin-coffee-aplus-02-benefits.jpg",
+          "title": "Metabolic & Digestive Wellness Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Insulin Plant, Banaba & Ampalaya balance alongside Serpentina digestive support, FDA & Halal certification, and Stevia.",
+          "alt": "Nena's-Herald Insulin Coffee 21g pouch on travertine stone beside espresso mug, roasted beans, and sliced ampalaya above Herbal Metabolic Support, Digestive & Liver Wellness, FDA & Halal Certified, and Smooth Herbal Brew icons",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-insulin-coffee/insulin-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Frames vivid neon-lime & white typography across a deep botanical green curve above the 8-ingredient column and Laguna distributor block.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Insulin Coffee 21g featuring forest-green gradient, 8-herb ingredient column, FDA & Halal seals, steaming mug, and Laguna shop contact",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

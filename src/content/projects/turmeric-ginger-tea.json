@@ -2,11 +2,11 @@
   "title": "Premium Turmeric Ginger Tea (200g)",
   "group": "packaging",
   "featured": false,
-  "order": 20,
+  "order": 22,
   "client": "Noor's Gourmet Food",
   "category": "Packaging · Amazon A+",
   "year": "2021 – 2024",
-  "summary": "Blended with 100% natural Philippine turmeric & ginger roots for daily immunity.",
+  "summary": "Blended with 100% natural Philippine turmeric & ginger roots for daily immunity. Amazon A+ listing modules, the print-ready die-line and product renders.",
   "products": [
     {
       "name": "Premium Turmeric Ginger Tea (200g)",
@@ -44,7 +44,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Positions the herbal brew as a hot or iced citrus-and-honey ritual alongside vivid fresh turmeric and ginger rhizomes.",
-          "alt": "Noor's Premium Turmeric Ginger Tea 200g pouch on a sunlit wood table beside a glass mug of lemon-garnished golden turmeric tea, honey bowl with wooden dipper, and sliced fresh turmeric and ginger roots"
+          "alt": "Noor's Premium Turmeric Ginger Tea 200g pouch on a sunlit wood table beside a glass mug of lemon-garnished golden turmeric tea, honey bowl with wooden dipper, and sliced fresh turmeric and ginger roots",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/turmeric-ginger-tea/turmeric-ginger-tea-aplus-02-benefits.jpg",
@@ -55,7 +57,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Unifies raw sliced turmeric and ginger roots with four scannable wellness, Low Glycemic Cane Sugar, purity, and Halal claims.",
-          "alt": "Noor's Turmeric Ginger Tea 200g pouch on travertine stone beside sliced orange turmeric rhizomes, ginger slices, and golden spice bowl highlighting Soothing Warmth & Immunity, Low Glycemic Cane Sugar, 100% Natural Ingredients, and Halal Certified Quality"
+          "alt": "Noor's Turmeric Ginger Tea 200g pouch on travertine stone beside sliced orange turmeric rhizomes, ginger slices, and golden spice bowl highlighting Soothing Warmth & Immunity, Low Glycemic Cane Sugar, 100% Natural Ingredients, and Halal Certified Quality",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/turmeric-ginger-tea/turmeric-ginger-tea-studio-pouch.jpg",
@@ -66,7 +70,9 @@
           "stack": false,
           "craft": "studio",
           "pitch": "Demonstrates the rich saffron texture, soft frosted powder fades, crisp white script lettering, and realistic matte-pouch studio sheen.",
-          "alt": "Studio front render of Noor's Gourmet Food Premium Turmeric Ginger Tea 200g stand-up pouch with saffron powder-mist edges, script headline, brewed cup cutout, and turmeric spice bowl"
+          "alt": "Studio front render of Noor's Gourmet Food Premium Turmeric Ginger Tea 200g stand-up pouch with saffron powder-mist edges, script headline, brewed cup cutout, and turmeric spice bowl",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/turmeric-ginger-tea/turmeric-ginger-tea-print-dieline.jpg",
@@ -77,7 +83,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Highlights the powder-stipple gradient transitions, layered tea and root circular cutouts, and LGI cane sugar ingredient disclosure.",
-          "alt": "Flat print-ready front artwork for Noor's Premium Turmeric Ginger Tea 200g featuring saffron backdrop, powder-stipple header, circular tea and ginger insets, and Halal Prime seal"
+          "alt": "Flat print-ready front artwork for Noor's Premium Turmeric Ginger Tea 200g featuring saffron backdrop, powder-stipple header, circular tea and ginger insets, and Halal Prime seal",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/turmeric-ginger-tea/turmeric-ginger-tea-master-sheet.jpg",
@@ -88,7 +96,9 @@
           "stack": false,
           "craft": "composite",
           "pitch": "Stacks the 4-point immunity and LGI infographic directly above the flat die-line and 3D pouch render in one cohesive executive sheet.",
-          "alt": "Premium Turmeric Ginger Tea (200g) — Unified A+ & Pouch Presentation Sheet"
+          "alt": "Premium Turmeric Ginger Tea (200g) — Unified A+ & Pouch Presentation Sheet",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

@@ -26,9 +26,9 @@ export default config({
           description: 'Which Work page filter this project appears under.',
           options: [
             { label: 'Packaging', value: 'packaging' },
-            { label: 'Brochures', value: 'print' },
+            { label: 'Brochure', value: 'print' },
             { label: 'Invitations', value: 'invitations' },
-            { label: 'Social Media', value: 'social' },
+            { label: 'Social', value: 'social' },
           ],
           defaultValue: 'packaging',
         }),
@@ -84,6 +84,19 @@ export default config({
                   defaultValue: '',
                 }),
                 pitch: fields.text({ label: 'Client pitch', multiline: true }),
+                gloss: fields.text({
+                  label: 'English gloss',
+                  description: 'Social posts in Filipino only: one English line shown under the post.',
+                  multiline: true,
+                }),
+                lang: fields.select({
+                  label: 'Language of the post',
+                  options: [
+                    { label: 'English', value: '' },
+                    { label: 'Filipino', value: 'tl' },
+                  ],
+                  defaultValue: '',
+                }),
                 alt: fields.text({
                   label: 'Image description',
                   description: 'One sentence saying what the image shows, read out to blind visitors and used by Google.',
@@ -95,7 +108,7 @@ export default config({
           }),
           {
             label: 'Products',
-            description: 'Most case studies have one product; a product line (e.g. the coffee range) has several.',
+            description: 'One product per case study (the page shows the first).',
             itemLabel: (props) => props.fields.name.value || 'Product',
           },
         ),

@@ -1,12 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import WorkGrid from '../../components/WorkGrid.astro';
-import { featured, moreWork } from '../../data/projects';
+import { projects } from '../../data/projects';
 
-const sections = [
-  { id: 'featured', title: 'Featured', items: featured },
-  { id: 'more', title: 'More work', items: moreWork },
-].filter((s) => s.items.length > 0);
+const sections = [{ id: 'all', items: projects }];
 ---
 
 <Base title="Work" description="Selected work by Jefrey Jurado: packaging with Amazon A+ content, brochures, invitations and social media.">
@@ -34,10 +31,10 @@ const sections = [
   }
 
   h1 {
-    font-size: clamp(40px, 6vw, 88px);
-    font-weight: 600;
-    letter-spacing: -0.045em;
-    line-height: 0.95;
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
   }
 
   .head__sub {

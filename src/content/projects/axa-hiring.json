@@ -1,0 +1,72 @@
+{
+  "title": "AXA / LifePeaks Heaven · Recruitment",
+  "group": "social",
+  "featured": false,
+  "order": 103,
+  "client": "LifePeaks Heaven · AXA Philippines",
+  "category": "Social",
+  "year": "",
+  "summary": "Hiring posts for unit managers, financial advisors and admin staff, with role details people can read on a phone.",
+  "products": [
+    {
+      "name": "AXA / LifePeaks Heaven · Recruitment",
+      "format": "3 posts",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/axa-hiring/s6-mockup.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "In the feed",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "AXA / LifePeaks Heaven · Recruitment: three phones showing the posts on Facebook, Instagram and X.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/axa-hiring/s6-hiring-poster-1.jpg",
+          "title": "Unit managers",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "AXA is hiring unit managers. Benefits: 30–50k monthly compensation, highly paying variable commission, HMO and life insurance coverage, car loan subsidy, training and career development, travel incentives. Qualifications: passionate and effective leader, strong background in recruiting and developing people, sales management background preferred. Know You Can.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/axa-hiring/s6-hiring-poster-2.jpg",
+          "title": "Financial advisors",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "AXA and LifePeaks Heaven: Experience the difference. We're hiring financial advisors. Come and join our team. Know You Can.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/axa-hiring/s6-hiring-poster-3.jpg",
+          "title": "Admin and recruitment",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "AXA: We're hiring an admin assistant and a recruitment specialist. Experience the difference. A laptop and coffee mug on a desk.",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

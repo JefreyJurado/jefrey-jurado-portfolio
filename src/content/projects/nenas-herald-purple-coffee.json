@@ -1,0 +1,80 @@
+{
+  "title": "Nena's-Herald Purple Coffee (21g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 12,
+  "client": "Nena's-Herald Health & Beauty Products",
+  "category": "Packaging · Amazon A+",
+  "year": "2022 – 2024",
+  "summary": "Enriched with Purple Corn Extract, Mangosteen & Grapeseed for potent antioxidant protection. Amazon A+ listing modules, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Nena's-Herald Purple Coffee (21g)",
+      "format": "21g Single-Serve Super Anti-Oxidant Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Enriched with Purple Corn Extract, Mangosteen & Grapeseed for potent antioxidant protection",
+        "Formulated with Moringa, Barley, Agaricus Mushroom & Ginseng for immune & weight support",
+        "FDA Philippines & Halal Certified 21g single-serve sachet sweetened with Stevia"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-purple-coffee/purple-coffee-aplus-01-lifestyle.jpg",
+          "title": "Antioxidant Daily Brew",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Superfood Ingredient Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the royal-violet sachet beside vibrant purple corn, mangosteen fruit, and moringa sprigs on a bright wooden table.",
+          "alt": "Nena's-Herald Purple Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, sliced mangosteen, purple corn cob with kernels, moringa sprigs, and roasted beans",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-purple-coffee/purple-coffee-aplus-02-benefits.jpg",
+          "title": "Antioxidant & Immune Support Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Purple Corn & Grapeseed antioxidants alongside Moringa, Barley & Ginseng vitality, FDA & Halal seals, and Stevia.",
+          "alt": "Nena's-Herald Purple Coffee 21g pouch on travertine stone beside espresso mug, roasted beans, purple corn cob, and moringa leaves above Powerful Antioxidant Blend, Immune & Weight Support, FDA & Halal Certified, and Smooth Herbal Brew icons",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-purple-coffee/purple-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Balances vivid yellow-and-white script lettering over deep royal violet alongside clear antioxidant benefits and ingredient disclosures.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Purple Coffee 21g featuring royal-violet gradient, Super Anti-Oxidant Coffee header, Benefits & Ingredients blocks, FDA & Halal seals, and Laguna shop contact",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

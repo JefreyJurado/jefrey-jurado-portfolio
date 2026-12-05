@@ -61,9 +61,9 @@ function rgbToHsl(r: number, g: number, b: number): [number, number, number] {
 // Filter buttons on the Work page, in display order.
 export const groups = {
   packaging: 'Packaging',
-  print: 'Brochures',
+  print: 'Brochure',
   invitations: 'Invitations',
-  social: 'Social Media',
+  social: 'Social',
 } as const;
 
 export type Group = keyof typeof groups;
@@ -80,6 +80,9 @@ interface ModuleEntry {
   craft: Craft;
   pitch: string;
   alt: string;
+  // Social posts in Filipino: an English line under the post, and the language of the alt text.
+  gloss?: string;
+  lang?: string;
 }
 
 interface ProductEntry {
@@ -112,6 +115,8 @@ export interface Module {
   craft: Craft;
   pitch: string;
   alt: string;
+  gloss: string;
+  lang: string;
 }
 
 export interface Product extends Omit<ProductEntry, 'modules'> {
@@ -128,20 +133,16 @@ export interface Project {
   year: string;
   summary: string;
   products: Product[];
-  // Card cover first, then up to two more pieces (full-width cards show three side by side).
+  // Card line under the title, e.g. "Packaging · 200g Clear Jar" or "Social · 6 posts".
+  kicker: string;
+  // The card cover (index 0); also the share-preview image.
   images: WorkImage[];
 }
 
-// The card cover is the first A+ banner (the lifestyle hero); a set without banners uses its presentation sheet.
-function cardPicks(products: Product[]): Module[] {
+// Card cover: the presentation sheet (master composite) if there is one, else the first A+ banner (spec §3).
+function cover(products: Product[]): Module | undefined {
   const all = products.flatMap((p) => p.modules);
-  const first = products.map((p) => p.modules.find((m) => m.stack) ?? p.modules.find((m) => m.craft === 'composite') ?? p.modules[0]);
-  // Several products: one piece from each. One product: hero, then a die-line and a studio render.
-  const picks =
-    products.length > 1
-      ? first
-      : [first[0], all.find((m) => m.craft === 'dieline'), all.find((m) => m.craft === 'studio'), ...all];
-  return [...new Set(picks.filter((m): m is Module => !!m))].slice(0, 3);
+  return all.find((m) => m.craft === 'composite') ?? all.find((m) => m.stack) ?? all[0];
 }
 
 async function toProject(file: string, entry: ProjectEntry): Promise<Project & { order: number }> {
@@ -154,13 +155,14 @@ async function toProject(file: string, entry: ProjectEntry): Promise<Project & {
       .map((m) => {
         const img = files[m.image!].default;
         keys.set(img, m.image!);
-        return { ...m, img, alt: m.alt?.trim() || `${p.name} — ${m.title}` };
+        return { ...m, img, alt: m.alt?.trim() || `${p.name} — ${m.title}`, gloss: m.gloss ?? '', lang: m.lang ?? '' };
       }),
   }));
-  const images = await Promise.all(
-    cardPicks(products).map(async (m) => ({ img: m.img, caption: m.title, alt: m.alt, tint: await tintOf(keys.get(m.img)!) })),
-  );
-  return { ...entry, slug, order: entry.order ?? 100, products, images };
+  const c = cover(products);
+  const images = c ? [{ img: c.img, caption: c.title, alt: c.alt, tint: await tintOf(keys.get(c.img)!) }] : [];
+  const format = entry.products[0]?.format.split(' · ')[0] ?? '';
+  const kicker = `${groups[entry.group]} · ${format}`;
+  return { ...entry, slug, order: entry.order ?? 100, products, images, kicker };
 }
 
 // A project stays hidden until it has at least one image (its cover).
@@ -168,7 +170,5 @@ const all = (await Promise.all(Object.entries(entries).map(([file, entry]) => to
   .filter((p) => p.images.length > 0)
   .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 
-export const featured = all.filter((p) => p.featured);
-export const moreWork = all.filter((p) => !p.featured);
-// Featured first, so next/previous on project pages follows the Work page order.
-export const projects = [...featured, ...moreWork];
+// One grid in the curated order (the import script numbers them); next/previous on a case page stays in its group.
+export const projects = all;

@@ -32,6 +32,9 @@
   --accent: var(--brand-text);
   /* How strongly a project's sampled tint shows behind its pieces */
   --tint-mix: 100%;
+  /* Frame behind the A+ stack and die-lines; lightbox backdrop (both themes) */
+  --stage: #e8e8e8;
+  --lightbox: rgba(8, 9, 12, 0.94);
 
   --font: 'Schibsted Grotesk Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
@@ -54,6 +57,7 @@
   --btn-bg-hover: #c4d6f6;
   --on-btn: #0b1a33;
   --tint-mix: 22%;
+  --stage: #1d2129;
 }
 
 *,

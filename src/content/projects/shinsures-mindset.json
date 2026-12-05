@@ -1,0 +1,124 @@
+{
+  "title": "SHInsures · Mindset quotes",
+  "group": "social",
+  "featured": true,
+  "order": 100,
+  "client": "SHInsures",
+  "category": "Social",
+  "year": "",
+  "summary": "Weekly quote posts that keep an independent life-insurance advisor's feed active between product posts.",
+  "products": [
+    {
+      "name": "SHInsures · Mindset quotes",
+      "format": "6 posts",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/shinsures-mindset/s1-mockup.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "In the feed",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures · Mindset quotes: three phones showing the posts on Facebook, Instagram and X.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s1-poster-2.jpg",
+          "title": "Sacrifice for your dream",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "If di ka willing mag-SAKRIPISYO para sa PANGARAP mo. Magsa-SAKRIPISYO ang PANGARAP mo. (In English: If you won't make sacrifices for your dream, your dream becomes the sacrifice.)",
+          "gloss": "If you won't make sacrifices for your dream, your dream becomes the sacrifice.",
+          "lang": "tl"
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s1-poster-3.jpg",
+          "title": "People with goals",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "“People with goals succeed because they know where they're going.” Three people smiling over a document.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s1-poster-4.jpg",
+          "title": "Prepare for the unexpected",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "Kapag hindi napaghandaan ang problemang hindi inaasahan, baka sumakit lang ang ulo at mauwi sa utangan. (In English: If you don't prepare for problems you didn't see coming, you may end up with a headache, and in debt.)",
+          "gloss": "If you don't prepare for problems you didn't see coming, you may end up with a headache, and in debt.",
+          "lang": "tl"
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s4-poster-11.jpg",
+          "title": "Reject rejection",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "Successful people reject rejection. — John C. Maxwell. A smiling graduate in cap and gown.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s4-poster-7.jpg",
+          "title": "Powerless without your reaction",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "“Do not get upset with people or situations, both are powerless without your reaction.”",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s4-poster-8.jpg",
+          "title": "Millennials and insurance",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "Di pa naman talaga kailangan ng MILLENIALS ang Life and Health Insurance. (In English: “Millennials don't really need life and health insurance yet.” (the post quotes this belief))",
+          "gloss": "“Millennials don't really need life and health insurance yet.” (the post quotes this belief)",
+          "lang": "tl"
+        },
+        {
+          "image": "/src/assets/work/shinsures-mindset/s4-mockup.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "In the feed",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures · Mindset quotes: three phones showing the posts on Facebook, Instagram and X.",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

@@ -22,42 +22,126 @@ ASSETS = ROOT / 'src/assets/work'
 CONTENT = ROOT / 'src/content/projects'
 MAX_EDGE = 2400  # Enough for the zoom view; Astro makes the smaller sizes.
 
-# slug, folder(s), page-level fields. Folders are relative to SRC.
+# slug, folder, page-level fields. Folders are relative to SRC. Order follows the Work grid.
 NOOR = {'year': '2021 – 2024'}  # client comes from each folder's brandName
+HERALD = {'client': "Nena's-Herald Health & Beauty Products", 'year': '2022 – 2024'}
+HC = 'Packaging-Design/Herbal Coffee'
 CASES = [
-    ('nenas-herald-coffee', [f'Packaging-Design/Herbal Coffee/{s}' for s in
-                             ['Herbal-Coffee', 'Collagen-Coffee', 'Inday-Coffee', 'Insulin-Coffee', 'Purple-Coffee', 'Tindog-Coffee']],
-     {'title': "Nena's Herald Coffee Line", 'client': "Nena's-Herald Health & Beauty Products", 'year': '2022 – 2024',
-      'featured': True, 'order': 1,
-      'summary': 'Six 21g herbal coffee sachets: Amazon A+ modules, flat print die-lines and one shared pack system.'}),
-    ('tofu-garlic-malunggay', ['Packaging-Design/Tofu-Garlic'], {**NOOR, 'featured': True, 'order': 2}),
-    ('blue-ternate-roselle-tea', ['Packaging-Design/Tea'], {**NOOR, 'featured': True, 'order': 3}),
-    ('banana-thins', ['Packaging-Design/Banana-Thins'], {'featured': True, 'order': 4}),
-    ('honest-farm-chicken', ['Packaging-Design/Chicken'], {'order': 10}),
-    ('peanut-butter', ['Packaging-Design/Peanut-Butter'], {**NOOR, 'order': 11}),
-    ('bignay-jam', ['Packaging-Design/Bignay-Jam'], {**NOOR, 'order': 12}),
-    ('calamansi-juice', ['Packaging-Design/Calamansi-Juice'], {**NOOR, 'order': 13}),
-    ('chili-garlic-paste', ['Packaging-Design/Chili-Garlic-Paste'], {'order': 14}),
-    ('chili-powder', ['Packaging-Design/Chilli-Powder'], {**NOOR, 'order': 15}),
-    ('paprika-powder', ['Packaging-Design/Paprika-Powder'], {**NOOR, 'order': 16}),
-    ('frizzled-mushroom', ['Packaging-Design/Frizzled-Mushroom'], {**NOOR, 'order': 17}),
-    ('coffee-with-moringa', ['Packaging-Design/Coffee-with-Moringa'], {**NOOR, 'order': 18}),
-    ('rice-coffee-with-moringa', ['Packaging-Design/Rice-Coffee-with-Moringa'], {**NOOR, 'order': 19}),
-    ('turmeric-ginger-tea', ['Packaging-Design/Turmeric'], {**NOOR, 'order': 20}),
-    ('brown-cane-sugar', ['Packaging-Design/Sugar-Cane'], {**NOOR, 'order': 21}),
-    ('smith-brochure', ['Brochure'], {'group': 'print', 'category': 'Brochure', 'year': '2019 – 2021',
-                                      'client': 'Secular Male Institute of the Two Hearts of Jesus and Mary',
-                                      'featured': True, 'order': 5}),
-    ('wilmark-marivic-wedding', ['Wedding-Invitation/wilmark-marivic-wedding-invitation-aplus'],
-     {'group': 'invitations', 'category': 'Wedding Invitation', 'year': '', 'client': 'Private client', 'featured': True, 'order': 6}),
-    ('roana-debut', ['Wedding-Invitation/roana-18-debut-invitation-aplus'],
-     {'group': 'invitations', 'category': 'Debut Invitation', 'year': '', 'client': 'Private client', 'order': 30}),
+    ('tofu-garlic-malunggay', 'Packaging-Design/Tofu-Garlic', {**NOOR, 'featured': True}),
+    ('blue-ternate-roselle-tea', 'Packaging-Design/Tea', {**NOOR, 'featured': True}),
+    ('smith-brochure', 'Brochure', {'group': 'print', 'category': 'Brochure', 'year': '2019 – 2021', 'featured': True,
+                                    'client': 'Secular Male Institute of the Two Hearts of Jesus and Mary (SMITH)'}),
+    ('banana-thins', 'Packaging-Design/Banana-Thins', {'featured': True}),
+    ('nenas-herald-herbal-coffee', f'{HC}/Herbal-Coffee', {**HERALD, 'featured': True}),
+    ('wilmark-marivic-wedding', 'Wedding-Invitation/wilmark-marivic-wedding-invitation-aplus',
+     {'group': 'invitations', 'category': 'Wedding Invitation', 'client': 'Private client', 'featured': True}),
+    ('peanut-butter', 'Packaging-Design/Peanut-Butter', NOOR),
+    ('honest-farm-chicken', 'Packaging-Design/Chicken', {}),
+    ('nenas-herald-collagen-coffee', f'{HC}/Collagen-Coffee', HERALD),
+    ('bignay-jam', 'Packaging-Design/Bignay-Jam', NOOR),
+    ('calamansi-juice', 'Packaging-Design/Calamansi-Juice', NOOR),
+    ('nenas-herald-purple-coffee', f'{HC}/Purple-Coffee', HERALD),
+    ('chili-garlic-paste', 'Packaging-Design/Chili-Garlic-Paste', {}),
+    ('chili-powder', 'Packaging-Design/Chilli-Powder', NOOR),
+    ('nenas-herald-inday-coffee', f'{HC}/Inday-Coffee', HERALD),
+    ('paprika-powder', 'Packaging-Design/Paprika-Powder', NOOR),
+    ('frizzled-mushroom', 'Packaging-Design/Frizzled-Mushroom', NOOR),
+    ('nenas-herald-insulin-coffee', f'{HC}/Insulin-Coffee', HERALD),
+    ('coffee-with-moringa', 'Packaging-Design/Coffee-with-Moringa', NOOR),
+    ('rice-coffee-with-moringa', 'Packaging-Design/Rice-Coffee-with-Moringa', NOOR),
+    ('nenas-herald-tindog-coffee', f'{HC}/Tindog-Coffee', HERALD),
+    ('turmeric-ginger-tea', 'Packaging-Design/Turmeric', NOOR),
+    ('brown-cane-sugar', 'Packaging-Design/Sugar-Cane', NOOR),
+    ('roana-debut', 'Wedding-Invitation/roana-18-debut-invitation-aplus',
+     {'group': 'invitations', 'category': 'Debut Invitation', 'client': 'Private client'}),
 ]
 
-SOCIAL_SETS = {
-    **{i: ('SHInsures — insurance quote posts', 'SHInsures / insurance advisor') for i in range(1, 6)},
-    6: ('LifePeaks Heaven — AXA hiring campaign', 'LifePeaks Heaven · AXA Philippines advisor team'),
-    **{i: ('SMITH — liturgical feast days', 'Secular Male Institute of the Two Hearts of Jesus and Mary') for i in range(7, 10)},
+# Social media (no instruction files): 9 folders grouped into 5 campaigns, per Marites' owner-approved addendum.
+# posts: folder -> [(file stem, title, full words for the alt text, English gloss or '' , lang)]
+SOCIAL = [
+    ('shinsures-mindset', 'SHInsures · Mindset quotes', [1, 4],
+     'Weekly quote posts that keep an independent life-insurance advisor\'s feed active between product posts.'),
+    ('shinsures-why-insure', 'SHInsures · Why life insurance', [2],
+     'Three posts that answer "why buy life insurance now?" with one emotional hook each.'),
+    ('shinsures-investing', 'SHInsures · Investing basics', [3, 5],
+     "Investing ideas explained with everyday images (cookies, Noah's ark, road signs) for first-time investors."),
+    ('axa-hiring', 'AXA / LifePeaks Heaven · Recruitment', [6],
+     'Hiring posts for unit managers, financial advisors and admin staff, with role details people can read on a phone.'),
+    ('smith-liturgical', 'SMITH · Feasts & events', [7, 8, 9],
+     "Feast-day graphics and event posts for a religious institute, using the Church calendar's own colours."),
+]
+SOCIAL_CLIENT = {1: 'SHInsures', 4: 'SHInsures', 2: 'SHInsures', 3: 'SHInsures', 5: 'SHInsures',
+                 6: 'LifePeaks Heaven · AXA Philippines', 7: 'Secular Male Institute of the Two Hearts of Jesus and Mary (SMITH)'}
+POSTS = {
+    1: [('Poster_2', 'Sacrifice for your dream',
+         'If di ka willing mag-SAKRIPISYO para sa PANGARAP mo. Magsa-SAKRIPISYO ang PANGARAP mo.',
+         "If you won't make sacrifices for your dream, your dream becomes the sacrifice.", 'tl'),
+        ('Poster_3', 'People with goals',
+         "\u201cPeople with goals succeed because they know where they're going.\u201d Three people smiling over a document.", '', ''),
+        ('Poster_4', 'Prepare for the unexpected',
+         'Kapag hindi napaghandaan ang problemang hindi inaasahan, baka sumakit lang ang ulo at mauwi sa utangan.',
+         "If you don't prepare for problems you didn't see coming, you may end up with a headache, and in debt.", 'tl')],
+    4: [('Poster_11', 'Reject rejection', 'Successful people reject rejection. — John C. Maxwell. A smiling graduate in cap and gown.', '', ''),
+        ('Poster_7', 'Powerless without your reaction',
+         '\u201cDo not get upset with people or situations, both are powerless without your reaction.\u201d', '', ''),
+        ('Poster_8', 'Millennials and insurance',
+         'Di pa naman talaga kailangan ng MILLENIALS ang Life and Health Insurance.',
+         "\u201cMillennials don't really need life and health insurance yet.\u201d (the post quotes this belief)", 'tl')],
+    2: [('Poster_7', 'Your kids won\'t go hungry',
+         "The purpose of life insurance is simple: if God calls you home today, your kids won't go hungry. A child on his father's shoulders.", '', ''),
+        ('Poster_8', 'Ten years too early',
+         "Life Insurance: it's cheaper to buy 10 years too early than 1 minute too late. A hand holding an alarm clock.", '', ''),
+        ('Poster_9', 'A safety net',
+         "You don't buy life insurance because you are going to die, but because those you love are going to live. "
+         "In case you can't be there to catch them, make sure you leave a safety net.", '', '')],
+    3: [('Poster_10', 'Always plan ahead', '\u201cAlways PLAN AHEAD.\u201d It wasn\'t raining when Noah built the ark. A wooden ark.', '', ''),
+        ('Poster_12', 'Investing is like cookies', 'Why investing is like eating cookies? A stack of chocolate chip cookies.', '', ''),
+        ('Poster_13', 'The longer the cookie is dipped',
+         'The longer the cookie is dipped in milk, the yummier it gets. Based on history, markets really drop during a crisis, '
+         'but they recover, and usually the recovery is strong and sustained. This represents a rare opportunity for long term investors.', '', '')],
+    5: [('Poster_1', 'Four investment questions',
+         'My criteria for investment is four things: What is the project? Who are the partners? What is the financing? Who will manage it?', '', ''),
+        ('Poster_3', 'Productive in your 20s and 30s',
+         'At 20 or 30 years old dapat PRODUCTIVE ka. Yan kasi ang crucial. Bago mag 40 dapat unti-unti ka nang nagbabawas ng trabaho '
+         'para pagdating mo ng 50 to 60 years old, nagrerelax ka na lang.',
+         "In your 20s and 30s, be productive; that's the crucial stretch. Before 40, start easing off so that by 50 to 60 you can just relax.", 'tl'),
+        ('Poster_5', 'Stay diversified',
+         "I'm worried I might lose my investment. What do I do? Stay diversified. Diversifying your investment portfolio means moving your "
+         'funds to different investment types. This would help protect your funds during extreme ups and downs of the market.', '', '')],
+    6: [('Hiring_Poster_1', 'Unit managers',
+         'AXA is hiring unit managers. Benefits: 30–50k monthly compensation, highly paying variable commission, HMO and life insurance '
+         'coverage, car loan subsidy, training and career development, travel incentives. Qualifications: passionate and effective leader, '
+         'strong background in recruiting and developing people, sales management background preferred. Know You Can.', '', ''),
+        ('Hiring_Poster_2', 'Financial advisors',
+         "AXA and LifePeaks Heaven: Experience the difference. We're hiring financial advisors. Come and join our team. Know You Can.", '', ''),
+        ('Hiring_Poster_3', 'Admin and recruitment',
+         "AXA: We're hiring an admin assistant and a recruitment specialist. Experience the difference. A laptop and coffee mug on a desk.", '', '')],
+    7: [('All-Saints', 'All Saints',
+         'November 1. The Solemnity of All Saints. \u201cTo be a saint is not a privilege of a few… all of us in baptism have the inheritance '
+         'of being able to become saints. Sanctity is a vocation for everyone.\u201d — Pope Francis', '', ''),
+        ('Ash_Wednesday', 'Ash Wednesday',
+         'Ash Wednesday. \u201cAll go to the same place; all come from dust, and to dust all return.\u201d Ecclesiastes 3:20. '
+         'A priest in violet vestments holding a bowl of ashes.', '', ''),
+        ('SMITH_Feasts_Exaltation_of_the_cross', 'Exaltation of the Holy Cross',
+         'Feast of the Exaltation of the Holy Cross, September 14. \u201cFor God did not send his Son into the world to condemn the world, '
+         'but that the world might be saved through Him.\u201d John 3:17', '', '')],
+    8: [('Laetare_Sunday', 'Laetare Sunday',
+         'Laetare Sunday. \u201cRejoice, Jerusalem, and all who love her. Be joyful, all who were in mourning; exult and be satisfied at her '
+         'consoling breast.\u201d Isaiah 66:10–11', '', ''),
+        ('The_Annunciation', 'The Annunciation',
+         'Solemnity of the Annunciation of the Lord. \u201cBehold, I am the handmaid of the Lord. May it be done to me according to your '
+         'word.\u201d Luke 1:38', '', ''),
+        ('The_Holy_Trinity', 'The Most Holy Trinity',
+         'Solemnity of the Most Holy Trinity, over a round stained-glass window. \u201cThe grace of the Lord Jesus Christ, the love of God, '
+         'and the communion of the Holy Spirit be with all of you.\u201d 2 Corinthians 13:14', '', '')],
+    9: [('Mass_for_the_dead_5x4', 'Novena Masses',
+         'Novena Masses for the Faithful Departed (Missa Pro Defunctis), November 2–11, 2022, every 6 pm at Two Hearts Chapel.', '', ''),
+        ('SMITH_Vigil_2', 'Reparation vigil',
+         'Join us: Communion of Reparation Vigil in honour of the Most Sacred Heart of Jesus and the Immaculate Heart of Mary, '
+         '5–6 May 2023, from 8 pm at Two Hearts Chapel. Holy Mass, Rosary, Eucharistic Adoration.', '', ''),
+        ('SMITH_Vocation_Updated', 'Vocations and scholarship',
+         'SMITH is now accepting vocations, with a scholarship program at Mater Redemptoris Collegium, enrolling for AY 2022–2023: '
+         'Bachelor of Arts in Communication, and Bachelor of Arts in Religious and Values Education.', '', '')],
 }
 
 
@@ -104,6 +188,8 @@ def import_product(slug: str, folder: Path) -> dict:
             'craft': a['craftRole'] or '',
             'pitch': a['clientPitch'],
             'alt': alts.get(name) or f"{data['productName']} — {a['title']}",
+            'gloss': '',
+            'lang': '',
         })
     return {
         'name': data['productName'],
@@ -119,6 +205,15 @@ def write(slug: str, entry: dict) -> None:
     (CONTENT / f'{slug}.json').write_text(json.dumps(entry, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 
+def lead(group: str, product: dict) -> str:
+    """One client-facing line (the folders' own lead copy is addressed to Jefrey). Client and format sit in the specs."""
+    hl = product['highlights'][0].rstrip('.')
+    hl = hl[0].upper() + hl[1:]
+    if group == 'packaging':
+        return f'{hl}. Amazon A+ listing modules, the print-ready die-line and product renders.'
+    return f'{hl}. Print-ready artwork and styled mockups.'
+
+
 def main() -> None:
     for p in list(ASSETS.iterdir()) if ASSETS.exists() else []:
         shutil.rmtree(p)
@@ -126,55 +221,52 @@ def main() -> None:
         p.unlink()
     CONTENT.mkdir(parents=True, exist_ok=True)
 
-    for slug, folders, page in CASES:
-        products = [import_product(slug, SRC / f) for f in folders]
-        first = products[0]
-        brand = first.pop('_brand')
-        for p in products[1:]:
-            p.pop('_brand')
-        hl = first['highlights'][0].rstrip('.')
+    order = 0
+    for slug, folder, page in CASES:
+        order += 1
+        product = import_product(slug, SRC / folder)
+        brand = product.pop('_brand')
+        group = page.get('group', 'packaging')
+        # One spelling for the Noor's range (the source folders spell it three ways).
+        client = page.get('client', "Noor's Gourmet Food" if brand.lower().startswith('noor') else brand)
         write(slug, {
-            'title': page.get('title', first['name']),
-            'group': page.get('group', 'packaging'),
+            'title': product['name'],
+            'group': group,
             'featured': page.get('featured', False),
-            'order': page.get('order', 100),
-            # One spelling for the Noor's range (the source folders spell it three ways).
-            'client': page.get('client', "Noor's Gourmet Food" if brand.lower().startswith('noor') else brand),
+            'order': order,
+            'client': client,
             'category': page.get('category', 'Packaging · Amazon A+'),
             'year': page.get('year', ''),
-            'summary': page.get('summary', f'{hl}.'),
-            'products': products,
+            'summary': lead(group, product),
+            'products': [product],
         })
 
-    # Social media: no instruction files, so each numbered folder becomes one set.
-    sets = []
-    for i in range(1, 10):
-        folder = SRC / 'Social-Media-Post' / str(i)
-        name, client = SOCIAL_SETS[i]
-        files = sorted(folder.glob('*.jpg'), key=lambda f: (not f.stem.startswith('S'), f.stem))
-        modules = []
-        for f in files:
-            out = f'set-{i}-{f.stem.lower().replace("_", "-")}.jpg'
-            save_master(f, ASSETS / 'social-media-posts' / out)
-            mock = f.stem == f'S{i}'
-            label = f.stem.replace('SMITH_', '').replace('Feasts_', '').replace('_', ' ')
-            modules.append({
-                'image': f'/src/assets/work/social-media-posts/{out}',
-                'title': 'Facebook, Instagram and X preview' if mock else label,
-                'subtitle': 'Platform mockup' if mock else 'Feed post',
-                'role': '', 'dimensions': '', 'stack': False,
-                'craft': 'composite' if mock else '',
-                'pitch': '',
-                'alt': (f'{name}: three phones showing the posts on Facebook, Instagram and X' if mock
-                        else f'{name}: {label} social media post'),
-            })
-        sets.append({'name': name, 'format': client, 'highlights': [], 'specs': [], 'modules': modules})
-    write('social-media-posts', {
-        'title': 'Social Media Posts', 'group': 'social', 'featured': False, 'order': 40,
-        'client': 'SHInsures, LifePeaks Heaven (AXA) and SMITH', 'category': 'Social Media', 'year': '2019 – 2024',
-        'summary': 'Nine post sets for an insurance advisor, an AXA hiring drive and a Catholic institute, shown in the feed.',
-        'products': sets,
-    })
+    for n, (slug, title, folders, context) in enumerate(SOCIAL):
+        hero, posts, feed = None, [], []
+        for i in folders:
+            folder = SRC / 'Social-Media-Post' / str(i)
+            mock = f'S{i}'
+            save_master(folder / f'{mock}.jpg', ASSETS / slug / f's{i}-mockup.jpg')
+            m = {'image': f'/src/assets/work/{slug}/s{i}-mockup.jpg', 'title': 'Facebook, Instagram and X preview',
+                 'subtitle': 'In the feed', 'role': '', 'dimensions': '', 'stack': False, 'craft': 'composite', 'pitch': '',
+                 'alt': f'{title}: three phones showing the posts on Facebook, Instagram and X.', 'gloss': '', 'lang': ''}
+            if hero is None:
+                hero = m
+            else:
+                feed.append(m)
+            for stem, ptitle, words, gloss, lang in POSTS[i]:
+                out = f's{i}-{stem.lower().replace("_", "-")}.jpg'  # folder prefix: Poster_3/7/8 repeat across folders
+                save_master(folder / f'{stem}.jpg', ASSETS / slug / out)
+                posts.append({'image': f'/src/assets/work/{slug}/{out}', 'title': ptitle, 'subtitle': 'Feed post',
+                              'role': '', 'dimensions': '', 'stack': False, 'craft': '', 'pitch': '',
+                              'alt': words + (f' (In English: {gloss})' if gloss else ''), 'gloss': gloss, 'lang': lang})
+        write(slug, {
+            'title': title, 'group': 'social', 'featured': n == 0, 'order': 100 + n,
+            'client': SOCIAL_CLIENT[folders[0]], 'category': 'Social', 'year': '',
+            'summary': context,
+            'products': [{'name': title, 'format': f'{len(posts)} posts', 'highlights': [], 'specs': [],
+                          'modules': [hero, *posts, *feed]}],
+        })
 
 
 if __name__ == '__main__':

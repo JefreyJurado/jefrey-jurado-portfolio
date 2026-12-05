@@ -1,0 +1,80 @@
+{
+  "title": "Nena's-Herald Tindog Coffee (21g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 21,
+  "client": "Nena's-Herald Health & Beauty Products",
+  "category": "Packaging · Amazon A+",
+  "year": "2022 – 2024",
+  "summary": "Formulated with Tongkat Ali, Maca Root & Ginseng for lasting daily stamina & energy. Amazon A+ listing modules, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Nena's-Herald Tindog Coffee (21g)",
+      "format": "21g Single-Serve Vitality Blend Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Formulated with Tongkat Ali, Maca Root & Ginseng for lasting daily stamina & energy",
+        "Enriched with Agaricus Mushroom, Grapeseed & Mangosteen for cognitive support",
+        "FDA Philippines & Halal Certified 21g single-serve sachet sweetened with Stevia"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-tindog-coffee/tindog-coffee-aplus-01-lifestyle.jpg",
+          "title": "Daily Stamina & Vitality",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Root Energy Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the bold charcoal sachet beside fresh maca bulbs, ginseng slices, and steaming black coffee with high-contrast stamina icons.",
+          "alt": "Nena's-Herald Tindog Coffee 21g matte-charcoal pouch on a sunlit wood table beside glass and ceramic espresso mugs, sliced maca root, ginseng slices, and roasted coffee beans",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-tindog-coffee/tindog-coffee-aplus-02-benefits.jpg",
+          "title": "Stamina, Memory & Stevia Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases Tongkat Ali & Maca stamina, Agaricus & Grapeseed focus support, FDA & Halal seals, and Stevia sweetness.",
+          "alt": "Nena's-Herald Tindog Coffee 21g pouch on travertine stone beside espresso mug, roasted beans, and sliced maca root above Daily Stamina & Vitality, Memory & Focus Support, FDA & Halal Certified, and Smooth Herbal Brew icons",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-tindog-coffee/tindog-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Blends bold fitness silhouette imagery into a matte-black curve with gold block lettering and the 11-herb ingredient column.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Tindog Coffee 21g featuring charcoal fitness portrait backdrop, 11-ingredient list, FDA & Halal seals, and Laguna shop contact",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

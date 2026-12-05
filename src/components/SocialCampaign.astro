@@ -1,0 +1,179 @@
+---
+// A social campaign page body (Marites' social addendum §2): the 3-phone mockup as the hero, the flat posts at their
+// own ratio and one shared height (a snap-scrolling row on phones), then any extra mockups as "In the feed".
+// Filipino posts carry an English gloss under them. Every image opens the page's zoom viewer.
+import { Image, getImage } from 'astro:assets';
+import type { Module, Product } from '../data/projects';
+
+interface Props {
+  product: Product;
+}
+
+const { product } = Astro.props;
+const [hero, ...rest] = product.modules;
+const posts = rest.filter((m) => m.craft !== 'composite');
+const feed = rest.filter((m) => m.craft === 'composite');
+const square = hero.img.width / hero.img.height < 1.2;
+
+const full = async (m: Module) =>
+  (await getImage({ src: m.img, width: Math.min(2000, m.img.width), format: 'webp', quality: 82 })).src;
+const zoom = new Map(await Promise.all(product.modules.map(async (m) => [m, await full(m)] as const)));
+const caption = (m: Module) => [m.title, m.subtitle].filter(Boolean).join(' — ');
+// Posts are 320px tall on desktop, 260 on tablets, 82vw wide on phones.
+const postSizes = (m: Module) => {
+  const r = m.img.width / m.img.height;
+  return `(max-width: 639px) 82vw, (max-width: 1023px) ${Math.round(260 * r)}px, ${Math.round(320 * r)}px`;
+};
+---
+
+<div class:list={['hero', { 'hero--square': square }]}>
+  <button type="button" class="zoom" data-full={zoom.get(hero)} data-caption={caption(hero)} aria-label={`Enlarge: ${hero.title}`}>
+    <Image
+      src={hero.img}
+      alt={hero.alt}
+      widths={[480, 720, 970, 1440]}
+      sizes={square ? '(max-width: 760px) 88vw, 720px' : '(max-width: 1040px) 88vw, 970px'}
+      loading="eager"
+      fetchpriority="high"
+    />
+  </button>
+</div>
+
+<h2 class="label">The posts <span class="muted">{posts.length}</span></h2>
+<div class="posts">
+  {
+    posts.map((m) => (
+      <figure lang={m.lang || undefined} style={`--r: ${m.img.width / m.img.height}`}>
+        <button type="button" class="zoom" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Enlarge: ${m.title}`}>
+          <Image src={m.img} alt={m.alt} widths={[300, 420, 640, 960]} sizes={postSizes(m)} loading="lazy" />
+        </button>
+        {m.gloss && <figcaption lang="en">In English: {m.gloss}</figcaption>}
+      </figure>
+    ))
+  }
+</div>
+
+{
+  feed.length > 0 && (
+    <>
+      <h2 class="label">In the feed</h2>
+      <div class="feed">
+        {feed.map((m) => (
+          <button type="button" class="zoom" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Enlarge: ${m.title}`}>
+            <Image src={m.img} alt={m.alt} widths={[400, 640, 1000]} sizes="(max-width: 767px) 92vw, 500px" loading="lazy" />
+          </button>
+        ))}
+      </div>
+    </>
+  )
+}
+
+<style>
+  .zoom {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+  }
+
+  .zoom img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero {
+    padding: 24px;
+    background: var(--stage);
+    border-radius: 16px;
+  }
+
+  .hero .zoom {
+    max-width: 970px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .hero--square .zoom {
+    max-width: 720px;
+  }
+
+  .label {
+    display: flex;
+    gap: 10px;
+    margin: 48px 0 16px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Same height for every post, so widths follow each image's own ratio */
+  .posts {
+    --h: 320px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  @media (max-width: 1023px) {
+    .posts {
+      --h: 260px;
+    }
+  }
+
+  .posts figure {
+    width: calc(var(--h) * var(--r));
+    margin: 0;
+  }
+
+  .posts .zoom {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .posts figcaption {
+    padding-top: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--muted);
+  }
+
+  /* Phones: one row that snaps post by post, the next one peeking in */
+  @media (max-width: 639px) {
+    .posts {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      margin: 0 calc(-1 * var(--gutter));
+      padding: 0 var(--gutter) 8px;
+      scroll-padding: 0 var(--gutter);
+    }
+    .posts figure {
+      flex: none;
+      width: 82vw;
+      scroll-snap-align: start;
+    }
+  }
+
+  .feed {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  @media (max-width: 767px) {
+    .feed {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .feed .zoom {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+</style>

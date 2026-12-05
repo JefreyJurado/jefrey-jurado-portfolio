@@ -1,8 +1,7 @@
 ---
-// Filter chips and the bento grid of project cards, shared by the home page and the Work page.
+// Filter chips and the grid of project cards, shared by the home page and the Work page.
 import ProjectCard from './ProjectCard.astro';
 import { groups, type Project } from '../data/projects';
-import { sizesFor } from '../lib/layout';
 
 interface Props {
   // One grid per section. A section without a title shows its heading to screen readers only.
@@ -11,6 +10,7 @@ interface Props {
 
 const { sections } = Astro.props;
 const all = sections.flatMap((s) => s.items);
+// A chip only shows when its group has work in it.
 const filters = Object.entries(groups)
   .map(([key, label]) => ({ key, label, count: all.filter((p) => p.group === key).length }))
   .filter((f) => f.count > 0);
@@ -34,64 +34,53 @@ const filters = Object.entries(groups)
 </div>
 
 {
-  sections.map((section, s) => {
-    const sizes = sizesFor(section.items.length);
-    return (
-      <section class="group" aria-labelledby={`group-${section.id}`}>
-        <div class:list={['group__head', { sr: !section.title }]}>
-          <h2 id={`group-${section.id}`}>{section.title ?? 'Work'}</h2>
-          <span class="muted" data-count>
-            {section.items.length} projects
-          </span>
-        </div>
-        <div class="grid">
-          {section.items.map((p, i) => (
-            <ProjectCard
-              slug={p.slug}
-              group={p.group}
-              title={p.title}
-              category={p.category}
-              year={p.year}
-              images={p.images}
-              size={sizes[i]}
-              index={s === 0 ? i : 99}
-            />
-          ))}
-        </div>
-      </section>
-    );
-  })
+  sections.map((section, s) => (
+    <section class="group" aria-labelledby={`group-${section.id}`}>
+      <div class:list={['group__head', { sr: !section.title }]}>
+        <h2 id={`group-${section.id}`}>{section.title ?? 'Work'}</h2>
+        <span class="muted" data-count>
+          {section.items.length} projects
+        </span>
+      </div>
+      <div class="grid">
+        {section.items.map((p, i) => (
+          <ProjectCard project={p} eager={s === 0 && i === 0} />
+        ))}
+      </div>
+    </section>
+  ))
 }
 </div>
 
 <script>
-  import { sizesFor } from '../lib/layout';
-
   const buttons = document.querySelectorAll<HTMLButtonElement>('.filter');
   const groups = [...document.querySelectorAll<HTMLElement>('.group')];
 
   function apply(filter: string) {
     groups.forEach((group) => {
       const cards = [...group.querySelectorAll<HTMLElement>('[data-group]')];
-      const visible = cards.filter((card) => filter === 'all' || card.dataset.group === filter);
-      cards.forEach((card) => (card.hidden = !visible.includes(card)));
-      // Re-flow the large/small rhythm for whichever cards are left, and hide a section left empty.
-      sizesFor(visible.length).forEach((size, i) => (visible[i].dataset.size = size));
-      group.hidden = visible.length === 0;
-      group.querySelector('[data-count]')!.textContent =
-        `${visible.length} ${visible.length === 1 ? 'project' : 'projects'}`;
+      let shown = 0;
+      cards.forEach((card) => {
+        card.hidden = filter !== 'all' && card.dataset.group !== filter;
+        if (!card.hidden) shown++;
+      });
+      group.hidden = shown === 0;
+      group.querySelector('[data-count]')!.textContent = `${shown} ${shown === 1 ? 'project' : 'projects'}`;
     });
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
-    // Keep the choice in the URL so a filtered view can be shared, e.g. /work/?type=packaging
+    // Keep the choice in the URL so a filtered view can be shared, e.g. /work/?c=packaging
     const url = new URL(location.href);
-    if (filter === 'all') url.searchParams.delete('type');
-    else url.searchParams.set('type', filter);
+    url.searchParams.delete('type');
+    if (filter === 'all') url.searchParams.delete('c');
+    else url.searchParams.set('c', filter);
     history.replaceState(null, '', url);
   }
 
   buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.filter!)));
 
-  const initial = new URLSearchParams(location.search).get('type');
+  // ?type= is the v1 parameter; old shared links still filter.
+  const params = new URLSearchParams(location.search);
+  const initial = params.get('c') ?? params.get('type');
   if (initial && [...buttons].some((b) => b.dataset.filter === initial)) apply(initial);
 </script>
 
@@ -230,10 +219,24 @@ const filters = Object.entries(groups)
     letter-spacing: -0.03em;
   }
 
+  /* 3 columns from 1024px, 2 from 640px, 1 below */
   .grid {
     display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: clamp(40px, 5vw, 72px) clamp(16px, 2vw, 28px);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 24px;
+  }
+
+  @media (max-width: 1023px) {
+    .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 639px) {
+    .grid {
+      grid-template-columns: 1fr;
+      gap: 32px 16px;
+    }
   }
 
   .grid :global([hidden]) {

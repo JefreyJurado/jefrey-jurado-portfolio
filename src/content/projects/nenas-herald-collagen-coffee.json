@@ -1,0 +1,80 @@
+{
+  "title": "Nena's-Herald Collagen Coffee (21g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 9,
+  "client": "Nena's-Herald Health & Beauty Products",
+  "category": "Packaging · Amazon A+",
+  "year": "2022 – 2024",
+  "summary": "Enriched with Collagen & Glutathione plus Gotu Kola, Tongkat-Ali & Agaricus Mushroom. Amazon A+ listing modules, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Nena's-Herald Collagen Coffee (21g)",
+      "format": "21g Single-Serve Beauty Blend Sachet · FDA & Halal",
+      "highlights": [
+        "Enriched with Collagen & Glutathione plus Gotu Kola, Tongkat-Ali & Agaricus Mushroom",
+        "Smooth instant beauty brew dissolving cleanly in 150ml hot water",
+        "FDA Philippines & Halal Certified 21g single-serve sachet"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-collagen-coffee/collagen-coffee-aplus-01-lifestyle.jpg",
+          "title": "Radiant Skin in Every Sip",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Beauty Ritual Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Unites morning beauty vanity cues—rose petals, facial serum, and sunlit mug—with collagen, glutathione, and herbal mushroom callouts.",
+          "alt": "Nena's-Herald Collagen Coffee 21g pouch on a sunlit vanity table beside a creamy steaming mug, roasted coffee beans, rose petals, and skincare accessories",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-collagen-coffee/collagen-coffee-aplus-02-benefits.jpg",
+          "title": "Beauty Glow & Herbal Vitality Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Collagen & Glutathione beauty glow, Tongkat-Ali & Agaricus herbal vitality, FDA & Halal seals, and 150ml instant prep.",
+          "alt": "Nena's-Herald Collagen Coffee 21g pouch on travertine stone beside a steaming dark espresso mug and roasted beans above Beauty & Skin Glow, Herbal Vitality Blend, FDA & Halal Certified, and Quick & Delicious icons",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-collagen-coffee/collagen-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Showcases bold magenta-to-violet color blocking, lime-green script contrast, directions/ingredients hierarchy, and Laguna distributor card.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Collagen Coffee 21g featuring vibrant magenta-plum gradient, golden leaf silhouette mark, FDA & Halal seals, preparation directions, and ingredient block",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

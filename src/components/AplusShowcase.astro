@@ -1,174 +1,108 @@
 ---
-// One product of a case study, laid out the way each material folder's ShowcaseComponent / index.html asks:
-// the Amazon A+ banners stacked edge to edge at 970px (Desktop / Mobile preview), the print die-line beside the
-// studio render under the stack, the specs and highlights, then the presentation sheet. Every piece opens in the
-// page's zoom viewer (any button with class "zoom" and data-full).
+// One A+ case study body, the Astro port of each material folder's ShowcaseComponent.tsx / index.html, laid out per
+// Marites' v2 spec §4: the Amazon A+ banners stacked edge to edge at 970px on a stage (Desktop / Mobile preview),
+// then the print die-line beside the studio render, then the asset pitches folded away. Every piece is a button that
+// opens the page's zoom viewer (class "zoom", data-full = a 2000px WebP, never the original file).
 import { Image, getImage } from 'astro:assets';
 import type { Module, Product } from '../data/projects';
 
 interface Props {
   product: Product;
-  // Shown as a sub-heading when a case has several products (the coffee line).
-  named: boolean;
-  // The first product on the page loads its first banner at once (it is the page's main image).
-  first: boolean;
 }
 
-const { product, named, first } = Astro.props;
+const { product } = Astro.props;
 const mods = product.modules;
 const stack = mods.filter((m) => m.stack);
-const composite = mods.filter((m) => m.craft === 'composite');
 const rank = { dieline: 0, studio: 1, '': 2, composite: 3 } as const;
-// Below the stack: die-lines first, then the 3D/studio render (even when it is also an A+ banner), then the rest.
-const craft = mods
-  .filter((m) => m.craft !== 'composite' && (!m.stack || m.craft === 'studio'))
-  .sort((a, b) => rank[a.craft] - rank[b.craft]);
-// A set without banners (social posts) leads with its presentation sheet instead of ending on it.
-const leadSheet = stack.length === 0 ? composite : [];
-const endSheet = stack.length > 0 ? composite : [];
-const cols = Math.min(Math.max(craft.length, 1), 3);
+// Under the stack: die-lines, then the studio/3D render (even when it is also a banner), other pieces, the sheet last.
+const craft = mods.filter((m) => !m.stack || m.craft === 'studio').sort((a, b) => rank[a.craft] - rank[b.craft]);
+const ratio = (m: Module) => m.img.width / m.img.height;
+// Full width: a wide die-line (over 2:1), the presentation sheet, the die-line when the folder has no studio
+// render (spec §4.5), and a piece that would otherwise sit alone on its row.
+const hasStudio = craft.some((m) => m.craft === 'studio');
+const isFull = (m?: Module) => !m || ratio(m) > 2 || m.craft === 'composite' || (m.craft === 'dieline' && !hasStudio);
+const wide = new Set<Module>();
+let col = 0;
+craft.forEach((m, i) => {
+  if (isFull(m) || (col === 0 && isFull(craft[i + 1]))) {
+    wide.add(m);
+    col = 0;
+  } else col = (col + 1) % 2;
+});
+const pitches = mods.filter((m, i) => m.pitch && mods.findIndex((o) => o.title === m.title) === i);
 
-// The zoom viewer gets one large WebP rather than the original file.
 const full = async (m: Module) =>
   (await getImage({ src: m.img, width: Math.min(2000, m.img.width), format: 'webp', quality: 82 })).src;
 const zoom = new Map(await Promise.all(mods.map(async (m) => [m, await full(m)] as const)));
 const caption = (m: Module) => [m.title, m.subtitle].filter(Boolean).join(' — ');
-// A craft tile is 1/cols of the content column (max ~1240px), less the gaps; one column on phones.
-const craftSizes = `(max-width: 760px) 92vw, ${Math.round(1240 / cols)}px`;
+// Stack: 970px column inside the stage (1040 page - 2 x 24 padding). Craft: half or all of ~1000px.
+const stackSizes = '(max-width: 1040px) calc(100vw - 88px), 970px';
+const craftSizes = (m: Module) => (wide.has(m) ? '(max-width: 1040px) 92vw, 1000px' : '(max-width: 767px) 92vw, 500px');
 ---
 
-<section class="product" aria-label={product.name}>
-  {
-    named && (
-      <header class="product__head">
-        <h2>{product.name}</h2>
-        {product.format && <p class="muted">{product.format}</p>}
-      </header>
-    )
-  }
-
-  {
-    leadSheet.map((m, i) => (
-      <button type="button" class="zoom sheet" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Zoom: ${m.title}`}>
-        <Image
-          src={m.img}
-          alt={m.alt}
-          widths={[480, 750, 970, 1460]}
-          sizes="(max-width: 1040px) 92vw, 970px"
-          loading={first && i === 0 ? 'eager' : 'lazy'}
-          fetchpriority={first && i === 0 ? 'high' : undefined}
-        />
-      </button>
-    ))
-  }
-
-  {
-    stack.length > 0 && (
-      <div class="stage" data-view="desktop">
-        <div class="stage__bar">
-          <span class="stage__label">Amazon A+ content · {stack.length} modules · 970px</span>
-          <div class="toggle" role="group" aria-label="Preview size">
-            <button type="button" data-view-set="desktop" aria-pressed="true">Desktop</button>
-            <button type="button" data-view-set="mobile" aria-pressed="false">Mobile</button>
-          </div>
-        </div>
-        <div class="stack">
-          {stack.map((m, i) => (
-            <button type="button" class="zoom" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Zoom: ${m.title}`}>
-              <Image
-                src={m.img}
-                alt={m.alt}
-                widths={[480, 750, 970, 1460, 1940]}
-                sizes="(max-width: 1040px) 92vw, 970px"
-                loading={first && i === 0 ? 'eager' : 'lazy'}
-                fetchpriority={first && i === 0 ? 'high' : undefined}
-              />
-            </button>
-          ))}
+{
+  stack.length > 0 && (
+    <div class="stage" data-view="desktop">
+      <div class="stage__bar">
+        <span class="stage__label">Amazon A+ · {stack.length} modules · 970px</span>
+        <div class="toggle" role="radiogroup" aria-label="Preview size">
+          <button type="button" role="radio" data-view-set="desktop" aria-checked="true">Desktop</button>
+          <button type="button" role="radio" data-view-set="mobile" aria-checked="false" tabindex="-1">Mobile</button>
         </div>
       </div>
-    )
-  }
-
-  {
-    craft.length > 0 && (
-      <div class="craft" style={`--cols: ${cols}`}>
-        {craft.map((m) => (
-          <figure>
-            <button type="button" class="zoom" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Zoom: ${m.title}`}>
-              <Image src={m.img} alt={m.alt} widths={[400, 640, 900, 1240]} sizes={craftSizes} loading="lazy" />
-            </button>
-            <figcaption>
-              <strong>{m.title}</strong>
-              {m.subtitle && <span>{m.subtitle}</span>}
-            </figcaption>
-          </figure>
+      <div class="stack">
+        {stack.map((m, i) => (
+          <button type="button" class="zoom" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Enlarge: ${m.title}`}>
+            <Image
+              src={m.img}
+              alt={m.alt}
+              widths={[480, 750, 970, 1460, 1940]}
+              sizes={stackSizes}
+              loading={i === 0 ? 'eager' : 'lazy'}
+              fetchpriority={i === 0 ? 'high' : undefined}
+            />
+          </button>
         ))}
       </div>
-    )
-  }
+    </div>
+  )
+}
 
-  {
-    (product.highlights.length > 0 || product.specs.length > 0) && (
-      <div class="details">
-        {product.highlights.length > 0 && (
-          <ul class="highlights">
-            {product.highlights.map((h) => (
-              <li>{h}</li>
-            ))}
-          </ul>
-        )}
-        {product.specs.length > 0 && (
-          <dl class="specs">
-            {product.specs.map((s) => (
-              <div>
-                <dt>{s.label}</dt>
-                <dd>{s.value}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
-      </div>
-    )
-  }
+{
+  craft.length > 0 && (
+    <div class="craft">
+      {craft.map((m) => (
+        <figure class:list={{ wide: wide.has(m) }}>
+          <button type="button" class="zoom" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Enlarge: ${m.title}`}>
+            <Image src={m.img} alt={m.alt} widths={[400, 640, 1000, 1400]} sizes={craftSizes(m)} loading="lazy" />
+          </button>
+          <figcaption>
+            <strong>{m.title}</strong>
+            {m.subtitle && <span>{m.subtitle}</span>}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  )
+}
 
-  {
-    endSheet.map((m) => (
-      <figure class="recap">
-        <button type="button" class="zoom sheet" data-full={zoom.get(m)} data-caption={caption(m)} aria-label={`Zoom: ${m.title}`}>
-          <Image src={m.img} alt={m.alt} widths={[480, 750, 970, 1460]} sizes="(max-width: 1040px) 92vw, 970px" loading="lazy" />
-        </button>
-        <figcaption>
-          <strong>{m.title}</strong>
-          {m.subtitle && <span>{m.subtitle}</span>}
-        </figcaption>
-      </figure>
-    ))
-  }
-</section>
+{
+  pitches.length > 0 && (
+    <details class="pitch">
+      <summary>Why each piece is there</summary>
+      <dl>
+        {pitches.map((m) => (
+          <div>
+            <dt>{m.title}</dt>
+            <dd>{m.pitch}</dd>
+          </div>
+        ))}
+      </dl>
+    </details>
+  )
+}
 
 <style>
-  .product + .product {
-    margin-top: clamp(64px, 8vw, 112px);
-    padding-top: clamp(40px, 5vw, 64px);
-    border-top: 1px solid var(--line);
-  }
-
-  .product__head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 4px 24px;
-    margin-bottom: 20px;
-  }
-
-  .product__head h2 {
-    font-size: clamp(24px, 2.6vw, 34px);
-    font-weight: 600;
-    letter-spacing: -0.03em;
-  }
-
   .zoom {
     display: block;
     width: 100%;
@@ -186,10 +120,9 @@ const craftSizes = `(max-width: 760px) 92vw, ${Math.round(1240 / cols)}px`;
 
   /* The A+ stack: banners edge to edge, no gaps, as on the Amazon listing */
   .stage {
-    padding: clamp(12px, 2.4vw, 28px);
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 20px;
+    padding: 24px;
+    background: var(--stage);
+    border-radius: 16px;
   }
 
   .stage__bar {
@@ -199,13 +132,13 @@ const craftSizes = `(max-width: 760px) 92vw, ${Math.round(1240 / cols)}px`;
     flex-wrap: wrap;
     gap: 10px 16px;
     max-width: 970px;
-    margin: 0 auto 14px;
+    margin: 0 auto 16px;
   }
 
   .stage__label {
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--muted);
   }
@@ -230,7 +163,7 @@ const craftSizes = `(max-width: 760px) 92vw, ${Math.round(1240 / cols)}px`;
     cursor: pointer;
   }
 
-  .toggle button[aria-pressed='true'] {
+  .toggle button[aria-checked='true'] {
     background: var(--ink);
     color: var(--bg);
   }
@@ -242,53 +175,58 @@ const craftSizes = `(max-width: 760px) 92vw, ${Math.round(1240 / cols)}px`;
     max-width: 970px;
     margin: 0 auto;
     overflow: hidden;
-    background: #fff;
-    border-radius: 8px;
-    transition: max-width 0.35s ease;
+    border-radius: 10px;
   }
 
-  /* Mobile preview: the same modules at phone width, in a simple phone frame */
+  /* Mobile preview: the same modules in a 375px phone-width column */
   .stage[data-view='mobile'] .stack {
-    max-width: 390px;
-    border: 10px solid #141414;
-    border-radius: 32px;
+    max-width: calc(375px + 20px);
+    border: 10px solid var(--line);
+    border-radius: 28px;
   }
 
-  /* On a phone the page already shows the mobile view, so the switch has nothing to do */
-  @media (max-width: 600px) {
+  /* On a phone the page already is the mobile view */
+  @media (max-width: 639px) {
+    .stage {
+      padding: 12px;
+    }
     .toggle {
       display: none;
     }
   }
 
-  /* Print die-line beside the studio render */
+  /* Print die-line beside the studio render, 2-up (1-up under 768px) */
   .craft {
     display: grid;
-    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    gap: clamp(16px, 2vw, 28px);
-    margin-top: clamp(20px, 2.6vw, 32px);
+    gap: 24px;
+    margin-top: 32px;
   }
 
-  @media (max-width: 760px) {
+  .craft .wide {
+    grid-column: span 2;
+  }
+
+  @media (max-width: 767px) {
     .craft {
       grid-template-columns: 1fr;
     }
+    .craft .wide {
+      grid-column: auto;
+    }
   }
 
-  .craft figure,
-  .recap {
+  .craft figure {
     margin: 0;
   }
 
   .craft .zoom {
-    padding: clamp(10px, 4%, 24px);
-    background: var(--surface);
-    border: 1px solid var(--line);
+    padding: clamp(10px, 3%, 24px);
+    background: var(--stage);
     border-radius: 16px;
   }
 
-  /* Full width so the box keeps its shape before a lazy image loads; tall die-lines are capped and centred */
   .craft img {
     max-height: 720px;
     object-fit: contain;
@@ -309,79 +247,33 @@ const craftSizes = `(max-width: 760px) 92vw, ${Math.round(1240 / cols)}px`;
     color: var(--ink);
   }
 
-  .sheet {
-    max-width: 970px;
-    margin: 0 auto;
-    border-radius: 12px;
-    overflow: hidden;
-  }
-
-  .recap {
-    margin-top: clamp(32px, 4vw, 56px);
-  }
-
-  .recap figcaption {
-    max-width: 970px;
-    margin: 0 auto;
-  }
-
-  /* Highlights and specs from the folder's project-data.json */
-  .details {
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-    gap: 24px clamp(28px, 5vw, 72px);
-    margin-top: clamp(32px, 4vw, 48px);
-  }
-
-  @media (max-width: 760px) {
-    .details {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  .highlights {
-    display: flex;
-    flex-direction: column;
-    gap: 0.8em;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    font-size: 17px;
-  }
-
-  .highlights li {
-    position: relative;
-    padding-left: 22px;
-  }
-
-  .highlights li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.62em;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--brand-text);
-  }
-
-  .specs {
-    margin: 0;
-  }
-
-  .specs div {
-    padding: 10px 0;
+  /* The folders' client pitches: good copy, kept out of the visual flow */
+  .pitch {
+    margin-top: 40px;
     border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
   }
 
-  .specs dt {
-    font-size: 13px;
-    color: var(--muted);
+  .pitch summary {
+    padding: 16px 4px;
+    font-weight: 600;
+    cursor: pointer;
   }
 
-  .specs dd {
+  .pitch dl {
+    display: grid;
+    gap: 16px;
+    margin: 0 0 20px;
+    padding: 0 4px;
+  }
+
+  .pitch dt {
+    font-weight: 600;
+  }
+
+  .pitch dd {
     margin: 2px 0 0;
-    font-size: 15px;
-    font-weight: 500;
+    max-width: 60ch;
+    color: var(--muted);
   }
 </style>

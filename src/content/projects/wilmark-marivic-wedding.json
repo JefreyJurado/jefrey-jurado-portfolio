@@ -6,7 +6,7 @@
   "client": "Private client",
   "category": "Wedding Invitation",
   "year": "",
-  "summary": "Two-sided 5×7 rose-gold brushed metallic card paired with deep magenta rose framing.",
+  "summary": "Two-sided 5×7 rose-gold brushed metallic card paired with deep magenta rose framing. Print-ready artwork and styled mockups.",
   "products": [
     {
       "name": "Wilmark & Marivic Wedding Invitation",
@@ -45,7 +45,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Positions both the ceremony front and sponsor back side-by-side on warm travertine stone with rose-gold wax seal styling.",
-          "alt": "Overhead flat-lay studio mockup of Wilmark and Marivic wedding invitation front and sponsors back cards styled on cream travertine with blush silk ribbon, roses, and wax-sealed envelope"
+          "alt": "Overhead flat-lay studio mockup of Wilmark and Marivic wedding invitation front and sponsors back cards styled on cream travertine with blush silk ribbon, roses, and wax-sealed envelope",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-angled-mockup.jpg",
@@ -56,7 +58,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Highlights thick cotton paper bevels and the rose-gold metallic sweep against a matching dusty-rose envelope.",
-          "alt": "Three-quarter studio mockup of Wilmark and Marivic 350gsm wedding invitation leaned against a dusty-rose envelope with blush garden rose and soft sunlight shadows"
+          "alt": "Three-quarter studio mockup of Wilmark and Marivic 350gsm wedding invitation leaned against a dusty-rose envelope with blush garden rose and soft sunlight shadows",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-front-print.jpg",
@@ -67,7 +71,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Displays crisp formal calligraphy, filigree corner flourish, rose-gold rings, and Matthew 9:16 scripture at full print sharpness.",
-          "alt": "Front print artwork for Wilmark and Marivic wedding invitation on December 27 2020 at 2PM at St. Peter the Martyr Parish Labrador Pangasinan with gold wedding rings and Matthew 9:16 verse"
+          "alt": "Front print artwork for Wilmark and Marivic wedding invitation on December 27 2020 at 2PM at St. Peter the Martyr Parish Labrador Pangasinan with gold wedding rings and Matthew 9:16 verse",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-back-print.jpg",
@@ -78,7 +84,9 @@
           "stack": false,
           "craft": "studio",
           "pitch": "Balances a structured multi-column sponsor hierarchy against matching rose-gold gradient and bottom rose border.",
-          "alt": "Back print artwork listing Principal Sponsors, Best Man, Maid of Honor, Groomsmen, Bridesmaids, Flower Girls, and Ring Bearers for Wilmark and Marivic"
+          "alt": "Back print artwork listing Principal Sponsors, Best Man, Maid of Honor, Groomsmen, Bridesmaids, Flower Girls, and Ring Bearers for Wilmark and Marivic",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

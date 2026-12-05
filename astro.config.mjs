@@ -15,14 +15,15 @@ const redirects = {
   '/work/calling-cards': '/work/',
   '/work/kcd-technical-institute': '/work/',
   '/work/logo-design': '/work/',
-  '/work/noors-gourmet-food': '/work/?type=packaging',
+  '/work/noors-gourmet-food': '/work/?c=packaging',
   '/work/ordination-album': '/work/',
   '/work/paper-ph-magazine': '/work/',
-  '/work/product-labels': '/work/?type=packaging',
-  '/work/social-media-posters': '/work/social-media-posts/',
+  '/work/product-labels': '/work/?c=packaging',
+  '/work/nenas-herald-coffee': '/work/nenas-herald-herbal-coffee/',
+  '/work/social-media-posters': '/work/?c=social',
   '/work/southern-tagalog-herald': '/work/',
-  '/work/two-hearts-institute': '/work/smith-brochure/',
-  '/work/wgomez-rice': '/work/?type=packaging',
+  '/work/two-hearts-institute': '/work/smith-liturgical/',
+  '/work/wgomez-rice': '/work/?c=packaging',
 };
 const redirected = Object.keys(redirects);
 

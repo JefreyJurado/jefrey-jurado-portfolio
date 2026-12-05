@@ -1,0 +1,72 @@
+{
+  "title": "SHInsures · Why life insurance",
+  "group": "social",
+  "featured": false,
+  "order": 101,
+  "client": "SHInsures",
+  "category": "Social",
+  "year": "",
+  "summary": "Three posts that answer \"why buy life insurance now?\" with one emotional hook each.",
+  "products": [
+    {
+      "name": "SHInsures · Why life insurance",
+      "format": "3 posts",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/shinsures-why-insure/s2-mockup.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "In the feed",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures · Why life insurance: three phones showing the posts on Facebook, Instagram and X.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-why-insure/s2-poster-7.jpg",
+          "title": "Your kids won't go hungry",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "The purpose of life insurance is simple: if God calls you home today, your kids won't go hungry. A child on his father's shoulders.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-why-insure/s2-poster-8.jpg",
+          "title": "Ten years too early",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "Life Insurance: it's cheaper to buy 10 years too early than 1 minute too late. A hand holding an alarm clock.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-why-insure/s2-poster-9.jpg",
+          "title": "A safety net",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "You don't buy life insurance because you are going to die, but because those you love are going to live. In case you can't be there to catch them, make sure you leave a safety net.",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

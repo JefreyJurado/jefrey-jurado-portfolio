@@ -1,0 +1,80 @@
+{
+  "title": "Nena's-Herald Inday Coffee (21g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 15,
+  "client": "Nena's-Herald Health & Beauty Products",
+  "category": "Packaging · Amazon A+",
+  "year": "2022 – 2024",
+  "summary": "Infused with Maca Root, Ginseng, Tongkat Ali, Agaricus & Trace Minerals for stamina. Amazon A+ listing modules, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Nena's-Herald Inday Coffee (21g)",
+      "format": "21g Single-Serve Adaptogenic Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Infused with Maca Root, Ginseng, Tongkat Ali, Agaricus & Trace Minerals for stamina",
+        "Enriched with Mangosteen & Grapeseed antioxidants and sweetened naturally with Stevia",
+        "FDA Philippines & Halal Certified 21g single-serve sachet"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-inday-coffee/inday-coffee-aplus-01-lifestyle.jpg",
+          "title": "Daily Energy & Vitality",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Adaptogen & Stevia Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the espresso-toned sachet directly to fresh ginseng, maca root, mangosteen, and pure Stevia on a sunny morning counter.",
+          "alt": "Nena's-Herald Inday Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, mangosteen fruit, ginseng root, dried maca, roasted beans, and a glass jar labeled Stevia",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-inday-coffee/inday-coffee-aplus-02-benefits.jpg",
+          "title": "Stamina, Memory & Stevia Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Maca & Ginseng stamina, Mangosteen & Grapeseed focus, FDA & Halal certification, and natural Stevia sweetness.",
+          "alt": "Nena's-Herald Inday Coffee 21g pouch on travertine stone beside espresso mug, coffee beans, and ginseng root above Daily Energy & Vitality, Memory & Mood Support, FDA & Halal Certified, and Smooth Herbal Brew icons",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-inday-coffee/inday-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Blends lifestyle silhouette portraiture into rich espresso-brown curves alongside the vertical botanical ingredient stack and benefits block.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Inday Coffee 21g featuring cocoa-brown lifestyle portrait blend, 11-ingredient list, FDA & Halal seals, and Laguna shop contact",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

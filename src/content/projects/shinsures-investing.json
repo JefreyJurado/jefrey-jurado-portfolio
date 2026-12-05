@@ -1,0 +1,124 @@
+{
+  "title": "SHInsures · Investing basics",
+  "group": "social",
+  "featured": false,
+  "order": 102,
+  "client": "SHInsures",
+  "category": "Social",
+  "year": "",
+  "summary": "Investing ideas explained with everyday images (cookies, Noah's ark, road signs) for first-time investors.",
+  "products": [
+    {
+      "name": "SHInsures · Investing basics",
+      "format": "6 posts",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/shinsures-investing/s3-mockup.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "In the feed",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures · Investing basics: three phones showing the posts on Facebook, Instagram and X.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s3-poster-10.jpg",
+          "title": "Always plan ahead",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "“Always PLAN AHEAD.” It wasn't raining when Noah built the ark. A wooden ark.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s3-poster-12.jpg",
+          "title": "Investing is like cookies",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "Why investing is like eating cookies? A stack of chocolate chip cookies.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s3-poster-13.jpg",
+          "title": "The longer the cookie is dipped",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "The longer the cookie is dipped in milk, the yummier it gets. Based on history, markets really drop during a crisis, but they recover, and usually the recovery is strong and sustained. This represents a rare opportunity for long term investors.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s5-poster-1.jpg",
+          "title": "Four investment questions",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "My criteria for investment is four things: What is the project? Who are the partners? What is the financing? Who will manage it?",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s5-poster-3.jpg",
+          "title": "Productive in your 20s and 30s",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "At 20 or 30 years old dapat PRODUCTIVE ka. Yan kasi ang crucial. Bago mag 40 dapat unti-unti ka nang nagbabawas ng trabaho para pagdating mo ng 50 to 60 years old, nagrerelax ka na lang. (In English: In your 20s and 30s, be productive; that's the crucial stretch. Before 40, start easing off so that by 50 to 60 you can just relax.)",
+          "gloss": "In your 20s and 30s, be productive; that's the crucial stretch. Before 40, start easing off so that by 50 to 60 you can just relax.",
+          "lang": "tl"
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s5-poster-5.jpg",
+          "title": "Stay diversified",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "I'm worried I might lose my investment. What do I do? Stay diversified. Diversifying your investment portfolio means moving your funds to different investment types. This would help protect your funds during extreme ups and downs of the market.",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/shinsures-investing/s5-mockup.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "In the feed",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures · Investing basics: three phones showing the posts on Facebook, Instagram and X.",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

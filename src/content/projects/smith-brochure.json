@@ -2,11 +2,11 @@
   "title": "SMITH 6-Panel Tri-Fold Brochure",
   "group": "print",
   "featured": true,
-  "order": 5,
-  "client": "Secular Male Institute of the Two Hearts of Jesus and Mary",
+  "order": 3,
+  "client": "Secular Male Institute of the Two Hearts of Jesus and Mary (SMITH)",
   "category": "Brochure",
   "year": "2019 – 2021",
-  "summary": "Full 6-panel C-fold brochure covering Front Cover, Inside Spread, Flap & Back Contact Panel.",
+  "summary": "Full 6-panel C-fold brochure covering Front Cover, Inside Spread, Flap & Back Contact Panel. Print-ready artwork and styled mockups.",
   "products": [
     {
       "name": "SMITH 6-Panel Tri-Fold Brochure",
@@ -45,7 +45,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Demonstrates how the navy panels, circular crest, and clean typography hold together across real upright C-fold creases.",
-          "alt": "Standing studio mockup of the SMITH Secular Male Institute tri-fold brochure showing the partially unfolded 3-panel inside spread beside the folded front cover on warm oak wood"
+          "alt": "Standing studio mockup of the SMITH Secular Male Institute tri-fold brochure showing the partially unfolded 3-panel inside spread beside the folded front cover on warm oak wood",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/smith-brochure/smith-brochure-flatlay-mockup.jpg",
@@ -56,7 +58,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Frames the entire 6-panel reading journey—Front Cover, full Inside Spread, and Back How-to-Join panel—in one editorial frame.",
-          "alt": "Overhead flat-lay studio mockup on cream travertine showing the unfolded 3-panel inside spread between folded front and back covers of the SMITH brochure"
+          "alt": "Overhead flat-lay studio mockup on cream travertine showing the unfolded 3-panel inside spread between folded front and back covers of the SMITH brochure",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/smith-brochure/smith-brochure-outside-sheet.jpg",
@@ -67,7 +71,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Delivers the full outside press layout complete with corner crop marks, crest badge, and contact application emails.",
-          "alt": "Print-ready outside 3-panel tri-fold sheet with crop marks containing Mission and Life of SMITH flap, Prayer/Apostolic/Fraternal Life back cover, and Secular Male Institute front cover"
+          "alt": "Print-ready outside 3-panel tri-fold sheet with crop marks containing Mission and Life of SMITH flap, Prayer/Apostolic/Fraternal Life back cover, and Secular Male Institute front cover",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/smith-brochure/smith-brochure-inside-sheet.jpg",
@@ -78,7 +84,9 @@
           "stack": false,
           "craft": "studio",
           "pitch": "Preserves razor-sharp body copy across all three inside panels for effortless reading and client proofreading.",
-          "alt": "Print-ready inside 3-panel tri-fold sheet with crop marks showing thinking man vocation questions, handshake welcome message, and What is a Secular Institute navy panel"
+          "alt": "Print-ready inside 3-panel tri-fold sheet with crop marks showing thinking man vocation questions, handshake welcome message, and What is a Secular Institute navy panel",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

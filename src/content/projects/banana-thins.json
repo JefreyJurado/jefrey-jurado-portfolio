@@ -6,7 +6,7 @@
   "client": "Orell's Food Brand",
   "category": "Packaging · Amazon A+",
   "year": "",
-  "summary": "Thinly sliced real bananas cooked with coconut oil.",
+  "summary": "Thinly sliced real bananas cooked with coconut oil. Amazon A+ listing modules, the print-ready die-line and product renders.",
   "products": [
     {
       "name": "Orell's Premium Banana Thins",
@@ -44,7 +44,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Places the 200g jar in an aspirational morning routine so buyers immediately imagine how the snack fits into their day.",
-          "alt": "Orell's Premium Banana Thins jar styled on a sunlit kitchen counter beside a yogurt bowl topped with banana slices and iced coffee"
+          "alt": "Orell's Premium Banana Thins jar styled on a sunlit kitchen counter beside a yogurt bowl topped with banana slices and iced coffee",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/banana-thins/orells-aplus-02-benefits.jpg",
@@ -55,7 +57,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Answers the top four buyer health questions in under three seconds using clean iconography and high-contrast typography.",
-          "alt": "Orell's Banana Thins jar on a travertine stone block highlighting 70% Less Sodium, Low Glycemic Index, Real Banana Slices, and No Artificial Preservatives"
+          "alt": "Orell's Banana Thins jar on a travertine stone block highlighting 70% Less Sodium, Low Glycemic Index, Real Banana Slices, and No Artificial Preservatives",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/banana-thins/orells-aplus-03-jar-lineup.jpg",
@@ -66,7 +70,9 @@
           "stack": true,
           "craft": "studio",
           "pitch": "Gives prospective shoppers and retail buyers a complete 360-degree inspection of the physical jar before purchase.",
-          "alt": "Three-angle studio render of Orell's Premium Banana Thins 200g jar showing nutrition panel, front mascot label, and distributor details"
+          "alt": "Three-angle studio render of Orell's Premium Banana Thins 200g jar showing nutrition panel, front mascot label, and distributor details",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/banana-thins/orells-print-label-dieline.jpg",
@@ -77,7 +83,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Proves to design clients that you handle full print production—not just mockups—including FDA-style nutrition tables and barcodes.",
-          "alt": "Flat print-ready wraparound label design for Orell's Premium Banana Thins showing Nutrition Facts, barcode, mascot character, and distributor details"
+          "alt": "Flat print-ready wraparound label design for Orell's Premium Banana Thins showing Nutrition Facts, barcode, mascot character, and distributor details",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/banana-thins/orells-master-sheet.jpg",
@@ -88,7 +96,9 @@
           "stack": false,
           "craft": "composite",
           "pitch": "Summarizes the entire packaging-to-marketplace pipeline in a single glance for busy brand founders.",
-          "alt": "Orell's Premium Banana Thins — Unified A+ Presentation Sheet"
+          "alt": "Orell's Premium Banana Thins — Unified A+ Presentation Sheet",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

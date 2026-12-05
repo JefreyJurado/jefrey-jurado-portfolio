@@ -2,11 +2,11 @@
   "title": "Premium Peanut Butter (500g)",
   "group": "packaging",
   "featured": false,
-  "order": 11,
+  "order": 7,
   "client": "Noor's Gourmet Food",
   "category": "Packaging · Amazon A+",
   "year": "2021 – 2024",
-  "summary": "100% pure roasted peanuts with zero trans fat, palm oil, or preservatives.",
+  "summary": "100% pure roasted peanuts with zero trans fat, palm oil, or preservatives. Amazon A+ listing modules, the print-ready die-line and product renders.",
   "products": [
     {
       "name": "Premium Peanut Butter (500g)",
@@ -44,7 +44,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Positions the spread across morning toast, pastries, oatmeal swirls, and smoothies with warm sunlit culinary styling.",
-          "alt": "Noor Premium Peanut Butter 500g jar on a sunlit wood table beside peanut-butter banana toast, berry-swirl oatmeal bowl, tasting spoon, and roasted shell peanuts"
+          "alt": "Noor Premium Peanut Butter 500g jar on a sunlit wood table beside peanut-butter banana toast, berry-swirl oatmeal bowl, tasting spoon, and roasted shell peanuts",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/peanut-butter/peanut-butter-aplus-02-benefits.jpg",
@@ -55,7 +57,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Highlights the zero-trans-fat roasted peanut formula, Low Glycemic Index cane sugar, and dual FDA & Halal trust signals.",
-          "alt": "Noor Premium Peanut Butter 500g jar on travertine stone beside roasted shell peanuts and wooden spoon highlighting 100% Pure Peanut, Low Glycemic Index, No Preservatives, and Halal & FDA certification"
+          "alt": "Noor Premium Peanut Butter 500g jar on travertine stone beside roasted shell peanuts and wooden spoon highlighting 100% Pure Peanut, Low Glycemic Index, No Preservatives, and Halal & FDA certification",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/peanut-butter/peanut-butter-aplus-03-jar-lineup.jpg",
@@ -66,7 +70,9 @@
           "stack": true,
           "craft": "studio",
           "pitch": "Lets shoppers inspect the Nutrition Facts panel, Trans Fat Free & FDA seals, center script medallion, and Batangas manufacturer details.",
-          "alt": "Three-angle studio render of Noor Premium Peanut Butter 500g jar showing Nutrition Facts & FDA/Halal seals, gold-filigree front medallion, and Riego's Agricultural Products Trading credits"
+          "alt": "Three-angle studio render of Noor Premium Peanut Butter 500g jar showing Nutrition Facts & FDA/Halal seals, gold-filigree front medallion, and Riego's Agricultural Products Trading credits",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/peanut-butter/peanut-butter-print-label-dieline.jpg",
@@ -77,7 +83,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Shows the intricate gold filigree medallion border, photographic peanut-shell top band, Nutrition Facts grid, and multi-seal compliance layout.",
-          "alt": "Flat print-ready wraparound label design for Noor Premium Peanut Butter 500g featuring roasted peanut header, gold filigree medallion, Nutrition Facts, and FDA/Halal badges"
+          "alt": "Flat print-ready wraparound label design for Noor Premium Peanut Butter 500g featuring roasted peanut header, gold filigree medallion, Nutrition Facts, and FDA/Halal badges",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/peanut-butter/peanut-butter-master-sheet.jpg",
@@ -88,7 +96,9 @@
           "stack": false,
           "craft": "composite",
           "pitch": "Connects the 4-point benefits infographic directly above the flat wraparound print die-line and 360° studio jar render.",
-          "alt": "Premium Peanut Butter (500g) — Unified A+ & Jar Presentation Sheet"
+          "alt": "Premium Peanut Butter (500g) — Unified A+ & Jar Presentation Sheet",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

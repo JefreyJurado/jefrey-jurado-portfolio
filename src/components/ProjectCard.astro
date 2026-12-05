@@ -1,188 +1,91 @@
 ---
 import { Image } from 'astro:assets';
-import type { WorkImage } from '../data/projects';
-import type { CardSize } from '../lib/layout';
+import type { Project } from '../data/projects';
 
 interface Props {
-  slug: string;
-  group: string;
-  title: string;
-  category: string;
-  year: string;
-  images: WorkImage[];
-  size: CardSize;
-  index: number;
+  project: Project;
+  // The first card loads at once; the rest wait until they scroll near.
+  eager: boolean;
 }
 
-const { slug, group, title, category, year, images, size, index } = Astro.props;
-const [cover, ...more] = images;
-// Full-width cards show up to three pieces side by side.
-const extras = more.slice(0, 2);
-// How wide the cover actually shows, so each device downloads close to that size. The cover is contained in the
-// tile's inner box (tile minus padding), so a tall page is limited by the box height and a wide one by its width.
-// Inner boxes, in vw: phones (one column, 4:3 tile) 77 x 55; desktop big 45 x 31, small 32 x 31, full (3 pieces) 27 x 28.
-// Filters can re-flow card sizes; this is the first layout.
+const { project, eager } = Astro.props;
+const cover = project.images[0];
+// A 4:5 frame filled edge to edge (object-fit: cover), so a wide image needs (5/4 x its ratio) of the frame's width.
+// Frame width: 92vw on phones (1 column), ~46vw at 2 columns, ~31vw at 3 columns (max ~420px past 1360).
 const ratio = cover.img.width / cover.img.height;
-const shown = (w: number, h: number) => `${Math.max(12, Math.round(Math.min(w, ratio * h)))}vw`;
-const desktop = { full: shown(27, 28), big: shown(45, 31), small: shown(32, 31) }[size];
-const sizes = `(max-width: 760px) ${shown(77, 55)}, ${desktop}`;
+const k = Math.max(1, 1.25 * ratio);
+const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) ${Math.round(46 * k)}vw, ${Math.round(420 * k)}px`;
 ---
 
-<a
-  href={`/work/${slug}/`}
-  class="card"
-  data-group={group}
-  data-size={size}
-  style={`--tint: ${cover.tint}; --count: ${1 + extras.length}`}
->
-  <div class="card__well">
+<a href={`/work/${project.slug}/`} class="card" data-group={project.group}>
+  <div class="card__frame">
     <Image
       src={cover.img}
       alt={cover.alt}
-      widths={[300, 500, 800, 1100, 1400]}
+      widths={[360, 540, 720, 960, 1280]}
       sizes={sizes}
-      loading={index === 0 ? 'eager' : 'lazy'}
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : undefined}
     />
-    {
-      extras.map((x) => (
-        <Image
-          src={x.img}
-          alt={x.alt}
-          class="card__extra"
-          widths={[400, 700]}
-          sizes="28vw"
-          loading="lazy"
-        />
-      ))
-    }
   </div>
-  <div class="card__caption">
-    <h3>{title}</h3>
-    <span class="muted">{category}{year && ` · ${year}`}</span>
-  </div>
+  <h3>{project.title}</h3>
+  <p class="card__kicker">{project.kicker}</p>
 </a>
 
 <style>
   .card {
     display: block;
-    grid-column: span 12;
+    color: var(--ink);
   }
 
-  .card[data-size='big'] {
-    grid-column: span 7;
-  }
-
-  .card[data-size='small'] {
-    grid-column: span 5;
-  }
-
-  .card__well {
-    display: grid;
-    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
-    place-items: center;
-    gap: 4%;
-    aspect-ratio: 4 / 3;
-    padding: clamp(24px, 7%, 64px);
-    position: relative;
-    background: color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface));
-    border-radius: 20px;
+  .card__frame {
+    aspect-ratio: 4 / 5;
     overflow: hidden;
-    transition: background 0.3s;
+    background: var(--stage);
+    border-radius: 12px;
   }
 
-  /* "View project" pill that slides in on hover */
-  .card__well::after {
-    content: 'View project →';
-    position: absolute;
-    right: 16px;
-    bottom: 16px;
-    padding: 9px 16px;
-    border-radius: 999px;
-    background: var(--btn-bg);
-    color: var(--on-btn);
-    font-size: 14px;
-    font-weight: 500;
-    opacity: 0;
-    transform: translateY(8px);
-    transition: opacity 0.25s, transform 0.25s;
-  }
-
-  .card:hover .card__well::after,
-  .card:focus-visible .card__well::after {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* Both cards in a big/small pair share one height so their captions line up */
-  .card[data-size='big'] .card__well,
-  .card[data-size='small'] .card__well {
-    aspect-ratio: auto;
-    height: min(38vw, 560px);
-  }
-
-  .card[data-size='full'] .card__well {
-    grid-template-columns: repeat(var(--count), minmax(0, 1fr));
-    aspect-ratio: 21 / 8;
-    padding: clamp(24px, 4%, 56px) clamp(24px, 6%, 96px);
-  }
-
-  .card:hover .card__well {
-    background: color-mix(in srgb, color-mix(in srgb, var(--tint) var(--tint-mix), var(--surface)) 93%, #000);
-  }
-
-  .card__well img {
-    width: auto;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 14px 36px -16px rgba(0, 0, 0, 0.35);
-    transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
-  }
-
-  .card:hover .card__well img {
-    transform: translateY(-6px);
-  }
-
-  .card__extra {
-    display: none;
-  }
-
-  .card[data-size='full'] .card__extra {
+  .card__frame img {
     display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1);
   }
 
-  .card__caption {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 2px 16px;
-    padding: 16px 4px 0;
-    font-size: 15px;
+  .card:hover .card__frame img,
+  .card:focus-visible .card__frame img {
+    transform: scale(1.03);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card__frame img {
+      transition: none;
+    }
+    .card:hover .card__frame img,
+    .card:focus-visible .card__frame img {
+      transform: none;
+    }
   }
 
   h3 {
-    font-size: 19px;
+    margin-top: 14px;
+    font-size: 17px;
     font-weight: 600;
-    letter-spacing: -0.02em;
-    transition: color 0.2s;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
   }
 
   .card:hover h3 {
     color: var(--brand-text);
   }
 
-  @media (max-width: 760px) {
-    .card[data-size] {
-      grid-column: span 12;
-    }
-    .card[data-size] .card__well {
-      grid-template-columns: minmax(0, 1fr);
-      aspect-ratio: 4 / 3;
-      height: auto;
-    }
-    .card[data-size] .card__extra {
-      display: none;
-    }
+  .card__kicker {
+    margin-top: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
   }
 </style>

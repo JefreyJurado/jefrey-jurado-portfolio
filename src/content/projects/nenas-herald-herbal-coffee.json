@@ -1,0 +1,80 @@
+{
+  "title": "Nena's-Herald 7-in-1 Herbal Coffee (21g)",
+  "group": "packaging",
+  "featured": true,
+  "order": 5,
+  "client": "Nena's-Herald Health & Beauty Products",
+  "category": "Packaging · Amazon A+",
+  "year": "2022 – 2024",
+  "summary": "7-in-1 herbal blend with Spirulina, Serpentina, Banaba, Mangosteen, Turmeric, Agaricus & Insulin Plant. Amazon A+ listing modules, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Nena's-Herald 7-in-1 Herbal Coffee (21g)",
+      "format": "21g Single-Serve 7-in-1 Herbal Sachet · FDA & Halal",
+      "highlights": [
+        "7-in-1 herbal blend with Spirulina, Serpentina, Banaba, Mangosteen, Turmeric, Agaricus & Insulin Plant",
+        "Formulated to support daily immune defense, cellular health, and mental clarity",
+        "FDA Philippines & Halal Certified 21g single-serve sachet"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-herbal-coffee/herbal-coffee-aplus-01-lifestyle.jpg",
+          "title": "7-in-1 Botanical Wellness",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Botanical Ingredient Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the 7-in-1 herbal coffee beside fresh mangosteen, turmeric roots, and botanical leaves with clean teal-accented wellness icons.",
+          "alt": "Nena's-Herald 7-in-1 Herbal Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, roasted beans, sliced turmeric rhizomes, serpentina leaves, and mangosteen fruit",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-herbal-coffee/herbal-coffee-aplus-02-benefits.jpg",
+          "title": "Daily Immune & Mind Support Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Breaks down the seven botanical actives across immune support, mental clarity, and dual FDA & Halal certification.",
+          "alt": "Nena's-Herald Herbal Coffee 21g pouch on travertine stone beside sliced turmeric, espresso mug, and coffee beans above Daily Immune & Cell Support, Sharpens Mind & Memory, FDA & Halal Certified, and Rich 7-in-1 Herbal Brew icons",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-herbal-coffee/herbal-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Organizes all seven botanical ingredient insets (Banaba, Mangosteen, Turmeric, Agaricus, Insulin, Serpentina, Spirulina) alongside detailed benefit copy.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald 7-in-1 Herbal Coffee 21g featuring ocean-teal gradient, seven circular botanical ingredient badges, FDA & Halal seals, and Laguna shop contact",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

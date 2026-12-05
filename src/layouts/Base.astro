@@ -14,9 +14,11 @@ interface Props {
   imageAlt?: string;
   // Keeps the page out of search results (used by the 404 page).
   noindex?: boolean;
+  // The halftone dot wave runs on the home page and the work index only; it competes with photo renders on case studies.
+  halftone?: boolean;
 }
 
-const { title, description = site.description, image, imageAlt, noindex = false } = Astro.props;
+const { title, description = site.description, image, imageAlt, noindex = false, halftone = true } = Astro.props;
 const pageTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.role}, Philippines`;
 const path = Astro.url.pathname;
 // Absolute URLs for link previews; falls back to the request URL if `site` isn't configured.
@@ -75,7 +77,7 @@ const person = {
     <link rel="sitemap" href="/sitemap-index.xml" />
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
   </head>
-  <body>
+  <body data-halftone={halftone ? 'on' : 'off'}>
     <script is:inline>
       // Always open a page at the top (unless the link points to a section), instead of
       // the browser restoring the last scroll position on reload.
@@ -175,7 +177,9 @@ const person = {
           if ('requestIdleCallback' in window) requestIdleCallback(go);
           else go();
         }, 2000);
-      if (document.readyState === 'complete') startBackground();
+      if (document.body.dataset.halftone === 'off') {
+        // No background on this page.
+      } else if (document.readyState === 'complete') startBackground();
       else addEventListener('load', startBackground, { once: true });
 
       const toast = document.querySelector<HTMLElement>('.mailtoast');

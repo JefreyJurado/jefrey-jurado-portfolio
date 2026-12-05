@@ -2,11 +2,11 @@
   "title": "Tofu Garlic with Malunggay (750g · Original & Spicy)",
   "group": "packaging",
   "featured": true,
-  "order": 2,
+  "order": 1,
   "client": "Noor's Gourmet Food",
   "category": "Packaging · Amazon A+",
   "year": "2021 – 2024",
-  "summary": "Wholesome, nutrient-dense soy tofu infused with savory garlic & moringa leaves.",
+  "summary": "Wholesome, nutrient-dense soy tofu infused with savory garlic & moringa leaves. Amazon A+ listing modules, the print-ready die-line and product renders.",
   "products": [
     {
       "name": "Tofu Garlic with Malunggay (750g · Original & Spicy)",
@@ -44,7 +44,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Positions both Original and Spicy tubs beside a sizzling cast-iron stir-fry and steamed rice bowl with three fast-prep use-case icons.",
-          "alt": "Noor's Tofu Garlic with Malunggay Original and Spicy 750g tubs on a sunlit kitchen table beside a sizzling cast-iron skillet of golden glazed tofu cubes, rice bowl, and moringa sprigs"
+          "alt": "Noor's Tofu Garlic with Malunggay Original and Spicy 750g tubs on a sunlit kitchen table beside a sizzling cast-iron skillet of golden glazed tofu cubes, rice bowl, and moringa sprigs",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/tofu-garlic-malunggay/tofu-garlic-malunggay-aplus-02-benefits.jpg",
@@ -55,7 +57,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Highlights the dual-SKU lineup with whole garlic, moringa sprigs, and four scannable protein, wellness, convenience, and Halal claims.",
-          "alt": "Noor's Tofu Garlic with Malunggay Dual 750g tubs on travertine stone beside fresh moringa leaves, garlic bulbs, red chili, and seared tofu highlighting Plant-Based Protein, Infused with Malunggay, Ready to Cook & Serve, and Halal Certified Quality"
+          "alt": "Noor's Tofu Garlic with Malunggay Dual 750g tubs on travertine stone beside fresh moringa leaves, garlic bulbs, red chili, and seared tofu highlighting Plant-Based Protein, Infused with Malunggay, Ready to Cook & Serve, and Halal Certified Quality",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/tofu-garlic-malunggay/tofu-garlic-malunggay-aplus-03-tub-lineup.jpg",
@@ -66,7 +70,9 @@
           "stack": true,
           "craft": "studio",
           "pitch": "Clearly distinguishes the Original herbal green tub from the Spicy crimson edition while showcasing crisp brined tofu cubes inside.",
-          "alt": "Side-by-side 3D studio render of Noor's Tofu Garlic with Malunggay Original Green and Spicy Crimson 750g translucent tubs showing brined tofu cubes and full lid artwork"
+          "alt": "Side-by-side 3D studio render of Noor's Tofu Garlic with Malunggay Original Green and Spicy Crimson 750g translucent tubs showing brined tofu cubes and full lid artwork",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/tofu-garlic-malunggay/tofu-garlic-malunggay-lid-dieline-original.jpg",
@@ -77,7 +83,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Demonstrates sweeping wave masks, crisp Keep Chilled leaf callout, Halal Prime seal, and lot/expiry stamping zones.",
-          "alt": "Flat print-ready top lid artwork for Noor's Tofu Garlic with Malunggay 750g featuring green dewdrop foliage, glazed tofu rice bowl photo, Keep Chilled leaf badge, and Advent Soy Beanery credits"
+          "alt": "Flat print-ready top lid artwork for Noor's Tofu Garlic with Malunggay 750g featuring green dewdrop foliage, glazed tofu rice bowl photo, Keep Chilled leaf badge, and Advent Soy Beanery credits",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/tofu-garlic-malunggay/tofu-garlic-malunggay-lid-dieline-spicy.jpg",
@@ -88,7 +96,9 @@
           "stack": false,
           "craft": "",
           "pitch": "Adapts the master lid template seamlessly to a high-contrast crimson heat palette with a custom Spicy chili wordmark.",
-          "alt": "Tofu Garlic with Malunggay (750g · Original & Spicy) — Print-Ready Lid Label Die-Line (Spicy)"
+          "alt": "Tofu Garlic with Malunggay (750g · Original & Spicy) — Print-Ready Lid Label Die-Line (Spicy)",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/tofu-garlic-malunggay/tofu-garlic-malunggay-master-sheet.jpg",
@@ -99,7 +109,9 @@
           "stack": false,
           "craft": "composite",
           "pitch": "Unifies the 4-benefit infographic strip, both variant print die-lines, and the side-by-side 3D chilled tub renders in one master sheet.",
-          "alt": "Tofu Garlic with Malunggay (750g · Original & Spicy) — Unified Dual-SKU Presentation Sheet"
+          "alt": "Tofu Garlic with Malunggay (750g · Original & Spicy) — Unified Dual-SKU Presentation Sheet",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }

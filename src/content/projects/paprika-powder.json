@@ -6,7 +6,7 @@
   "client": "Noor's Gourmet Food",
   "category": "Packaging · Amazon A+",
   "year": "2021 – 2024",
-  "summary": "100% pure finely ground red peppers with sweet, earthy warmth.",
+  "summary": "100% pure finely ground red peppers with sweet, earthy warmth. Amazon A+ listing modules, the print-ready die-line and product renders.",
   "products": [
     {
       "name": "Premium Paprika Powder (500g)",
@@ -44,7 +44,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Connects the spice pouch to roasted poultry, rich stews, and dipping sauces with three clear cooking use-case icons.",
-          "alt": "Noor's Premium Paprika Powder 500g pouch on a sunlit wood table beside roasted chicken drumsticks, hearty stew bowl, paprika dip, and fresh red peppers"
+          "alt": "Noor's Premium Paprika Powder 500g pouch on a sunlit wood table beside roasted chicken drumsticks, hearty stew bowl, paprika dip, and fresh red peppers",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/paprika-powder/paprika-powder-aplus-02-benefits.jpg",
@@ -55,7 +57,9 @@
           "stack": true,
           "craft": "",
           "pitch": "Combines fresh red pepper cross-sections and vibrant spice texture with four scannable purity, versatility, and Halal claims.",
-          "alt": "Noor's Paprika Powder 500g pouch on travertine stone beside sliced red bell peppers and ground paprika mound highlighting natural purity and Halal quality"
+          "alt": "Noor's Paprika Powder 500g pouch on travertine stone beside sliced red bell peppers and ground paprika mound highlighting natural purity and Halal quality",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/paprika-powder/paprika-powder-studio-pouch.jpg",
@@ -66,7 +70,9 @@
           "stack": false,
           "craft": "studio",
           "pitch": "Demonstrates the rich crimson damask header, crisp gold curved trim, and realistic matte-pouch studio lighting.",
-          "alt": "Studio front render of Noor's Gourmet Food Premium Paprika Powder 500g stand-up pouch with crimson damask header, gold arc, and red bell pepper photography"
+          "alt": "Studio front render of Noor's Gourmet Food Premium Paprika Powder 500g stand-up pouch with crimson damask header, gold arc, and red bell pepper photography",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/paprika-powder/paprika-powder-print-dieline.jpg",
@@ -77,7 +83,9 @@
           "stack": false,
           "craft": "dieline",
           "pitch": "Showcases clean hierarchical typography, bright red pepper & paprika powder compositing, and regulatory seal alignment.",
-          "alt": "Flat print-ready front artwork for Noor's Premium Paprika Powder 500g featuring crimson damask pattern, serif and script typography, red peppers, and Halal Prime seal"
+          "alt": "Flat print-ready front artwork for Noor's Premium Paprika Powder 500g featuring crimson damask pattern, serif and script typography, red peppers, and Halal Prime seal",
+          "gloss": "",
+          "lang": ""
         },
         {
           "image": "/src/assets/work/paprika-powder/paprika-powder-master-sheet.jpg",
@@ -88,7 +96,9 @@
           "stack": false,
           "craft": "composite",
           "pitch": "Frames the 4-point benefits strip above the flat print die-line and 3D pouch render in one cohesive executive sheet.",
-          "alt": "Premium Paprika Powder (500g) — Unified A+ & Pouch Presentation Sheet"
+          "alt": "Premium Paprika Powder (500g) — Unified A+ & Pouch Presentation Sheet",
+          "gloss": "",
+          "lang": ""
         }
       ]
     }
