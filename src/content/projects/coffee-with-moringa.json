@@ -1,0 +1,96 @@
+{
+  "title": "Premium Coffee with Moringa (200g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 18,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "Rich roasted coffee infused with nutrient-dense moringa.",
+  "products": [
+    {
+      "name": "Premium Coffee with Moringa (200g)",
+      "format": "200g Stand-Up Resealable Pouch · Halal",
+      "highlights": [
+        "Rich roasted coffee infused with nutrient-dense moringa",
+        "Smooth daily brew for sustained focus without the harsh crash",
+        "Halal Prime Certified 200g blend with zero artificial additives"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "200g Matte Stand-Up Pouch"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "Halal Prime · 100% Guarantee"
+        },
+        {
+          "label": "Origin",
+          "value": "Product of the Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/coffee-with-moringa/coffee-moringa-aplus-01-lifestyle.jpg",
+          "title": "Rich, Smooth & Energizing",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Morning Ritual",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Positions the 200g matte-black pouch inside a warm morning pastry ritual to communicate smooth, sustained focus.",
+          "alt": "Noor's Premium Coffee with Moringa 200g pouch beside a steaming ceramic mug, croissants, wooden coffee bean scoop, and fresh moringa leaves"
+        },
+        {
+          "image": "/src/assets/work/coffee-with-moringa/coffee-moringa-aplus-02-benefits.jpg",
+          "title": "Energy, Antioxidants & Balance Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects roasted coffee and nutrient-rich moringa to daily immunity, crash-free energy, and clean Halal-certified ingredients.",
+          "alt": "Noor's Coffee with Moringa 200g pouch on a travertine block with dewy moringa leaves and roasted beans highlighting energy boost, antioxidants, smooth balance, and Halal certification"
+        },
+        {
+          "image": "/src/assets/work/coffee-with-moringa/coffee-moringa-studio-pouch.jpg",
+          "title": "3D Matte-Black Stand-Up Pouch Render",
+          "subtitle": "Studio Packaging Mockup",
+          "role": "3D Packaging Proof",
+          "dimensions": "Studio Pouch · 200g",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Highlights subtle matte-black pouch reflections, gold foil accent band, and sharp visual contrast on a clean studio sweep.",
+          "alt": "Studio front render of Noor's Gourmet Food Premium Coffee with Moringa 200g matte black pouch with gold top ribbon, leaf inset, and steaming coffee sack"
+        },
+        {
+          "image": "/src/assets/work/coffee-with-moringa/coffee-moringa-print-dieline.jpg",
+          "title": "Print-Ready Front Pouch Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 200g Pouch Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Showcases layered charcoal damask texture, botanical line flourishes, bright green script contrast, and crisp regulatory seal placement.",
+          "alt": "Flat print-ready front artwork for Noor's Premium Coffee with Moringa 200g featuring dark damask texture, gold ribbon, green script lettering, and burlap bean sack"
+        },
+        {
+          "image": "/src/assets/work/coffee-with-moringa/coffee-moringa-master-sheet.jpg",
+          "title": "Unified A+ & Pouch Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Combines the wellness infographic banner directly above the flat die-line and finished 3D pouch render for fast client review.",
+          "alt": "Premium Coffee with Moringa (200g) — Unified A+ & Pouch Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

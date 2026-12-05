@@ -1,0 +1,96 @@
+{
+  "title": "Premium Paprika Powder (500g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 16,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "100% pure finely ground red peppers with sweet, earthy warmth.",
+  "products": [
+    {
+      "name": "Premium Paprika Powder (500g)",
+      "format": "500g Stand-Up Resealable Pouch · Halal",
+      "highlights": [
+        "100% pure finely ground red peppers with sweet, earthy warmth",
+        "Ideal for roasted meats, poultry rubs, hearty stews & marinades",
+        "Halal Prime Certified 500g resealable pouch with zero artificial colors"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "500g Stand-Up Resealable Pouch"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "Halal Prime · 100% Guarantee"
+        },
+        {
+          "label": "Origin",
+          "value": "Product of the Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/paprika-powder/paprika-powder-aplus-01-lifestyle.jpg",
+          "title": "Vibrant Color & Smoky Warmth",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Culinary Application",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the spice pouch to roasted poultry, rich stews, and dipping sauces with three clear cooking use-case icons.",
+          "alt": "Noor's Premium Paprika Powder 500g pouch on a sunlit wood table beside roasted chicken drumsticks, hearty stew bowl, paprika dip, and fresh red peppers"
+        },
+        {
+          "image": "/src/assets/work/paprika-powder/paprika-powder-aplus-02-benefits.jpg",
+          "title": "Rich Flavor & Purity Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Combines fresh red pepper cross-sections and vibrant spice texture with four scannable purity, versatility, and Halal claims.",
+          "alt": "Noor's Paprika Powder 500g pouch on travertine stone beside sliced red bell peppers and ground paprika mound highlighting natural purity and Halal quality"
+        },
+        {
+          "image": "/src/assets/work/paprika-powder/paprika-powder-studio-pouch.jpg",
+          "title": "3D Crimson-Damask Pouch Render",
+          "subtitle": "Studio Packaging Mockup",
+          "role": "3D Packaging Proof",
+          "dimensions": "Studio Pouch · 500g",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Demonstrates the rich crimson damask header, crisp gold curved trim, and realistic matte-pouch studio lighting.",
+          "alt": "Studio front render of Noor's Gourmet Food Premium Paprika Powder 500g stand-up pouch with crimson damask header, gold arc, and red bell pepper photography"
+        },
+        {
+          "image": "/src/assets/work/paprika-powder/paprika-powder-print-dieline.jpg",
+          "title": "Print-Ready Front Pouch Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 500g Pouch Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Showcases clean hierarchical typography, bright red pepper & paprika powder compositing, and regulatory seal alignment.",
+          "alt": "Flat print-ready front artwork for Noor's Premium Paprika Powder 500g featuring crimson damask pattern, serif and script typography, red peppers, and Halal Prime seal"
+        },
+        {
+          "image": "/src/assets/work/paprika-powder/paprika-powder-master-sheet.jpg",
+          "title": "Unified A+ & Pouch Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Frames the 4-point benefits strip above the flat print die-line and 3D pouch render in one cohesive executive sheet.",
+          "alt": "Premium Paprika Powder (500g) — Unified A+ & Pouch Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

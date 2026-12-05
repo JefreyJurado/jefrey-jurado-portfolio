@@ -1,0 +1,96 @@
+{
+  "title": "Orell's Premium Banana Thins",
+  "group": "packaging",
+  "featured": true,
+  "order": 4,
+  "client": "Orell's Food Brand",
+  "category": "Packaging · Amazon A+",
+  "year": "",
+  "summary": "Thinly sliced real bananas cooked with coconut oil.",
+  "products": [
+    {
+      "name": "Orell's Premium Banana Thins",
+      "format": "200g Clear Jar · 8 Servings",
+      "highlights": [
+        "Thinly sliced real bananas cooked with coconut oil",
+        "70% less sodium with low glycemic index cane sugar",
+        "No artificial preservatives — 138.49 kcal per 25g serving"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "200g Clear Jar · 8 Servings"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Nutrition Highlight",
+          "value": "138.49 kcal · 70% Less Sodium"
+        },
+        {
+          "label": "Origin & Barcode",
+          "value": "Philippines · 4 806514 541697"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/banana-thins/orells-aplus-01-lifestyle.jpg",
+          "title": "The Perfect Everyday Crunch",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Usage Context",
+          "dimensions": "970 × 600 px · 16:10",
+          "stack": true,
+          "craft": "",
+          "pitch": "Places the 200g jar in an aspirational morning routine so buyers immediately imagine how the snack fits into their day.",
+          "alt": "Orell's Premium Banana Thins jar styled on a sunlit kitchen counter beside a yogurt bowl topped with banana slices and iced coffee"
+        },
+        {
+          "image": "/src/assets/work/banana-thins/orells-aplus-02-benefits.jpg",
+          "title": "Nutritional & Health Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Answers the top four buyer health questions in under three seconds using clean iconography and high-contrast typography.",
+          "alt": "Orell's Banana Thins jar on a travertine stone block highlighting 70% Less Sodium, Low Glycemic Index, Real Banana Slices, and No Artificial Preservatives"
+        },
+        {
+          "image": "/src/assets/work/banana-thins/orells-aplus-03-jar-lineup.jpg",
+          "title": "360° Three-Angle Jar Lineup",
+          "subtitle": "Packaging Transparency Module",
+          "role": "Trust & Label Legibility",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Gives prospective shoppers and retail buyers a complete 360-degree inspection of the physical jar before purchase.",
+          "alt": "Three-angle studio render of Orell's Premium Banana Thins 200g jar showing nutrition panel, front mascot label, and distributor details"
+        },
+        {
+          "image": "/src/assets/work/banana-thins/orells-print-label-dieline.jpg",
+          "title": "Print-Ready Label Wrap Artwork",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Wrap · 200g Jar Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Proves to design clients that you handle full print production—not just mockups—including FDA-style nutrition tables and barcodes.",
+          "alt": "Flat print-ready wraparound label design for Orell's Premium Banana Thins showing Nutrition Facts, barcode, mascot character, and distributor details"
+        },
+        {
+          "image": "/src/assets/work/banana-thins/orells-master-sheet.jpg",
+          "title": "Unified A+ Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Summarizes the entire packaging-to-marketplace pipeline in a single glance for busy brand founders.",
+          "alt": "Orell's Premium Banana Thins — Unified A+ Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

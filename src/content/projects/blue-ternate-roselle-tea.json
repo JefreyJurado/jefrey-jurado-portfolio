@@ -1,0 +1,118 @@
+{
+  "title": "Blue Ternate & Roselle Tea Duo (80ml Boxes)",
+  "group": "packaging",
+  "featured": true,
+  "order": 3,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "Morning Revitalize Blue Ternate & Evening Calm Roselle botanical blends infused with peppermint.",
+  "products": [
+    {
+      "name": "Blue Ternate & Roselle Tea Duo (80ml Boxes)",
+      "format": "80ml Herbal Tea Cartons · + AO with Peppermint · 2 SKUs",
+      "highlights": [
+        "Morning Revitalize Blue Ternate & Evening Calm Roselle botanical blends infused with peppermint",
+        "100% caffeine-free herbal infusions rich in natural antioxidants & gentle on digestion",
+        "Coordinated sapphire-blue and ruby-crimson retail cartons with detailed back benefit guides"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "80ml Retail Tea Cartons (2 SKUs)"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Botanical Blend",
+          "value": "Blue Ternate / Roselle + Peppermint"
+        },
+        {
+          "label": "Origin",
+          "value": "Product of the Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/botanical-tea-duo-aplus-01-lifestyle.jpg",
+          "title": "Day-to-Night Botanical Duo",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Day & Evening Rituals",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Contrasts the vibrant sapphire morning cup with the spiced crimson evening brew beside both retail cartons and fresh florals.",
+          "alt": "Noor Blue Ternate and Roselle Tea cartons on a sunlit table beside sapphire-blue lemon mint mug, crimson cinnamon roselle mug, and fresh botanical blossoms"
+        },
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/botanical-tea-duo-aplus-02-benefits.jpg",
+          "title": "Morning-to-Evening & Peppermint Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Unifies both tea boxes with raw botanical ingredients and four clear morning-to-evening wellness and local origin claims.",
+          "alt": "Noor Blue Ternate and Roselle Tea boxes on travertine stone beside butterfly-pea blossoms, crimson roselle calyces, mint leaves, and clear herbal cup highlighting antioxidant, peppermint, and caffeine-free claims"
+        },
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/blue-ternate-tea-front-box.jpg",
+          "title": "Print-Ready Front Carton (Blue Ternate)",
+          "subtitle": "Front Carton Die-Line · Morning SKU",
+          "role": "Portfolio Craft Proof · Blue Ternate",
+          "dimensions": "Print Front · Carton Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Features rich sapphire floral depth, oval butterfly-pea cutout, \"+ AO with peppermint\" pill badge, and Revitalize tagline.",
+          "alt": "Flat print-ready front carton panel for Noor Blue Ternate Tea with deep sapphire petal backdrop, cyan script, butterfly-pea flower inset, peppermint badge, and 80ml label"
+        },
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/roselle-tea-front-box.jpg",
+          "title": "Print-Ready Front Carton (Roselle)",
+          "subtitle": "Front Carton Die-Line · Evening SKU",
+          "role": "Variant Front System · Roselle",
+          "dimensions": "Print Front · Carton Spec",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Mirrors the exact grid discipline of the Blue Ternate box in deep ruby tones tailored for Evening Calm positioning.",
+          "alt": "Flat print-ready front carton panel for Noor Roselle Tea with deep ruby calyx backdrop, warm cream script, fresh roselle inset, peppermint leaf icon, and Evening Calm tagline"
+        },
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/blue-ternate-tea-back-box.jpg",
+          "title": "Print-Ready Back Panel (Blue Ternate & Mint)",
+          "subtitle": "Back Carton Health Benefits · Morning SKU",
+          "role": "Regulatory & Benefit Copy · Blue Ternate",
+          "dimensions": "Print Back · Carton Spec",
+          "stack": false,
+          "craft": "",
+          "pitch": "Organizes 20 dual-column botanical benefits in crisp white serif typography fading into a monochromatic steaming mug.",
+          "alt": "Blue Ternate & Roselle Tea Duo (80ml Boxes) — Print-Ready Back Panel (Blue Ternate & Mint)"
+        },
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/roselle-tea-back-box.jpg",
+          "title": "Print-Ready Back Panel (Roselle & Mint)",
+          "subtitle": "Back Carton Health Benefits · Evening SKU",
+          "role": "Regulatory & Benefit Copy · Roselle",
+          "dimensions": "Print Back · Carton Spec",
+          "stack": false,
+          "craft": "",
+          "pitch": "Balances dual-column Roselle & Mint wellness points over a warm ruby-tinted pouring tea photograph.",
+          "alt": "Blue Ternate & Roselle Tea Duo (80ml Boxes) — Print-Ready Back Panel (Roselle & Mint)"
+        },
+        {
+          "image": "/src/assets/work/blue-ternate-roselle-tea/botanical-tea-duo-master-sheet.jpg",
+          "title": "Unified Dual-Tea Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Brings together the 4-benefit A+ strip and all four front and back retail carton panels in one cohesive master review sheet.",
+          "alt": "Blue Ternate & Roselle Tea Duo (80ml Boxes) — Unified Dual-Tea Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

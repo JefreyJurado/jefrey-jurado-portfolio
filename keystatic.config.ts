@@ -15,24 +15,22 @@ export default config({
       slugField: 'title',
       path: 'src/content/projects/*',
       format: { data: 'json' },
-      columns: ['category', 'year'],
+      columns: ['category', 'client'],
       schema: {
         title: fields.slug({
           name: { label: 'Title' },
-          slug: { label: 'Web address', description: 'Used in the page link, e.g. /work/balwik-magazine/' },
+          slug: { label: 'Web address', description: 'Used in the page link, e.g. /work/banana-thins/' },
         }),
         group: fields.select({
           label: 'Filter group',
           description: 'Which Work page filter this project appears under.',
           options: [
-            { label: 'Editorial', value: 'editorial' },
             { label: 'Packaging', value: 'packaging' },
-            { label: 'Logos & Branding', value: 'branding' },
+            { label: 'Brochures', value: 'print' },
+            { label: 'Invitations', value: 'invitations' },
             { label: 'Social Media', value: 'social' },
-            { label: 'Albums & Print', value: 'print' },
-            { label: 'Video Editing', value: 'video' },
           ],
-          defaultValue: 'editorial',
+          defaultValue: 'packaging',
         }),
         featured: fields.checkbox({
           label: 'Featured',
@@ -43,74 +41,62 @@ export default config({
           description: 'Lower numbers appear first. Featured projects always come before the rest.',
           defaultValue: 100,
         }),
-        category: fields.text({ label: 'Category', description: 'Shown on the card, e.g. "Magazine Design".' }),
+        category: fields.text({ label: 'Category', description: 'Shown on the card, e.g. "Packaging · Amazon A+".' }),
         client: fields.text({ label: 'Client' }),
-        role: fields.text({ label: 'My role' }),
-        year: fields.text({ label: 'Year', description: 'e.g. "2023" or "2021 – 2024".' }),
-        tools: fields.array(fields.text({ label: 'Tool' }), {
-          label: 'Tools',
-          itemLabel: (props) => props.value || 'Tool',
-        }),
+        year: fields.text({ label: 'Year', description: 'Optional, e.g. "2023" or "2021 – 2024".' }),
         summary: fields.text({ label: 'Summary', description: 'One sentence, shown under the title.', multiline: true }),
-        description: fields.array(fields.text({ label: 'Paragraph', multiline: true }), {
-          label: 'About the project',
-          description: 'Used when there is no case study below.',
-          itemLabel: (props) => props.value.slice(0, 60) || 'Paragraph',
-        }),
-        caseStudy: fields.object(
-          {
-            stats: fields.array(
-              fields.object({
-                value: fields.text({ label: 'Number', description: 'e.g. "156" or "15+"' }),
-                label: fields.text({ label: 'Label', description: 'e.g. "issues a year"' }),
-              }),
-              { label: 'Key numbers', itemLabel: (props) => `${props.fields.value.value} ${props.fields.label.value}` },
+        products: fields.array(
+          fields.object({
+            name: fields.text({ label: 'Product name' }),
+            format: fields.text({ label: 'Package format', description: 'e.g. "200g Clear Jar · 8 Servings"' }),
+            highlights: fields.array(fields.text({ label: 'Highlight' }), {
+              label: 'Highlights',
+              itemLabel: (props) => props.value.slice(0, 60) || 'Highlight',
+            }),
+            specs: fields.array(
+              fields.object({ label: fields.text({ label: 'Label' }), value: fields.text({ label: 'Value' }) }),
+              { label: 'Specs', itemLabel: (props) => `${props.fields.label.value}: ${props.fields.value.value}` },
             ),
-            brief: fields.text({ label: 'The brief', multiline: true }),
-            did: fields.text({ label: 'What I did', multiline: true }),
-            decisions: fields.array(fields.text({ label: 'Decision', multiline: true }), {
-              label: 'Design decisions',
-              itemLabel: (props) => props.value.slice(0, 60) || 'Decision',
-            }),
-            result: fields.text({ label: 'Result', description: 'Optional. Leave empty to hide it.', multiline: true }),
-          },
-          {
-            label: 'Case study',
-            description: 'Optional. Fill in "The brief" to show the case study instead of "About the project".',
-          },
-        ),
-        images: fields.array(
-          fields.object({
-            image: fields.image({
-              label: 'Image',
-              directory: 'src/assets/work',
-              publicPath: '/src/assets/work/',
-              validation: { isRequired: true },
-            }),
-            caption: fields.text({ label: 'Caption' }),
-            alt: fields.text({
-              label: 'Image description',
-              description:
-                'Optional. One sentence saying what the image shows, read out to blind visitors and used by Google. Not shown on the page.',
-              multiline: true,
-            }),
+            modules: fields.array(
+              fields.object({
+                image: fields.image({
+                  label: 'Image',
+                  directory: 'src/assets/work',
+                  publicPath: '/src/assets/work/',
+                  validation: { isRequired: true },
+                }),
+                title: fields.text({ label: 'Title' }),
+                subtitle: fields.text({ label: 'Subtitle' }),
+                role: fields.text({ label: 'Role', description: 'e.g. "Shopper Hero · Usage Context"' }),
+                dimensions: fields.text({ label: 'Dimensions', description: 'e.g. "970 × 600 px · 16:10"' }),
+                stack: fields.checkbox({
+                  label: 'Amazon A+ banner',
+                  description: 'Shown in the 970px A+ stack, edge to edge, in this order.',
+                }),
+                craft: fields.select({
+                  label: 'Kind of piece',
+                  options: [
+                    { label: 'Other', value: '' },
+                    { label: 'Print die-line', value: 'dieline' },
+                    { label: 'Studio / 3D render', value: 'studio' },
+                    { label: 'Presentation sheet', value: 'composite' },
+                  ],
+                  defaultValue: '',
+                }),
+                pitch: fields.text({ label: 'Client pitch', multiline: true }),
+                alt: fields.text({
+                  label: 'Image description',
+                  description: 'One sentence saying what the image shows, read out to blind visitors and used by Google.',
+                  multiline: true,
+                }),
+              }),
+              { label: 'Images', itemLabel: (props) => props.fields.title.value || 'Image' },
+            ),
           }),
           {
-            label: 'Images',
-            description:
-              'The first image is the cover on the Work page. Drag to reorder. For a video project, add a thumbnail here.',
-            itemLabel: (props) => props.fields.caption.value || 'Image',
-          },
-        ),
-        videos: fields.array(
-          fields.object({
-            url: fields.url({ label: 'YouTube or Vimeo link', validation: { isRequired: true } }),
-            caption: fields.text({ label: 'Caption' }),
-          }),
-          {
-            label: 'Videos',
-            description: 'Paste a YouTube or Vimeo link (unlisted is fine). Shown above the image gallery.',
-            itemLabel: (props) => props.fields.caption.value || props.fields.url.value || 'Video',
+            label: 'Products',
+            description: 'Most case studies have one product; a product line (e.g. the coffee range) has several.',
+            itemLabel: (props) => props.fields.name.value || 'Product',
           },
         ),
       },

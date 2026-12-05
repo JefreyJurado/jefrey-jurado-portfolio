@@ -1,0 +1,96 @@
+{
+  "title": "Brown Cane Sugar (250g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 21,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "Pure unrefined sugarcane syrup & polyphenol extract from Sagay City, Negros Occidental.",
+  "products": [
+    {
+      "name": "Brown Cane Sugar (250g)",
+      "format": "250g Stand-Up Resealable Pouch · Non-GMO · Low GI",
+      "highlights": [
+        "Pure unrefined sugarcane syrup & polyphenol extract from Sagay City, Negros Occidental",
+        "Low Glycemic Index sweetness with zero additives, zero aftertaste, and Non-GMO purity",
+        "Versatile 250g pouch crafted for coffee, tea, baking, and everyday cooking"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "250g Stand-Up Resealable Pouch"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Claims & Purity",
+          "value": "Low Glycemic Index · Non-GMO · Zero Additives"
+        },
+        {
+          "label": "Origin",
+          "value": "Sagay City, Negros Occidental, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/brown-cane-sugar/brown-cane-sugar-aplus-01-lifestyle.jpg",
+          "title": "Rich, Unrefined & Delicious",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Beverage & Baking Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the unrefined cane crystals directly to morning coffee, hot tea, and home baking pastries with three crisp culinary icons.",
+          "alt": "Brown Cane Sugar 250g pouch on a sunlit wood table beside a wooden bowl of golden raw cane crystals, black coffee, tea cup, cinnamon roll, and croissant"
+        },
+        {
+          "image": "/src/assets/work/brown-cane-sugar/brown-cane-sugar-aplus-02-benefits.jpg",
+          "title": "Low GI & Philippine Cane Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases fresh Negros Occidental sugarcane stalks alongside four clear Low Glycemic Index, Non-GMO, and clean-sweetness claims.",
+          "alt": "Brown Cane Sugar 250g pouch on travertine stone beside a wooden bowl of cane sugar and fresh green sugarcane stalks highlighting Low Glycemic Index, Zero Additives & Non-GMO, Zero Aftertaste, and Philippine Cane Quality"
+        },
+        {
+          "image": "/src/assets/work/brown-cane-sugar/brown-cane-sugar-front-dieline.jpg",
+          "title": "Print-Ready Front Pouch Die-Line",
+          "subtitle": "Front Packaging Die-Line",
+          "role": "Portfolio Craft Proof · Front Panel",
+          "dimensions": "Print Front · 250g Pouch Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Features crisp vector sugarcane stalks framing the curved dark-green canopy, wooden sugar-bowl illustration, and Cavite distributor block.",
+          "alt": "Flat print-ready front artwork for NOOR Food Product Trading Brown Cane Sugar 250g with illustrated green cane stalks, dark green field canopy, Cavite distributor info, and 250g badge"
+        },
+        {
+          "image": "/src/assets/work/brown-cane-sugar/brown-cane-sugar-back-dieline.jpg",
+          "title": "Print-Ready Back Panel & Nutrition Die-Line",
+          "subtitle": "Back Panel & Nutrition Die-Line",
+          "role": "Portfolio Craft Proof · Back Panel",
+          "dimensions": "Print Back · 250g Pouch Spec",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Demonstrates full % RENI Nutrition Facts typesetting (15 kcal / 4g serving), polyphenol extract ingredients, and Sagay Central manufacturing credits.",
+          "alt": "Flat print-ready back panel artwork for Brown Cane Sugar showing Low Glycemic Index copy, detailed % RENI Nutrition Facts table, ingredients, and Sagay Central Incorporated address"
+        },
+        {
+          "image": "/src/assets/work/brown-cane-sugar/brown-cane-sugar-master-sheet.jpg",
+          "title": "Unified A+ & Front-Back Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Stacks the 4-point benefits infographic directly above the front and back print die-lines for instant client & printer sign-off.",
+          "alt": "Brown Cane Sugar (250g) — Unified A+ & Front-Back Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Noor Bignay Jam (350ml)",
+  "group": "packaging",
+  "featured": false,
+  "order": 12,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "Crafted from whole-fruit Philippine bignay berries.",
+  "products": [
+    {
+      "name": "Noor Bignay Jam (350ml)",
+      "format": "350ml Glass Jar · Low Glycemic Index",
+      "highlights": [
+        "Crafted from whole-fruit Philippine bignay berries",
+        "Rich in Mangifer polyphenol antioxidant & Low Glycemic Index",
+        "Halal Certified & natural — zero artificial preservatives"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "350ml Glass Jar · Burgundy Cap"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "Philippines Halal · Halal Prime"
+        },
+        {
+          "label": "Key Functional Claim",
+          "value": "Mangifer Antioxidant · Low GI"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/bignay-jam/bignay-jam-aplus-01-lifestyle.jpg",
+          "title": "Sweet, Tangy & Versatile",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Usage Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Frames the 350ml jar beside warm toast, croissants, and tea so buyers immediately picture everyday breakfast and cheese-board pairings.",
+          "alt": "Noor Bignay Jam 350ml jar on a sunlit wooden breakfast table beside jam-topped toast, a croissant, teacup, and fresh bignay berries"
+        },
+        {
+          "image": "/src/assets/work/bignay-jam/bignay-jam-aplus-02-benefits.jpg",
+          "title": "Mangifer & Low GI Health Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Communicates antioxidant benefits, glycemic friendliness, whole-fruit authenticity, and Halal certification in a clean four-point scan.",
+          "alt": "Noor Bignay Jam jar on a stone pedestal highlighting Rich in Mangifer, Low Glycemic Index, Real Bignay Fruit, and Halal Certified & Natural"
+        },
+        {
+          "image": "/src/assets/work/bignay-jam/bignay-jam-aplus-03-jar-lineup.jpg",
+          "title": "360° Three-Angle Glass Jar Lineup",
+          "subtitle": "Packaging Transparency Module",
+          "role": "Trust & Label Legibility",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Lets shoppers inspect the full curved wraparound copy, Nutrition Facts table, and Philippines Halal badges from every angle.",
+          "alt": "Three-angle studio render of Noor Bignay Jam 350ml jar showing health watcher benefits, front label, and Nutrition Facts with Halal seals"
+        },
+        {
+          "image": "/src/assets/work/bignay-jam/bignay-jam-print-label-dieline.jpg",
+          "title": "Print-Ready Wraparound Label Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Wrap · 350ml Jar Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Demonstrates full print-production precision—from curved photographic berry borders and toast inset masking to regulatory Nutrition Facts and Halal seals.",
+          "alt": "Flat print-ready wraparound label design for Noor Bignay Jam 350ml showing Mangifer copy, toast inset, Nutrition Facts, and Halal Prime seal"
+        },
+        {
+          "image": "/src/assets/work/bignay-jam/bignay-jam-master-sheet.jpg",
+          "title": "Unified A+ Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Unifies the infographic strip, flat die-line, and 3D glass jar render into one cohesive presentation sheet.",
+          "alt": "Noor Bignay Jam (350ml) — Unified A+ Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

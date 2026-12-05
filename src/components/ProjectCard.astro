@@ -58,7 +58,7 @@ const sizes = `(max-width: 760px) ${shown(77, 55)}, ${desktop}`;
   </div>
   <div class="card__caption">
     <h3>{title}</h3>
-    <span class="muted">{category} · {year}</span>
+    <span class="muted">{category}{year && ` · ${year}`}</span>
   </div>
 </a>
 

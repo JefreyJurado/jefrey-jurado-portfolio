@@ -1,0 +1,86 @@
+{
+  "title": "SMITH 6-Panel Tri-Fold Brochure",
+  "group": "print",
+  "featured": true,
+  "order": 5,
+  "client": "Secular Male Institute of the Two Hearts of Jesus and Mary",
+  "category": "Brochure",
+  "year": "2019 – 2021",
+  "summary": "Full 6-panel C-fold brochure covering Front Cover, Inside Spread, Flap & Back Contact Panel.",
+  "products": [
+    {
+      "name": "SMITH 6-Panel Tri-Fold Brochure",
+      "format": "11×8.5 in Tri-Fold · 170gsm Silk-Coated Paper",
+      "highlights": [
+        "Full 6-panel C-fold brochure covering Front Cover, Inside Spread, Flap & Back Contact Panel",
+        "Outside sheet pairs working-men vocation collage & crest with Mission, Life of SMITH & Join details",
+        "Inside 3-panel spread flows from discernment questions to handshake welcome & Canon Law explainer",
+        "Includes standing oak C-fold studio mockup, travertine flat-lay, and interactive fold states"
+      ],
+      "specs": [
+        {
+          "label": "Flat Press Size",
+          "value": "11 × 8.5 in (+ 0.125 in Crop-Mark Bleed)"
+        },
+        {
+          "label": "Folded Trim Size",
+          "value": "3.66 × 8.5 in (6-Panel C-Fold)"
+        },
+        {
+          "label": "Paper Stock",
+          "value": "170gsm Matte Silk-Coated Art Paper"
+        },
+        {
+          "label": "Portfolio Modules",
+          "value": "2 Editorial Mockups + 4-State Interactive C-Fold"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/smith-brochure/smith-brochure-standing-mockup.jpg",
+          "title": "Standing & C-Fold Studio Mockup",
+          "subtitle": "Architectural Oak Tabletop Brochure Presentation",
+          "role": "Editorial Hero Mockup",
+          "dimensions": "16:9 Studio Standing",
+          "stack": true,
+          "craft": "",
+          "pitch": "Demonstrates how the navy panels, circular crest, and clean typography hold together across real upright C-fold creases.",
+          "alt": "Standing studio mockup of the SMITH Secular Male Institute tri-fold brochure showing the partially unfolded 3-panel inside spread beside the folded front cover on warm oak wood"
+        },
+        {
+          "image": "/src/assets/work/smith-brochure/smith-brochure-flatlay-mockup.jpg",
+          "title": "Travertine Spread & Folded Flat-Lay",
+          "subtitle": "Overhead Complete 6-Panel Context Presentation",
+          "role": "Spread Context Mockup",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Frames the entire 6-panel reading journey—Front Cover, full Inside Spread, and Back How-to-Join panel—in one editorial frame.",
+          "alt": "Overhead flat-lay studio mockup on cream travertine showing the unfolded 3-panel inside spread between folded front and back covers of the SMITH brochure"
+        },
+        {
+          "image": "/src/assets/work/smith-brochure/smith-brochure-outside-sheet.jpg",
+          "title": "Outside 3-Panel Press Sheet",
+          "subtitle": "Outside Press Sheet · Inside Flap, Back & Front Cover",
+          "role": "3D Viewer Outside & Press Proof",
+          "dimensions": "3744 × 2717 px · 300 DPI",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Delivers the full outside press layout complete with corner crop marks, crest badge, and contact application emails.",
+          "alt": "Print-ready outside 3-panel tri-fold sheet with crop marks containing Mission and Life of SMITH flap, Prayer/Apostolic/Fraternal Life back cover, and Secular Male Institute front cover"
+        },
+        {
+          "image": "/src/assets/work/smith-brochure/smith-brochure-inside-sheet.jpg",
+          "title": "Inside 3-Panel Press Sheet",
+          "subtitle": "Inside Press Sheet · Vocation Questions & Canon Law Spread",
+          "role": "3D Viewer Inside & Press Proof",
+          "dimensions": "3744 × 2717 px · 300 DPI",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Preserves razor-sharp body copy across all three inside panels for effortless reading and client proofreading.",
+          "alt": "Print-ready inside 3-panel tri-fold sheet with crop marks showing thinking man vocation questions, handshake welcome message, and What is a Secular Institute navy panel"
+        }
+      ]
+    }
+  ]
+}

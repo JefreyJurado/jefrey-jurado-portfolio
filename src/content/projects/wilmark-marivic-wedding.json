@@ -1,0 +1,86 @@
+{
+  "title": "Wilmark & Marivic Wedding Invitation",
+  "group": "invitations",
+  "featured": true,
+  "order": 6,
+  "client": "Private client",
+  "category": "Wedding Invitation",
+  "year": "",
+  "summary": "Two-sided 5×7 rose-gold brushed metallic card paired with deep magenta rose framing.",
+  "products": [
+    {
+      "name": "Wilmark & Marivic Wedding Invitation",
+      "format": "5×7 Two-Sided Print · 350gsm Cotton Card + Blush Envelope",
+      "highlights": [
+        "Two-sided 5×7 rose-gold brushed metallic card paired with deep magenta rose framing",
+        "Ceremony details: Dec 27, 2020 · 2PM · St. Peter the Martyr Parish, Labrador, Pangasinan",
+        "Complete back card layout for Principal Sponsors, Best Man, Maid of Honor & Entourage",
+        "Paired with travertine flat-lay and dusty-rose wax-sealed envelope studio mockups"
+      ],
+      "specs": [
+        {
+          "label": "Card Trim Size",
+          "value": "5 × 7 in (Two-Sided Print)"
+        },
+        {
+          "label": "Paper & Finish",
+          "value": "350gsm Soft-Touch Cotton + Rose-Gold Foil Tone"
+        },
+        {
+          "label": "Envelope & Seal",
+          "value": "Dusty-Rose Cotton Pocket + W&M Wax Seal"
+        },
+        {
+          "label": "Portfolio Modules",
+          "value": "2 Editorial Mockups + Front/Back Interactive Flip"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-flatlay-mockup.jpg",
+          "title": "Travertine & Silk Flat-Lay Mockup",
+          "subtitle": "Editorial Overhead Stationery Presentation",
+          "role": "Editorial Hero Mockup",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Positions both the ceremony front and sponsor back side-by-side on warm travertine stone with rose-gold wax seal styling.",
+          "alt": "Overhead flat-lay studio mockup of Wilmark and Marivic wedding invitation front and sponsors back cards styled on cream travertine with blush silk ribbon, roses, and wax-sealed envelope"
+        },
+        {
+          "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-angled-mockup.jpg",
+          "title": "Angled Envelope & Card Studio Mockup",
+          "subtitle": "Tactile Paper Edge & Depth Presentation",
+          "role": "Detail Depth Mockup",
+          "dimensions": "16:9 Angled Tabletop",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights thick cotton paper bevels and the rose-gold metallic sweep against a matching dusty-rose envelope.",
+          "alt": "Three-quarter studio mockup of Wilmark and Marivic 350gsm wedding invitation leaned against a dusty-rose envelope with blush garden rose and soft sunlight shadows"
+        },
+        {
+          "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-front-print.jpg",
+          "title": "Front Ceremony Print Artwork",
+          "subtitle": "Front Print File · Ceremony & Couple Script",
+          "role": "3D Flip Front & Print Spec",
+          "dimensions": "5×7 Print Front · 300 DPI",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Displays crisp formal calligraphy, filigree corner flourish, rose-gold rings, and Matthew 9:16 scripture at full print sharpness.",
+          "alt": "Front print artwork for Wilmark and Marivic wedding invitation on December 27 2020 at 2PM at St. Peter the Martyr Parish Labrador Pangasinan with gold wedding rings and Matthew 9:16 verse"
+        },
+        {
+          "image": "/src/assets/work/wilmark-marivic-wedding/wilmark-marivic-back-print.jpg",
+          "title": "Back Entourage & Sponsors Artwork",
+          "subtitle": "Back Print File · Principal Sponsors & Entourage",
+          "role": "3D Flip Back & Print Spec",
+          "dimensions": "5×7 Print Back · 300 DPI",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Balances a structured multi-column sponsor hierarchy against matching rose-gold gradient and bottom rose border.",
+          "alt": "Back print artwork listing Principal Sponsors, Best Man, Maid of Honor, Groomsmen, Bridesmaids, Flower Girls, and Ring Bearers for Wilmark and Marivic"
+        }
+      ]
+    }
+  ]
+}

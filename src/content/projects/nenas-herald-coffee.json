@@ -1,64 +1,384 @@
 {
-  "title": "Nena's Herald Coffee",
+  "title": "Nena's Herald Coffee Line",
   "group": "packaging",
-  "featured": false,
-  "order": 9,
+  "featured": true,
+  "order": 1,
   "client": "Nena's-Herald Health & Beauty Products",
-  "category": "Packaging",
+  "category": "Packaging · Amazon A+",
   "year": "2022 – 2024",
-  "role": "Packaging Designer",
-  "tools": [
-    "Photoshop",
-    "Illustrator"
-  ],
-  "summary": "Stand-up pouch packaging for a line of six herbal coffee blends.",
-  "description": [
-    "I designed the pouch system for a family of herbal coffee blends: Herbal, Collagen, Inday, Insulin, Purple and Tindog.",
-    "One shared layout, logo placement and leaf motif keep the range consistent, while each blend gets its own color so customers can tell them apart at a glance. I also designed the matching calling card."
-  ],
-  "caseStudy": {
-    "stats": [],
-    "brief": "",
-    "did": "",
-    "decisions": [],
-    "result": ""
-  },
-  "images": [
+  "summary": "Six 21g herbal coffee sachets: Amazon A+ modules, flat print die-lines and one shared pack system.",
+  "products": [
     {
-      "image": "/src/assets/work/nenas-herald-coffee/images/0/image.jpg",
-      "caption": "Herbal Coffee",
-      "alt": "Nena's-Herald Herbal Coffee stand-up pouch in blue tones with a leaf logo, a cup of coffee and the herbal ingredients, on a light blue background."
+      "name": "Nena's-Herald 7-in-1 Herbal Coffee (21g)",
+      "format": "21g Single-Serve 7-in-1 Herbal Sachet · FDA & Halal",
+      "highlights": [
+        "7-in-1 herbal blend with Spirulina, Serpentina, Banaba, Mangosteen, Turmeric, Agaricus & Insulin Plant",
+        "Formulated to support daily immune defense, cellular health, and mental clarity",
+        "FDA Philippines & Halal Certified 21g single-serve sachet"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/herbal-coffee-aplus-01-lifestyle.jpg",
+          "title": "7-in-1 Botanical Wellness",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Botanical Ingredient Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the 7-in-1 herbal coffee beside fresh mangosteen, turmeric roots, and botanical leaves with clean teal-accented wellness icons.",
+          "alt": "Nena's-Herald 7-in-1 Herbal Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, roasted beans, sliced turmeric rhizomes, serpentina leaves, and mangosteen fruit"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/herbal-coffee-aplus-02-benefits.jpg",
+          "title": "Daily Immune & Mind Support Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Breaks down the seven botanical actives across immune support, mental clarity, and dual FDA & Halal certification.",
+          "alt": "Nena's-Herald Herbal Coffee 21g pouch on travertine stone beside sliced turmeric, espresso mug, and coffee beans above Daily Immune & Cell Support, Sharpens Mind & Memory, FDA & Halal Certified, and Rich 7-in-1 Herbal Brew icons"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/herbal-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Organizes all seven botanical ingredient insets (Banaba, Mangosteen, Turmeric, Agaricus, Insulin, Serpentina, Spirulina) alongside detailed benefit copy.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald 7-in-1 Herbal Coffee 21g featuring ocean-teal gradient, seven circular botanical ingredient badges, FDA & Halal seals, and Laguna shop contact"
+        }
+      ]
     },
     {
-      "image": "/src/assets/work/nenas-herald-coffee/images/1/image.jpg",
-      "caption": "Collagen Coffee",
-      "alt": "Nena's-Herald Collagen Coffee stand-up pouch in magenta, on a pink background."
+      "name": "Nena's-Herald Collagen Coffee (21g)",
+      "format": "21g Single-Serve Beauty Blend Sachet · FDA & Halal",
+      "highlights": [
+        "Enriched with Collagen & Glutathione plus Gotu Kola, Tongkat-Ali & Agaricus Mushroom",
+        "Smooth instant beauty brew dissolving cleanly in 150ml hot water",
+        "FDA Philippines & Halal Certified 21g single-serve sachet"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/collagen-coffee-aplus-01-lifestyle.jpg",
+          "title": "Radiant Skin in Every Sip",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Beauty Ritual Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Unites morning beauty vanity cues—rose petals, facial serum, and sunlit mug—with collagen, glutathione, and herbal mushroom callouts.",
+          "alt": "Nena's-Herald Collagen Coffee 21g pouch on a sunlit vanity table beside a creamy steaming mug, roasted coffee beans, rose petals, and skincare accessories"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/collagen-coffee-aplus-02-benefits.jpg",
+          "title": "Beauty Glow & Herbal Vitality Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Collagen & Glutathione beauty glow, Tongkat-Ali & Agaricus herbal vitality, FDA & Halal seals, and 150ml instant prep.",
+          "alt": "Nena's-Herald Collagen Coffee 21g pouch on travertine stone beside a steaming dark espresso mug and roasted beans above Beauty & Skin Glow, Herbal Vitality Blend, FDA & Halal Certified, and Quick & Delicious icons"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/collagen-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Showcases bold magenta-to-violet color blocking, lime-green script contrast, directions/ingredients hierarchy, and Laguna distributor card.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Collagen Coffee 21g featuring vibrant magenta-plum gradient, golden leaf silhouette mark, FDA & Halal seals, preparation directions, and ingredient block"
+        }
+      ]
     },
     {
-      "image": "/src/assets/work/nenas-herald-coffee/images/2/image.jpg",
-      "caption": "Inday Coffee",
-      "alt": "Nena's-Herald Inday Coffee stand-up pouch in warm brown, on a cream background."
+      "name": "Nena's-Herald Inday Coffee (21g)",
+      "format": "21g Single-Serve Adaptogenic Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Infused with Maca Root, Ginseng, Tongkat Ali, Agaricus & Trace Minerals for stamina",
+        "Enriched with Mangosteen & Grapeseed antioxidants and sweetened naturally with Stevia",
+        "FDA Philippines & Halal Certified 21g single-serve sachet"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/inday-coffee-aplus-01-lifestyle.jpg",
+          "title": "Daily Energy & Vitality",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Adaptogen & Stevia Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the espresso-toned sachet directly to fresh ginseng, maca root, mangosteen, and pure Stevia on a sunny morning counter.",
+          "alt": "Nena's-Herald Inday Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, mangosteen fruit, ginseng root, dried maca, roasted beans, and a glass jar labeled Stevia"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/inday-coffee-aplus-02-benefits.jpg",
+          "title": "Stamina, Memory & Stevia Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Maca & Ginseng stamina, Mangosteen & Grapeseed focus, FDA & Halal certification, and natural Stevia sweetness.",
+          "alt": "Nena's-Herald Inday Coffee 21g pouch on travertine stone beside espresso mug, coffee beans, and ginseng root above Daily Energy & Vitality, Memory & Mood Support, FDA & Halal Certified, and Smooth Herbal Brew icons"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/inday-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Blends lifestyle silhouette portraiture into rich espresso-brown curves alongside the vertical botanical ingredient stack and benefits block.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Inday Coffee 21g featuring cocoa-brown lifestyle portrait blend, 11-ingredient list, FDA & Halal seals, and Laguna shop contact"
+        }
+      ]
     },
     {
-      "image": "/src/assets/work/nenas-herald-coffee/images/3/image.jpg",
-      "caption": "Insulin Coffee",
-      "alt": "Nena's-Herald Insulin Coffee stand-up pouch in dark green, on a light green background."
+      "name": "Nena's-Herald Insulin Coffee (21g)",
+      "format": "21g Single-Serve Herbal Balance Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Formulated with Insulin Plant, Banaba & Ampalaya for daily metabolic balance",
+        "Enriched with Serpentina, Agaricus Mushroom, Mangosteen & Garcinia Cambogia",
+        "FDA Philippines & Halal Certified 21g single-serve sachet sweetened with Stevia"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/insulin-coffee-aplus-01-lifestyle.jpg",
+          "title": "Daily Herbal Balance",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Botanical Balance Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the forest-green sachet directly to sliced bitter melon (ampalaya), insulin plant leaves, and Stevia sweetness.",
+          "alt": "Nena's-Herald Insulin Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, roasted coffee beans, sliced green ampalaya, and botanical leaves"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/insulin-coffee-aplus-02-benefits.jpg",
+          "title": "Metabolic & Digestive Wellness Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Insulin Plant, Banaba & Ampalaya balance alongside Serpentina digestive support, FDA & Halal certification, and Stevia.",
+          "alt": "Nena's-Herald Insulin Coffee 21g pouch on travertine stone beside espresso mug, roasted beans, and sliced ampalaya above Herbal Metabolic Support, Digestive & Liver Wellness, FDA & Halal Certified, and Smooth Herbal Brew icons"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/insulin-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Frames vivid neon-lime & white typography across a deep botanical green curve above the 8-ingredient column and Laguna distributor block.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Insulin Coffee 21g featuring forest-green gradient, 8-herb ingredient column, FDA & Halal seals, steaming mug, and Laguna shop contact"
+        }
+      ]
     },
     {
-      "image": "/src/assets/work/nenas-herald-coffee/images/4/image.jpg",
-      "caption": "Purple Coffee",
-      "alt": "Nena's-Herald Purple Coffee stand-up pouch in purple, on a lilac background."
+      "name": "Nena's-Herald Purple Coffee (21g)",
+      "format": "21g Single-Serve Super Anti-Oxidant Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Enriched with Purple Corn Extract, Mangosteen & Grapeseed for potent antioxidant protection",
+        "Formulated with Moringa, Barley, Agaricus Mushroom & Ginseng for immune & weight support",
+        "FDA Philippines & Halal Certified 21g single-serve sachet sweetened with Stevia"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/purple-coffee-aplus-01-lifestyle.jpg",
+          "title": "Antioxidant Daily Brew",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Superfood Ingredient Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the royal-violet sachet beside vibrant purple corn, mangosteen fruit, and moringa sprigs on a bright wooden table.",
+          "alt": "Nena's-Herald Purple Coffee 21g pouch on a sunlit wood table beside a dark steaming mug, sliced mangosteen, purple corn cob with kernels, moringa sprigs, and roasted beans"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/purple-coffee-aplus-02-benefits.jpg",
+          "title": "Antioxidant & Immune Support Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights Purple Corn & Grapeseed antioxidants alongside Moringa, Barley & Ginseng vitality, FDA & Halal seals, and Stevia.",
+          "alt": "Nena's-Herald Purple Coffee 21g pouch on travertine stone beside espresso mug, roasted beans, purple corn cob, and moringa leaves above Powerful Antioxidant Blend, Immune & Weight Support, FDA & Halal Certified, and Smooth Herbal Brew icons"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/purple-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Balances vivid yellow-and-white script lettering over deep royal violet alongside clear antioxidant benefits and ingredient disclosures.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Purple Coffee 21g featuring royal-violet gradient, Super Anti-Oxidant Coffee header, Benefits & Ingredients blocks, FDA & Halal seals, and Laguna shop contact"
+        }
+      ]
     },
     {
-      "image": "/src/assets/work/nenas-herald-coffee/images/5/image.jpg",
-      "caption": "Tindog Coffee",
-      "alt": "Nena's-Herald Tindog Coffee stand-up pouch in black and grey, on a white background."
-    },
-    {
-      "image": "/src/assets/work/nenas-herald-coffee/images/6/image.jpg",
-      "caption": "Calling Card",
-      "alt": "Calling card for Nena E. Mallari, CEO of Nena's-Herald Health and Beauty Products Shop, in green and white with the leaf logo. Contact details are blurred."
+      "name": "Nena's-Herald Tindog Coffee (21g)",
+      "format": "21g Single-Serve Vitality Blend Sachet · Stevia · FDA & Halal",
+      "highlights": [
+        "Formulated with Tongkat Ali, Maca Root & Ginseng for lasting daily stamina & energy",
+        "Enriched with Agaricus Mushroom, Grapeseed & Mangosteen for cognitive support",
+        "FDA Philippines & Halal Certified 21g single-serve sachet sweetened with Stevia"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "21g Single-Serve Foil Sachet"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Certified · Stevia"
+        },
+        {
+          "label": "Origin",
+          "value": "San Pablo City, Laguna, Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/tindog-coffee-aplus-01-lifestyle.jpg",
+          "title": "Daily Stamina & Vitality",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Root Energy Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the bold charcoal sachet beside fresh maca bulbs, ginseng slices, and steaming black coffee with high-contrast stamina icons.",
+          "alt": "Nena's-Herald Tindog Coffee 21g matte-charcoal pouch on a sunlit wood table beside glass and ceramic espresso mugs, sliced maca root, ginseng slices, and roasted coffee beans"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/tindog-coffee-aplus-02-benefits.jpg",
+          "title": "Stamina, Memory & Stevia Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 1240 px · 3:4",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases Tongkat Ali & Maca stamina, Agaricus & Grapeseed focus support, FDA & Halal seals, and Stevia sweetness.",
+          "alt": "Nena's-Herald Tindog Coffee 21g pouch on travertine stone beside espresso mug, roasted beans, and sliced maca root above Daily Stamina & Vitality, Memory & Focus Support, FDA & Halal Certified, and Smooth Herbal Brew icons"
+        },
+        {
+          "image": "/src/assets/work/nenas-herald-coffee/tindog-coffee-print-dieline.jpg",
+          "title": "Print-Ready Front Sachet Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 21g Sachet Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Blends bold fitness silhouette imagery into a matte-black curve with gold block lettering and the 11-herb ingredient column.",
+          "alt": "Flat print-ready front artwork for Nena's-Herald Tindog Coffee 21g featuring charcoal fitness portrait backdrop, 11-ingredient list, FDA & Halal seals, and Laguna shop contact"
+        }
+      ]
     }
-  ],
-  "videos": []
+  ]
 }

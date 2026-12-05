@@ -1,0 +1,96 @@
+{
+  "title": "Concentrated Calamansi Juice (350ml)",
+  "group": "packaging",
+  "featured": false,
+  "order": 13,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "Crafted from authentic Philippine calamansi citrus concentrate.",
+  "products": [
+    {
+      "name": "Concentrated Calamansi Juice (350ml)",
+      "format": "350ml Glass Bottle · LGI Cane Sugar",
+      "highlights": [
+        "Crafted from authentic Philippine calamansi citrus concentrate",
+        "Sweetened with Low Glycemic Index (LGI) cane sugar",
+        "Halal Prime Certified — versatile for iced drinks & warm citrus tea"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "350ml Glass Bottle · Green Cap"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "Halal Prime · 100% Guarantee"
+        },
+        {
+          "label": "Origin & Barcode",
+          "value": "Philippines · 40181 700982"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/calamansi-juice/calamansi-juice-aplus-01-lifestyle.jpg",
+          "title": "Crisp, Zesty & Refreshing",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Beverage Versatility",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Demonstrates two distinct serving occasions—chilled iced refreshment and soothing warm citrus tea—in a single sunlit scene.",
+          "alt": "Noor's Concentrated Calamansi Juice 350ml bottle on a sunlit wood counter beside an iced mint calamansi drink, steaming citrus tea, and fresh calamansi limes"
+        },
+        {
+          "image": "/src/assets/work/calamansi-juice/calamansi-juice-aplus-02-benefits.jpg",
+          "title": "Immunity & Digestion Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Pairs crisp water-droplet citrus lighting with four scannable wellness pillars: Vitamin C immunity, LGI sugar, digestion support, and Halal certification.",
+          "alt": "Noor's Calamansi Juice bottle on a travertine block highlighting Boosts Immunity, Low Glycemic Index, Supports Digestion & Detox, and Halal Certified & Natural"
+        },
+        {
+          "image": "/src/assets/work/calamansi-juice/calamansi-juice-aplus-03-bottle-lineup.jpg",
+          "title": "360° Three-Angle Bottle Lineup",
+          "subtitle": "Packaging Transparency Module",
+          "role": "Trust & Label Legibility",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Reveals the Nutrition Facts panel, Halal Prime seal, front citrus splash, and back-label wellness story cleanly around the curved glass bottle.",
+          "alt": "Three-angle studio render of Noor's Concentrated Calamansi Juice 350ml bottle showing Nutrition Facts, front splash label, and Good Juice for Good Moments copy"
+        },
+        {
+          "image": "/src/assets/work/calamansi-juice/calamansi-juice-print-label-dieline.jpg",
+          "title": "Print-Ready Wraparound Label Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Wrap · 350ml Bottle Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Showcases seamless droplet textures, layered citrus splash masking, regulatory Nutrition Facts, LGI study citation, and crisp print barcode placement.",
+          "alt": "Flat print-ready wraparound label design for Noor's Concentrated Calamansi Juice 350ml with water-droplet top band, citrus splash, Nutrition Facts, and barcode"
+        },
+        {
+          "image": "/src/assets/work/calamansi-juice/calamansi-juice-master-sheet.jpg",
+          "title": "Unified A+ Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Unifies the infographic strip, flat die-line, and 3D glass bottle render into one master client approval sheet.",
+          "alt": "Concentrated Calamansi Juice (350ml) — Unified A+ Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

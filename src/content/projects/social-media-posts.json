@@ -1,0 +1,480 @@
+{
+  "title": "Social Media Posts",
+  "group": "social",
+  "featured": false,
+  "order": 40,
+  "client": "SHInsures, LifePeaks Heaven (AXA) and SMITH",
+  "category": "Social Media",
+  "year": "2019 – 2024",
+  "summary": "Nine post sets for an insurance advisor, an AXA hiring drive and a Catholic institute, shown in the feed.",
+  "products": [
+    {
+      "name": "SHInsures — insurance quote posts",
+      "format": "SHInsures / insurance advisor",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-1-s1.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-1-poster-2.jpg",
+          "title": "Poster 2",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 2 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-1-poster-3.jpg",
+          "title": "Poster 3",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 3 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-1-poster-4.jpg",
+          "title": "Poster 4",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 4 social media post"
+        }
+      ]
+    },
+    {
+      "name": "SHInsures — insurance quote posts",
+      "format": "SHInsures / insurance advisor",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-2-s2.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-2-poster-7.jpg",
+          "title": "Poster 7",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 7 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-2-poster-8.jpg",
+          "title": "Poster 8",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 8 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-2-poster-9.jpg",
+          "title": "Poster 9",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 9 social media post"
+        }
+      ]
+    },
+    {
+      "name": "SHInsures — insurance quote posts",
+      "format": "SHInsures / insurance advisor",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-3-s3.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-3-poster-10.jpg",
+          "title": "Poster 10",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 10 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-3-poster-12.jpg",
+          "title": "Poster 12",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 12 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-3-poster-13.jpg",
+          "title": "Poster 13",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 13 social media post"
+        }
+      ]
+    },
+    {
+      "name": "SHInsures — insurance quote posts",
+      "format": "SHInsures / insurance advisor",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-4-s4.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-4-poster-11.jpg",
+          "title": "Poster 11",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 11 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-4-poster-7.jpg",
+          "title": "Poster 7",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 7 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-4-poster-8.jpg",
+          "title": "Poster 8",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 8 social media post"
+        }
+      ]
+    },
+    {
+      "name": "SHInsures — insurance quote posts",
+      "format": "SHInsures / insurance advisor",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-5-s5.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-5-poster-1.jpg",
+          "title": "Poster 1",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 1 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-5-poster-3.jpg",
+          "title": "Poster 3",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 3 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-5-poster-5.jpg",
+          "title": "Poster 5",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SHInsures — insurance quote posts: Poster 5 social media post"
+        }
+      ]
+    },
+    {
+      "name": "LifePeaks Heaven — AXA hiring campaign",
+      "format": "LifePeaks Heaven · AXA Philippines advisor team",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-6-s6.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "LifePeaks Heaven — AXA hiring campaign: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-6-hiring-poster-1.jpg",
+          "title": "Hiring Poster 1",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "LifePeaks Heaven — AXA hiring campaign: Hiring Poster 1 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-6-hiring-poster-2.jpg",
+          "title": "Hiring Poster 2",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "LifePeaks Heaven — AXA hiring campaign: Hiring Poster 2 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-6-hiring-poster-3.jpg",
+          "title": "Hiring Poster 3",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "LifePeaks Heaven — AXA hiring campaign: Hiring Poster 3 social media post"
+        }
+      ]
+    },
+    {
+      "name": "SMITH — liturgical feast days",
+      "format": "Secular Male Institute of the Two Hearts of Jesus and Mary",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-7-s7.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-7-smith-feasts-exaltation-of-the-cross.jpg",
+          "title": "Exaltation of the cross",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: Exaltation of the cross social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-7-all-saints.jpg",
+          "title": "All-Saints",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: All-Saints social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-7-ash-wednesday.jpg",
+          "title": "Ash Wednesday",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: Ash Wednesday social media post"
+        }
+      ]
+    },
+    {
+      "name": "SMITH — liturgical feast days",
+      "format": "Secular Male Institute of the Two Hearts of Jesus and Mary",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-8-s8.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-8-laetare-sunday.jpg",
+          "title": "Laetare Sunday",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: Laetare Sunday social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-8-the-annunciation.jpg",
+          "title": "The Annunciation",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: The Annunciation social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-8-the-holy-trinity.jpg",
+          "title": "The Holy Trinity",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: The Holy Trinity social media post"
+        }
+      ]
+    },
+    {
+      "name": "SMITH — liturgical feast days",
+      "format": "Secular Male Institute of the Two Hearts of Jesus and Mary",
+      "highlights": [],
+      "specs": [],
+      "modules": [
+        {
+          "image": "/src/assets/work/social-media-posts/set-9-s9.jpg",
+          "title": "Facebook, Instagram and X preview",
+          "subtitle": "Platform mockup",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: three phones showing the posts on Facebook, Instagram and X"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-9-smith-vigil-2.jpg",
+          "title": "Vigil 2",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: Vigil 2 social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-9-smith-vocation-updated.jpg",
+          "title": "Vocation Updated",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: Vocation Updated social media post"
+        },
+        {
+          "image": "/src/assets/work/social-media-posts/set-9-mass-for-the-dead-5x4.jpg",
+          "title": "Mass for the dead 5x4",
+          "subtitle": "Feed post",
+          "role": "",
+          "dimensions": "",
+          "stack": false,
+          "craft": "",
+          "pitch": "",
+          "alt": "SMITH — liturgical feast days: Mass for the dead 5x4 social media post"
+        }
+      ]
+    }
+  ]
+}

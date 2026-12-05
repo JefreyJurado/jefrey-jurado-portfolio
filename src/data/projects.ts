@@ -2,8 +2,9 @@ import type { ImageMetadata } from 'astro';
 import path from 'node:path';
 import sharp from 'sharp';
 
-// Projects are edited in the admin page at /keystatic (see keystatic.config.ts), which saves
-// one JSON file per project in src/content/projects/ and its images in src/assets/work/<slug>/.
+// One JSON file per case study in src/content/projects/ (made by scripts/import-materials.py, editable at /keystatic),
+// with its images in src/assets/work/<slug>/. A case holds one or more products (the coffee line has six); each
+// product is a set of modules: Amazon A+ banners ("stack"), print die-lines, studio renders and a presentation sheet.
 const entries = import.meta.glob<ProjectEntry>('/src/content/projects/*.json', { eager: true, import: 'default' });
 const files = import.meta.glob<{ default: ImageMetadata }>(
   '/src/assets/work/**/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG}',
@@ -59,25 +60,36 @@ function rgbToHsl(r: number, g: number, b: number): [number, number, number] {
 
 // Filter buttons on the Work page, in display order.
 export const groups = {
-  editorial: 'Editorial',
   packaging: 'Packaging',
-  branding: 'Logos & Branding',
+  print: 'Brochures',
+  invitations: 'Invitations',
   social: 'Social Media',
-  print: 'Albums & Print',
-  video: 'Video Editing',
 } as const;
 
 export type Group = keyof typeof groups;
+export type Craft = '' | 'studio' | 'dieline' | 'composite';
 
-export interface CaseStudy {
-  stats: { value: string; label: string }[];
-  brief: string;
-  did: string;
-  decisions: string[];
-  result?: string;
+// The shape of a project file as the import script and the admin page save it.
+interface ModuleEntry {
+  image: string | null;
+  title: string;
+  subtitle: string;
+  role: string;
+  dimensions: string;
+  stack: boolean;
+  craft: Craft;
+  pitch: string;
+  alt: string;
 }
 
-// The shape of a project file as the admin page saves it.
+interface ProductEntry {
+  name: string;
+  format: string;
+  highlights: string[];
+  specs: { label: string; value: string }[];
+  modules: ModuleEntry[];
+}
+
 interface ProjectEntry {
   title: string;
   group: Group;
@@ -86,18 +98,24 @@ interface ProjectEntry {
   client: string;
   category: string;
   year: string;
-  role: string;
-  tools: string[];
   summary: string;
-  description: string[];
-  caseStudy: CaseStudy;
-  images: { image: string | null; caption: string; alt?: string }[];
-  videos: { url: string | null; caption: string }[];
+  products: ProductEntry[];
 }
 
-export interface Video {
-  embed: string;
-  caption: string;
+export interface Module {
+  img: ImageMetadata;
+  title: string;
+  subtitle: string;
+  role: string;
+  dimensions: string;
+  stack: boolean;
+  craft: Craft;
+  pitch: string;
+  alt: string;
+}
+
+export interface Product extends Omit<ProductEntry, 'modules'> {
+  modules: Module[];
 }
 
 export interface Project {
@@ -108,51 +126,41 @@ export interface Project {
   client: string;
   category: string;
   year: string;
-  role: string;
-  tools: string[];
   summary: string;
-  description: string[];
-  // Only set when the brief is filled in.
-  caseStudy?: CaseStudy;
+  products: Product[];
+  // Card cover first, then up to two more pieces (full-width cards show three side by side).
   images: WorkImage[];
-  videos: Video[];
 }
 
-// Turns a YouTube or Vimeo link into its embeddable player URL; other links are skipped.
-function embedUrl(url: string): string | undefined {
-  const youtube = url.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/);
-  if (youtube) return `https://www.youtube-nocookie.com/embed/${youtube[1]}`;
-  const vimeo = url.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/(\w+))?/);
-  if (vimeo) return `https://player.vimeo.com/video/${vimeo[1]}${vimeo[2] ? `?h=${vimeo[2]}` : ''}`;
-  return undefined;
+// The card cover is the first A+ banner (the lifestyle hero); a set without banners uses its presentation sheet.
+function cardPicks(products: Product[]): Module[] {
+  const all = products.flatMap((p) => p.modules);
+  const first = products.map((p) => p.modules.find((m) => m.stack) ?? p.modules.find((m) => m.craft === 'composite') ?? p.modules[0]);
+  // Several products: one piece from each. One product: hero, then a die-line and a studio render.
+  const picks =
+    products.length > 1
+      ? first
+      : [first[0], all.find((m) => m.craft === 'dieline'), all.find((m) => m.craft === 'studio'), ...all];
+  return [...new Set(picks.filter((m): m is Module => !!m))].slice(0, 3);
 }
 
 async function toProject(file: string, entry: ProjectEntry): Promise<Project & { order: number }> {
   const slug = file.split('/').pop()!.replace(/\.json$/, '');
+  const keys = new Map<ImageMetadata, string>();
+  const products = entry.products.map((p) => ({
+    ...p,
+    modules: p.modules
+      .filter((m) => m.image && files[m.image])
+      .map((m) => {
+        const img = files[m.image!].default;
+        keys.set(img, m.image!);
+        return { ...m, img, alt: m.alt?.trim() || `${p.name} — ${m.title}` };
+      }),
+  }));
   const images = await Promise.all(
-    entry.images
-      .filter((item) => item.image && files[item.image])
-      .map(async (item) => ({
-        img: files[item.image!].default,
-        caption: item.caption,
-        // Falls back to the title and caption when no description has been written.
-        alt: item.alt?.trim() || `${entry.title} — ${item.caption}`,
-        tint: await tintOf(item.image!),
-      })),
+    cardPicks(products).map(async (m) => ({ img: m.img, caption: m.title, alt: m.alt, tint: await tintOf(keys.get(m.img)!) })),
   );
-  const videos = entry.videos.flatMap((v) => {
-    const embed = v.url ? embedUrl(v.url) : undefined;
-    return embed ? [{ embed, caption: v.caption }] : [];
-  });
-  const cs = entry.caseStudy;
-  return {
-    ...entry,
-    slug,
-    order: entry.order ?? 100,
-    caseStudy: cs?.brief ? { ...cs, result: cs.result || undefined } : undefined,
-    images,
-    videos,
-  };
+  return { ...entry, slug, order: entry.order ?? 100, products, images };
 }
 
 // A project stays hidden until it has at least one image (its cover).

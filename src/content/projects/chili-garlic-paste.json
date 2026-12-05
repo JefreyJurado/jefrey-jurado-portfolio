@@ -1,0 +1,96 @@
+{
+  "title": "Sweet & Spicy Chili Garlic Paste (200g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 14,
+  "client": "Honest Farm Premium",
+  "category": "Packaging · Amazon A+",
+  "year": "",
+  "summary": "Crafted with pure coconut oil & low glycemic cane sugar.",
+  "products": [
+    {
+      "name": "Sweet & Spicy Chili Garlic Paste (200g)",
+      "format": "100g / 200g Glass Jar · Halal",
+      "highlights": [
+        "Crafted with pure coconut oil & low glycemic cane sugar",
+        "Sweet & spicy balance for siomai, fried rice, and seafood",
+        "Halal certified by KASAMA Producers Cooperative — 87 kcal per 15g"
+      ],
+      "specs": [
+        {
+          "label": "Package Sizes",
+          "value": "100g / 200g Glass Jar"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Nutrition Spec",
+          "value": "87 kcal · ~14 Servings (15g)"
+        },
+        {
+          "label": "Barcode & Origin",
+          "value": "Philippines · 0 335 000001 554444111115"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/chili-garlic-paste/chili-garlic-aplus-01-lifestyle.jpg",
+          "title": "Bold, Savory & Versatile",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Meal Pairing",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases real food pairings—siomai, fried rice, and garlic shrimp—so shoppers immediately crave the condiment on their dining table.",
+          "alt": "Honest Farm Sweet & Spicy Chili Garlic Paste jar beside bamboo steamer siomai, garlic shrimp, and fried rice on a sunlit wooden table"
+        },
+        {
+          "image": "/src/assets/work/chili-garlic-paste/chili-garlic-aplus-02-benefits.jpg",
+          "title": "Coconut Oil & Low GI Pantry Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Differentiates this jar from ordinary chili oils by spotlighting pure coconut oil, low glycemic cane sugar, and Halal certification.",
+          "alt": "Honest Farm Chili Garlic Paste jar on travertine stone with red chilies, garlic cloves, and flakes highlighting Made with Coconut Oil, Low Glycemic Sugar, Versatile Pantry Staple, and Halal Certified & Natural"
+        },
+        {
+          "image": "/src/assets/work/chili-garlic-paste/chili-garlic-aplus-03-jar-lineup.jpg",
+          "title": "360° Three-Angle Glass Jar Lineup",
+          "subtitle": "Packaging Transparency Module",
+          "role": "Trust & Label Legibility",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Displays the curved serving-suggestion thumbnails, full Nutrition Facts panel, front chili illustration, and cooperative manufacturer info.",
+          "alt": "Three-angle studio render of Honest Farm Sweet & Spicy Chili Garlic Paste showing Nutrition Facts, front red-chili emblem, and KASAMA Halal manufacturer details"
+        },
+        {
+          "image": "/src/assets/work/chili-garlic-paste/chili-garlic-print-label-dieline.jpg",
+          "title": "Print-Ready Wraparound Label Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Wrap · 100g / 200g Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Highlights intricate damask pattern work, circular dish cutouts, dual net-weight checkboxes (100g / 200g), Nutrition Facts, and Philippine cooperative credits.",
+          "alt": "Flat print-ready wraparound label design for Honest Farm Sweet & Spicy Chili Garlic Paste with green damask band, serving circles, Nutrition Facts, and barcode"
+        },
+        {
+          "image": "/src/assets/work/chili-garlic-paste/chili-garlic-master-sheet.jpg",
+          "title": "Unified A+ Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Unifies the infographic strip, flat die-line, and 3D glass jar render into one complete presentation sheet.",
+          "alt": "Sweet & Spicy Chili Garlic Paste (200g) — Unified A+ Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

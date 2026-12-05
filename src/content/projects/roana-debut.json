@@ -1,0 +1,86 @@
+{
+  "title": "Roana @ 18 Debut Invitation",
+  "group": "invitations",
+  "featured": false,
+  "order": 30,
+  "client": "Private client",
+  "category": "Debut Invitation",
+  "year": "",
+  "summary": "Two-sided 5×7 lilac sparkle & violet rose card crafted for an 18th birthday celebration.",
+  "products": [
+    {
+      "name": "Roana @ 18 Debut Invitation",
+      "format": "5×7 Two-Sided Print · Shimmer Stock + Lilac Envelope",
+      "highlights": [
+        "Two-sided 5×7 lilac sparkle & violet rose card crafted for an 18th birthday celebration",
+        "Event details: July 2, 2023 · 5pm · Marriott Hotel, Ditton Road, Langley, Slough, SL3 8PT",
+        "Dedicated reverse side cleanly typesetting all 18 Roses and 18 Candles honorees",
+        "Complete with white marble flat-lay and metallic lavender envelope mockups"
+      ],
+      "specs": [
+        {
+          "label": "Card Trim Size",
+          "value": "5 × 7 in (Two-Sided Print)"
+        },
+        {
+          "label": "Paper & Finish",
+          "value": "350gsm Pearl Shimmer + Violet Rose Print"
+        },
+        {
+          "label": "Envelope & Seal",
+          "value": "Lavender Satin Pocket + R·18 Wax Seal"
+        },
+        {
+          "label": "Portfolio Modules",
+          "value": "2 Editorial Mockups + Front/Back Interactive Flip"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/roana-debut/roana-debut-flatlay-mockup.jpg",
+          "title": "White Marble & Lilac Satin Flat-Lay",
+          "subtitle": "Editorial Overhead Stationery Presentation",
+          "role": "Editorial Hero Mockup",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Places the debutante cover and full 18 Roses & 18 Candles roster side-by-side over softly lit white marble.",
+          "alt": "Overhead marble flat-lay mockup showing Roana at 18 front invitation and 18 Roses and 18 Candles back card beside a lavender envelope, lilac satin ribbon, and purple roses"
+        },
+        {
+          "image": "/src/assets/work/roana-debut/roana-debut-angled-mockup.jpg",
+          "title": "Angled Lavender Envelope Studio Mockup",
+          "subtitle": "Tactile Paper Edge & Depth Presentation",
+          "role": "Detail Depth Mockup",
+          "dimensions": "16:9 Angled Tabletop",
+          "stack": true,
+          "craft": "",
+          "pitch": "Shows how the violet glitter numerals and pearl debutante silhouette pop beside metallic lilac stationery.",
+          "alt": "Three-quarter studio mockup of Roana at 18 debut invitation leaned against a metallic lilac envelope with pastel purple roses and warm studio rim lighting"
+        },
+        {
+          "image": "/src/assets/work/roana-debut/roana-debut-front-print.jpg",
+          "title": "Front Debut Cover Print Artwork",
+          "subtitle": "Front Print File · Debutante Silhouette & Venue",
+          "role": "3D Flip Front & Print Spec",
+          "dimensions": "5×7 Print Front · 300 DPI",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Preserves every sparkle gradient inside the Roana @ 18 script and crisp Marriott Hotel Slough venue lettering.",
+          "alt": "Front print artwork for Roana at 18 debut on July 2 2023 at 5pm at Marriott Hotel Ditton Road Langley Slough with debutante silhouette and purple rose bouquet"
+        },
+        {
+          "image": "/src/assets/work/roana-debut/roana-debut-back-print.jpg",
+          "title": "Back 18 Roses & 18 Candles Artwork",
+          "subtitle": "Back Print File · Dual-Column Honoree List",
+          "role": "3D Flip Back & Print Spec",
+          "dimensions": "5×7 Print Back · 300 DPI",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Demonstrates clean dual-column guest list alignment framed by soft lavender bokeh and rose artwork.",
+          "alt": "Back print artwork for Roana at 18 listing all 18 Roses and 18 Candles guests below a purple rose bouquet and bokeh backdrop"
+        }
+      ]
+    }
+  ]
+}

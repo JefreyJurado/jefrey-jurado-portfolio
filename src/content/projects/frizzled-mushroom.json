@@ -1,0 +1,96 @@
+{
+  "title": "Premium Frizzled Mushroom (500g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 17,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "Crispy oyster mushrooms lightly seasoned & fried to golden perfection.",
+  "products": [
+    {
+      "name": "Premium Frizzled Mushroom (500g)",
+      "format": "500g Stand-Up Resealable Pouch · Halal",
+      "highlights": [
+        "Crispy oyster mushrooms lightly seasoned & fried to golden perfection",
+        "Wholesome plant-based protein topping for rice bowls, salads & soups",
+        "Halal Prime Certified 500g snack with zero artificial preservatives"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "500g Stand-Up Resealable Pouch"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "Halal Prime · 100% Guarantee"
+        },
+        {
+          "label": "Origin",
+          "value": "Product of the Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/frizzled-mushroom/frizzled-mushroom-aplus-01-lifestyle.jpg",
+          "title": "Crispy, Savory & Versatile",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Serving Versatility",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Positions the crispy oyster mushrooms across three use cases—rice bowls, fresh salads, and straight-from-the-pouch snacking.",
+          "alt": "Noor's Premium Frizzled Mushroom 500g pouch on a sunlit wood table beside steamed rice bowl, fresh garden salad, and creamy dipping sauce"
+        },
+        {
+          "image": "/src/assets/work/frizzled-mushroom/frizzled-mushroom-aplus-02-benefits.jpg",
+          "title": "Oyster Mushroom & Plant-Protein Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Pairs golden crispy mushrooms and fresh raw oyster caps with four scannable plant-based protein and Halal claims.",
+          "alt": "Noor's Frizzled Mushroom 500g pouch on travertine stone beside a wooden bowl of crispy mushrooms and raw oyster mushrooms highlighting plant-based protein and Halal certification"
+        },
+        {
+          "image": "/src/assets/work/frizzled-mushroom/frizzled-mushroom-studio-pouch.jpg",
+          "title": "3D Filigree-Medallion Pouch Render",
+          "subtitle": "Studio Packaging Mockup",
+          "role": "3D Packaging Proof",
+          "dimensions": "Studio Pouch · 500g",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Shows the delicate monochrome oyster-mushroom background, ornate chestnut medallion, and realistic resealable pouch fold lighting.",
+          "alt": "Studio front render of Noor's Gourmet Food Premium Frizzled Mushroom 500g stand-up pouch with monochrome mushroom gill pattern and gold medallion"
+        },
+        {
+          "image": "/src/assets/work/frizzled-mushroom/frizzled-mushroom-print-dieline.jpg",
+          "title": "Print-Ready Front Pouch Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 500g Pouch Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Highlights the soft monochrome mushroom texture transition, gold filigree medallion framing, and woven-mat dish photography.",
+          "alt": "Flat print-ready front artwork for Noor's Premium Frizzled Mushroom 500g featuring oyster mushroom gill photography, ornate gold filigree medallion, and Halal Prime seal"
+        },
+        {
+          "image": "/src/assets/work/frizzled-mushroom/frizzled-mushroom-master-sheet.jpg",
+          "title": "Unified A+ & Pouch Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Connects the plant-based benefits strip directly to the flat die-line and 3D pouch mockup in one executive overview.",
+          "alt": "Premium Frizzled Mushroom (500g) — Unified A+ & Pouch Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

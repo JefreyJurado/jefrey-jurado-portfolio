@@ -1,0 +1,96 @@
+{
+  "title": "Premium Chili Powder (500g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 15,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "100% pure finely ground sun-ripened red chilies.",
+  "products": [
+    {
+      "name": "Premium Chili Powder (500g)",
+      "format": "500g Stand-Up Resealable Pouch · Halal",
+      "highlights": [
+        "100% pure finely ground sun-ripened red chilies",
+        "Rich in natural capsaicin & Vitamin A antioxidants",
+        "Halal Prime Certified 500g resealable stand-up pouch"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "500g Stand-Up Resealable Pouch"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "Halal Prime · 100% Guarantee"
+        },
+        {
+          "label": "Origin",
+          "value": "Product of the Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/chili-powder/chili-powder-aplus-01-lifestyle.jpg",
+          "title": "Bold Heat & Rich Flavor",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Culinary Application",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Shows the 500g pouch alongside grilled skewers and rich red marinades so buyers immediately envision how it elevates BBQ and sauces.",
+          "alt": "Noor's Premium Chili Powder 500g pouch on a sunlit table beside a carved bowl of chili powder, grilled chicken skewers, steak bites, and chili dipping sauce"
+        },
+        {
+          "image": "/src/assets/work/chili-powder/chili-powder-aplus-02-benefits.jpg",
+          "title": "Pure Spice & Antioxidant Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights purity, natural capsaicin/Vitamin A wellness benefits, and zero artificial fillers next to crisp red chili photography.",
+          "alt": "Noor's Premium Chili Powder 500g pouch on travertine stone with whole red chilies and spice bowl highlighting 100% Pure Chili Powder, Rich in Antioxidants, Versatile Culinary Spice, and Halal Certified & Natural"
+        },
+        {
+          "image": "/src/assets/work/chili-powder/chili-powder-studio-pouch.jpg",
+          "title": "3D Stand-Up Resealable Pouch Render",
+          "subtitle": "Studio Packaging Mockup",
+          "role": "3D Packaging Proof",
+          "dimensions": "Studio Pouch · 500g",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Shows natural pouch creases, matte specular highlights, and zipper-seal proportions on a clean white sweep.",
+          "alt": "Studio front render of Noor's Gourmet Food Premium Chili Powder 500g stand-up resealable pouch with flaming chili motif and Halal Prime seal"
+        },
+        {
+          "image": "/src/assets/work/chili-powder/chili-powder-print-dieline.jpg",
+          "title": "Print-Ready Front Pouch Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Front · 500g Pouch Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Reveals the subtle crimson damask pattern, gold curved arc, flaming chili emblem, and clean seal placement prior to pouch lamination.",
+          "alt": "Flat print-ready front artwork for Noor's Gourmet Food Premium Chili Powder 500g featuring crimson damask header, flaming chili graphic, and Halal Prime Certified seal"
+        },
+        {
+          "image": "/src/assets/work/chili-powder/chili-powder-master-sheet.jpg",
+          "title": "Unified A+ & Pouch Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Pairs the feature infographic banner directly with the flat die-line and finished 3D pouch render for fast client sign-off.",
+          "alt": "Premium Chili Powder (500g) — Unified A+ & Pouch Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

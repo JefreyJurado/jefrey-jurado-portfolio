@@ -1,0 +1,96 @@
+{
+  "title": "Rubiyah Honest Farm Chicken (1.2 kg)",
+  "group": "packaging",
+  "featured": false,
+  "order": 10,
+  "client": "Rubiyah Honest Farm",
+  "category": "Packaging · Amazon A+",
+  "year": "",
+  "summary": "Raised responsibly with zero antibiotics or added hormones.",
+  "products": [
+    {
+      "name": "Rubiyah Honest Farm Chicken (1.2 kg)",
+      "format": "1.2 kg Vacuum-Sealed Pouch · Halal",
+      "highlights": [
+        "Raised responsibly with zero antibiotics or added hormones",
+        "100% Natural & Halal certified farm-to-table poultry",
+        "Vacuum-sealed 1.2 kg clear-window pouch locking in freshness"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "1.2 kg Vacuum-Sealed Pouch"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Quality Claims",
+          "value": "No Antibiotics · 100% Halal"
+        },
+        {
+          "label": "Barcode Spec",
+          "value": "UPC 640509 040147"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/honest-farm-chicken/honest-farm-aplus-01-lifestyle.jpg",
+          "title": "Farm-to-Table Flavor & Quality",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Culinary Result",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Connects the raw vacuum-sealed pouch directly to a golden roasted centerpiece so shoppers picture tender, savory family meals.",
+          "alt": "Rubiyah Honest Farm 1.2 kg vacuum-sealed chicken bag beside roasted herb-crusted chicken with garlic, lemon, and rosemary on a sunlit counter"
+        },
+        {
+          "image": "/src/assets/work/honest-farm-chicken/honest-farm-aplus-02-benefits.jpg",
+          "title": "Antibiotic-Free & Halal Quality Matrix",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions & Studio Shot",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Places the 3D vacuum-pouch render beside fresh herbs and four high-trust safety claims covering zero antibiotics, Halal standards, and sealed freshness.",
+          "alt": "Rubiyah Honest Farm 1.2 kg chicken bag on a travertine block with rosemary, garlic, and peppercorns highlighting No Antibiotics Ever, 100% Natural & Halal, Farm to Table Freshness, and Premium Tender Quality"
+        },
+        {
+          "image": "/src/assets/work/honest-farm-chicken/honest-farm-print-front-dieline.jpg",
+          "title": "Front Pouch Die-Line & Window Cutout",
+          "subtitle": "Print-Ready Front Packaging Artwork",
+          "role": "Portfolio Craft Proof · Front",
+          "dimensions": "Print Front · 1.2 kgs Pouch",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Demonstrates precise clear-window arch masking, subtle geometric lattice background texture, and clean seal hierarchy for retail meat counters.",
+          "alt": "Flat front packaging die-line for Rubiyah Honest Farm 1.2 kgs Premium Chicken with olive lattice pattern, curved transparent window, Best Quality badge, and 100% Natural seal"
+        },
+        {
+          "image": "/src/assets/work/honest-farm-chicken/honest-farm-print-back-dieline.jpg",
+          "title": "Back Pouch Die-Line & Brand Pledge",
+          "subtitle": "Print-Ready Back Packaging Artwork",
+          "role": "Portfolio Craft Proof · Back",
+          "dimensions": "Print Back · UPC 640509 040147",
+          "stack": false,
+          "craft": "",
+          "pitch": "Complements the front window panel with a matching geometric back panel carrying the farm integrity pledge and retail barcode.",
+          "alt": "Rubiyah Honest Farm Chicken (1.2 kg) — Back Pouch Die-Line & Brand Pledge"
+        },
+        {
+          "image": "/src/assets/work/honest-farm-chicken/honest-farm-master-sheet.jpg",
+          "title": "Unified A+ & Die-Line Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Presents the 3D stone-block studio render, wellness callouts, and both front/back pouch die-lines in a single executive overview.",
+          "alt": "Rubiyah Honest Farm Chicken (1.2 kg) — Unified A+ & Die-Line Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}

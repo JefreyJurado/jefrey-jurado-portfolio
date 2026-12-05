@@ -1,0 +1,96 @@
+{
+  "title": "Premium Peanut Butter (500g)",
+  "group": "packaging",
+  "featured": false,
+  "order": 11,
+  "client": "Noor's Gourmet Food",
+  "category": "Packaging · Amazon A+",
+  "year": "2021 – 2024",
+  "summary": "100% pure roasted peanuts with zero trans fat, palm oil, or preservatives.",
+  "products": [
+    {
+      "name": "Premium Peanut Butter (500g)",
+      "format": "500g Wide-Mouth Jar · Low Glycemic · Halal & FDA",
+      "highlights": [
+        "100% pure roasted peanuts with zero trans fat, palm oil, or preservatives",
+        "Sweetened with Low Glycemic Index cane sugar for steady energy release",
+        "FDA Philippines & Halal Certified 500g gourmet Philippine spread"
+      ],
+      "specs": [
+        {
+          "label": "Package Format",
+          "value": "500g Ribbed-Lid Wide-Mouth Jar"
+        },
+        {
+          "label": "A+ Banner Width",
+          "value": "970 px Standard Module"
+        },
+        {
+          "label": "Certifications",
+          "value": "FDA Philippines · Halal Prime · Trans Fat Free"
+        },
+        {
+          "label": "Origin",
+          "value": "Product of the Philippines"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/peanut-butter/peanut-butter-aplus-01-lifestyle.jpg",
+          "title": "Creamy, Wholesome & Delicious",
+          "subtitle": "Lifestyle Hero Module",
+          "role": "Shopper Hero · Breakfast Context",
+          "dimensions": "970 × 600 px · 16:9",
+          "stack": true,
+          "craft": "",
+          "pitch": "Positions the spread across morning toast, pastries, oatmeal swirls, and smoothies with warm sunlit culinary styling.",
+          "alt": "Noor Premium Peanut Butter 500g jar on a sunlit wood table beside peanut-butter banana toast, berry-swirl oatmeal bowl, tasting spoon, and roasted shell peanuts"
+        },
+        {
+          "image": "/src/assets/work/peanut-butter/peanut-butter-aplus-02-benefits.jpg",
+          "title": "Pure Peanut & Low Glycemic Callouts",
+          "subtitle": "Feature Infographic Module",
+          "role": "Core Value Propositions",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights the zero-trans-fat roasted peanut formula, Low Glycemic Index cane sugar, and dual FDA & Halal trust signals.",
+          "alt": "Noor Premium Peanut Butter 500g jar on travertine stone beside roasted shell peanuts and wooden spoon highlighting 100% Pure Peanut, Low Glycemic Index, No Preservatives, and Halal & FDA certification"
+        },
+        {
+          "image": "/src/assets/work/peanut-butter/peanut-butter-aplus-03-jar-lineup.jpg",
+          "title": "360° Three-Angle Ribbed Jar Lineup",
+          "subtitle": "Packaging Transparency Module",
+          "role": "Trust & Label Legibility",
+          "dimensions": "970 × 360 px · 8:3",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Lets shoppers inspect the Nutrition Facts panel, Trans Fat Free & FDA seals, center script medallion, and Batangas manufacturer details.",
+          "alt": "Three-angle studio render of Noor Premium Peanut Butter 500g jar showing Nutrition Facts & FDA/Halal seals, gold-filigree front medallion, and Riego's Agricultural Products Trading credits"
+        },
+        {
+          "image": "/src/assets/work/peanut-butter/peanut-butter-print-label-dieline.jpg",
+          "title": "Print-Ready Wraparound Label Die-Line",
+          "subtitle": "Packaging Production Die-Line",
+          "role": "Portfolio Craft Proof",
+          "dimensions": "Print Wrap · 500g Jar Spec",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Shows the intricate gold filigree medallion border, photographic peanut-shell top band, Nutrition Facts grid, and multi-seal compliance layout.",
+          "alt": "Flat print-ready wraparound label design for Noor Premium Peanut Butter 500g featuring roasted peanut header, gold filigree medallion, Nutrition Facts, and FDA/Halal badges"
+        },
+        {
+          "image": "/src/assets/work/peanut-butter/peanut-butter-master-sheet.jpg",
+          "title": "Unified A+ & Jar Presentation Sheet",
+          "subtitle": "Master Client Review Composite",
+          "role": "Overview & Behance Summary",
+          "dimensions": "Composite · Multi-Tier",
+          "stack": false,
+          "craft": "composite",
+          "pitch": "Connects the 4-point benefits infographic directly above the flat wraparound print die-line and 360° studio jar render.",
+          "alt": "Premium Peanut Butter (500g) — Unified A+ & Jar Presentation Sheet"
+        }
+      ]
+    }
+  ]
+}
