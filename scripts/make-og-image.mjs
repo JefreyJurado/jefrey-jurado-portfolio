@@ -5,9 +5,9 @@ import sharp from 'sharp';
 const W = 1200;
 const H = 630;
 const covers = [
-  'src/assets/work/southern-tagalog-herald/images/0/image.jpg',
-  'src/assets/work/balwik-magazine/images/0/image.jpg',
-  'src/assets/work/noors-gourmet-food/images/0/image.jpg',
+  'src/assets/work/nenas-herald-coffee/herbal-coffee-aplus-02-benefits.jpg',
+  'src/assets/work/chili-powder/chili-powder-studio-pouch.jpg',
+  'src/assets/work/turmeric-ginger-tea/turmeric-ginger-tea-studio-pouch.jpg',
 ];
 
 const background = Buffer.from(`
@@ -29,7 +29,7 @@ const background = Buffer.from(`
   <text x="64" y="232" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" fill="#f2f2f2">Jefrey</text>
   <text x="64" y="320" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" fill="#f2f2f2">Jurado</text>
   <text x="64" y="378" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#f2f2f2" fill-opacity="0.85">Graphic Designer &amp; Layout Artist</text>
-  <text x="64" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#f2f2f2" fill-opacity="0.7">Newspapers · Magazines · Packaging · Branding</text>
+  <text x="64" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#f2f2f2" fill-opacity="0.7">Packaging · Amazon A+ · Print · Social</text>
   <rect x="64" y="486" width="356" height="56" rx="28" fill="#f2f2f2"/>
   <text x="242" y="522" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0b2c5f">12+ years · 0 missed deadlines</text>
 </svg>`);
