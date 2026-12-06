@@ -1,12 +1,12 @@
 {
-  "title": "Client Logos (8 Brands)",
+  "title": "Logo Design (8 Marks)",
   "group": "branding",
   "featured": false,
   "order": 29,
-  "client": "8 clients",
+  "client": "7 clients + 1 contest entry",
   "category": "Logo Design",
   "year": "",
-  "summary": "Eight logos for brands in food, cars, education and government. Master files for every mark and one styled mockup per brand.",
+  "summary": "Seven logos for brands in food, cars and education, plus a design contest entry for the BIR. Master files for every mark and one styled mockup each.",
   "products": [
     {
       "name": "Client Brand Logos & Individual Mockup Suite",
@@ -17,16 +17,12 @@
       ],
       "specs": [
         {
-          "label": "Client Roster",
-          "value": "8 Original Brand & Institutional Marks"
+          "label": "Marks",
+          "value": "7 client logos + 1 design contest entry"
         },
         {
           "label": "Studio Mockups",
           "value": "8 Individual Material Scenes (1-to-1)"
-        },
-        {
-          "label": "Surface Contrast",
-          "value": "Light Cotton Paper + Dark Carbon Testing"
         },
         {
           "label": "Deliverable Roles",
@@ -63,13 +59,13 @@
         {
           "image": "/src/assets/work/logo-design/03-logo-bir-mockup.jpg",
           "title": "Bureau of Internal Revenue Civic Desk Plaque",
-          "subtitle": "Government Office Mockup · Frosted Acrylic & Aluminum Base",
+          "subtitle": "Design contest entry — not the official BIR logo.",
           "role": "Civic Plaque Mockup",
           "dimensions": "16:9 Executive Desk Scene",
-          "stack": true,
+          "stack": false,
           "craft": "",
           "pitch": "Showcases sharp civic crest typography, torch warmth, and keyhole handshake clarity UV-printed onto architectural frosted acrylic.",
-          "alt": "Freestanding frosted acrylic office plaque in a brushed silver base displaying the Bureau of Internal Revenue shield logo beside a navy leather folio on travertine",
+          "alt": "Freestanding frosted acrylic office plaque in a brushed silver base displaying the Bureau of Internal Revenue shield logo beside a navy leather folio on travertine. Design contest entry — not the official BIR logo.",
           "gloss": "",
           "lang": ""
         },
@@ -167,13 +163,13 @@
         {
           "image": "/src/assets/work/logo-design/11-bir-philippines-logo.jpg",
           "title": "Bureau of Internal Revenue (BIR)",
-          "subtitle": "Civic Shield · Torch & Handshake Keyhole Identity",
+          "subtitle": "Design contest entry — not the official BIR logo.",
           "role": "Civic Contest Identity",
           "dimensions": "1:1 Square Master",
           "stack": false,
           "craft": "",
           "pitch": "Combines public trust, transparency, and service integrity via a torch-crowned shield housing a human profile keyhole and handshake.",
-          "alt": "Client Brand Logos & Individual Mockup Suite — Bureau of Internal Revenue (BIR)",
+          "alt": "Client Brand Logos & Individual Mockup Suite — Bureau of Internal Revenue (BIR). Design contest entry — not the official BIR logo.",
           "gloss": "",
           "lang": ""
         },

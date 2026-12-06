@@ -26,6 +26,8 @@ MAX_EDGE = 2400  # Enough for the zoom view; Astro makes the smaller sizes.
 NOOR = {'year': '2021 – 2024'}  # client comes from each folder's brandName
 HERALD = {'client': "Nena's-Herald Health & Beauty Products", 'year': '2022 – 2024'}
 HC = 'Packaging-Design/Herbal Coffee'
+BIR_NOTE = 'Design contest entry — not the official BIR logo.'
+
 CASES = [
     ('tofu-garlic-malunggay', 'Packaging-Design/Tofu-Garlic', {**NOOR, 'featured': True}),
     ('blue-ternate-roselle-tea', 'Packaging-Design/Tea', {**NOOR, 'featured': True}),
@@ -64,13 +66,19 @@ CASES = [
     ('wencys-rice-sack', 'Sack-Packaging/wency-s-rice-maharlika-25-kg-sack-aplus',
      {'category': 'Sack Packaging', 'client': 'WGomez Vegetables & Grain Trading'}),
     ('birds-calendar', 'Calendar-Design', {'group': 'print', 'category': 'Calendar', 'client': 'Maratelcoms', 'year': '2022', 'seq': True}),
-    ('logo-design', 'Logo-Design', {'group': 'branding', 'category': 'Logo Design', 'client': '8 clients', 'seq': True, 'title': 'Client Logos (8 Brands)',
-      'intro': 'Eight logos for brands in food, cars, education and government',
-      'tail': 'Master files for every mark and one styled mockup per brand.'}),
+    ('logo-design', 'Logo-Design', {'group': 'branding', 'category': 'Logo Design', 'client': '7 clients + 1 contest entry', 'seq': True,
+      'title': 'Logo Design (8 Marks)',
+      'intro': 'Seven logos for brands in food, cars and education, plus a design contest entry for the BIR',
+      'tail': 'Master files for every mark and one styled mockup each.',
+      'specs': [{'label': 'Marks', 'value': '7 client logos + 1 design contest entry'},
+                {'label': 'Studio Mockups', 'value': '8 Individual Material Scenes (1-to-1)'},
+                {'label': 'Deliverable Roles', 'value': 'Monogram, Heraldic Crest, Mascot & Seal'}],
+      # Owner OK 6 Dec 2026: the BIR mark was a contest entry (not selected). To take it off the site, add 'omit': ['bir'].
+      'notes': {'bir': BIR_NOTE}}),
     ('calling-cards', 'Calling-Card', {'group': 'branding', 'category': 'Business Cards', 'seq': True, 'title': 'Business Cards (4 Brands)',
                                        'client': "Elmer Gravel & Sand · Noor Halal · MC Luxe PhotoBooth · Nena's-Herald"}),
     ('cisco-proxy-statement', 'Sample-Annual-Report',
-     {'group': 'print', 'category': 'Annual Report', 'client': 'Concept / design study', 'seq': True,
+     {'group': 'print', 'category': 'Annual Report', 'client': 'Sample piece (not commissioned by Cisco)', 'seq': True,
       'title': 'Proxy Statement & Annual Meeting Notice (Cisco, design study)',
       'intro': 'A seven-page proxy statement and annual meeting notice, laid out as a design study in corporate reporting',
       'tail': 'Self-initiated sample; not affiliated with or commissioned by Cisco.'}),
@@ -292,6 +300,17 @@ def main() -> None:
             for m in product['modules']:
                 if m['craft'] == 'studio':
                     m['craft'] = ''
+        # 'omit': image-name keys to leave out; 'notes': image-name key -> a label shown under that piece (caption, zoom
+        # caption and alt). A labelled piece leaves the captionless A+ stack so its label is always visible.
+        key = lambda m: Path(m['image']).stem.lower().split('-')
+        product['modules'] = [m for m in product['modules'] if not any(k in key(m) for k in page.get('omit', []))]
+        for m in product['modules']:
+            for k, note in page.get('notes', {}).items():
+                if k in key(m):
+                    m['subtitle'], m['stack'] = note, False
+                    m['alt'] = f"{m['alt']}. {note}"
+        if 'specs' in page:
+            product['specs'] = page['specs']
         brand = product.pop('_brand')
         group = page.get('group', 'packaging')
         # One spelling for the Noor's range (the source folders spell it three ways).
