@@ -30,6 +30,8 @@ const specs = [
   ...product.specs,
   ...(project.year ? [{ label: 'Year', value: project.year }] : []),
 ];
+// Highlights row above the stack, minus any the intro line already says.
+const highlights = product.highlights.filter((h) => !project.summary.startsWith(h.replace(/\.$/, ''))).slice(0, 3);
 const pager = [
   prev && { p: prev, label: '← Previous' },
   next && { p: next, label: 'Next →' },
@@ -47,36 +49,34 @@ const pager = [
     <div class="case">
       <a href={`/work/?c=${project.group}`} class="back">← {groups[project.group]}</a>
 
-      <header class:list={['head', { 'head--social': social }]}>
-        <div class="head__text">
-          <p class="kicker">{social ? `Social · ${product.format}` : `${project.category} · ${project.client}`}</p>
-          <h1>{project.title}</h1>
-          <p class="lead">{project.summary}</p>
-          {social && <p class="kicker platforms">Facebook · Instagram · X</p>}
-          <p class="hint muted">Select any image to enlarge it.</p>
-        </div>
+      <header class="head">
+        <p class="kicker">{social ? `Social · ${product.format}` : `${project.category} · ${project.client}`}</p>
+        <h1>{project.title}</h1>
+        <p class="lead">{project.summary}</p>
+        {social && <p class="kicker platforms">Facebook · Instagram · X</p>}
         {
           !social && (
-            <aside class="panel" aria-label="Project details">
-              <dl>
-                {specs.map((s) => (
-                  <div>
-                    <dt>{s.label}</dt>
-                    <dd>{s.value}</dd>
-                  </div>
-                ))}
-              </dl>
-              {product.highlights.length > 0 && (
-                <ul>
-                  {product.highlights.slice(0, 3).map((h) => (
-                    <li>{h}</li>
-                  ))}
-                </ul>
-              )}
-            </aside>
+            <dl class="strip" aria-label="Project details">
+              {specs.map((s) => (
+                <div>
+                  <dt>{s.label}</dt>
+                  <dd>{s.value}</dd>
+                </div>
+              ))}
+            </dl>
           )
         }
       </header>
+
+      {
+        !social && highlights.length > 0 && (
+          <ul class="highlights" aria-label="Highlights" style={`--n: ${highlights.length}`}>
+            {highlights.map((h) => (
+              <li>{h}</li>
+            ))}
+          </ul>
+        )
+      }
 
       {social ? <SocialCampaign product={product} /> : <AplusShowcase product={product} />}
 
@@ -212,23 +212,9 @@ const pager = [
     color: var(--brand-text);
   }
 
-  /* Header text, with the specs panel to its right from 1024px */
+  /* Header: title and intro full width, then the specs as one strip, so it ends right after the text */
   .head {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 300px;
-    align-items: start;
-    gap: 24px 48px;
-    padding: 8px 0 40px;
-  }
-
-  .head--social {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  @media (max-width: 1023px) {
-    .head {
-      grid-template-columns: minmax(0, 1fr);
-    }
+    padding: 8px 0 28px;
   }
 
   .kicker {
@@ -258,28 +244,21 @@ const pager = [
     margin-top: 12px;
   }
 
-  .hint {
-    margin-top: 12px;
-    font-size: 14px;
+  /* Specs in one row (auto columns), two columns on phones */
+  .strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0 24px;
+    margin: 24px 0 0;
+    border-top: 1px solid var(--line);
   }
 
-  .panel {
-    padding: 8px 20px 20px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-  }
-
-  .panel dl {
-    margin: 0;
-  }
-
-  .panel dl div {
+  .strip div {
     padding: 12px 0;
     border-bottom: 1px solid var(--line);
   }
 
-  .panel dt {
+  .strip dt {
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.08em;
@@ -287,25 +266,53 @@ const pager = [
     color: var(--muted);
   }
 
-  .panel dd {
+  .strip dd {
     margin: 4px 0 0;
     font-size: 15px;
     font-weight: 500;
+    line-height: 1.4;
     font-variant-numeric: tabular-nums;
   }
 
-  .panel ul {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin: 16px 0 0;
-    padding: 0 0 0 18px;
+  @media (max-width: 639px) {
+    .strip {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 16px;
+    }
+  }
+
+  /* The three highlights, one short row just above the A+ stack */
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    gap: 8px 24px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
     font-size: 15px;
     line-height: 1.5;
   }
 
-  .panel li::marker {
-    color: var(--brand-text);
+  .highlights li {
+    position: relative;
+    padding-left: 18px;
+  }
+
+  .highlights li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--brand-text);
+  }
+
+  @media (max-width: 767px) {
+    .highlights {
+      grid-template-columns: 1fr;
+    }
   }
 
   /* Previous / next in the same category, plus All work */
