@@ -1,6 +1,7 @@
 export const site = {
   name: 'Jefrey Jurado',
-  role: 'Graphic Designer & Layout Artist',
+  // Matches the résumé headline (public/jefrey-jurado-resume.pdf).
+  role: 'Graphic Designer | Editorial Layout, Print & Social Media Design',
   email: 'apollojudge0@gmail.com',
   linkedin: 'https://www.linkedin.com/in/jefrey-jurado-630576166',
   resume: '/jefrey-jurado-resume.pdf',

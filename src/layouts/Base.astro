@@ -19,7 +19,7 @@ interface Props {
 }
 
 const { title, description = site.description, image, imageAlt, noindex = false, halftone = true } = Astro.props;
-const pageTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.role}, Philippines`;
+const pageTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.role}`;
 const path = Astro.url.pathname;
 // Absolute URLs for link previews; falls back to the request URL if `site` isn't configured.
 const origin = Astro.site ?? Astro.url;
@@ -131,7 +131,7 @@ const person = {
       </div>}
       <div class="footer__row muted">
         <span>© {new Date().getFullYear()} {site.name}</span>
-        <span>Graphic Designer &amp; Layout Artist</span>
+        <span>{site.role}</span>
       </div>
     </footer>
 
