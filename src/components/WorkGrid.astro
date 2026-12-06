@@ -6,9 +6,11 @@ import { groups, type Project } from '../data/projects';
 interface Props {
   // One grid per section. A section without a title shows its heading to screen readers only.
   sections: { id: string; title?: string; items: Project[] }[];
+  // The home page shows a short featured set, so it leaves the chips out.
+  chips?: boolean;
 }
 
-const { sections } = Astro.props;
+const { sections, chips = true } = Astro.props;
 const all = sections.flatMap((s) => s.items);
 // A chip only shows when its group has work in it.
 const filters = Object.entries(groups)
@@ -18,6 +20,7 @@ const filters = Object.entries(groups)
 
 <!-- One wrapper, so the sticky filter bar stops at the end of the grid instead of riding over the rest of the page -->
 <div class="workgrid">
+{chips && (
 <div class="bar">
   <div class="filters" role="group" aria-label="Filter projects">
     <button type="button" class="filter" data-filter="all" aria-pressed="true">
@@ -32,6 +35,7 @@ const filters = Object.entries(groups)
     }
   </div>
 </div>
+)}
 
 {
   sections.map((section, s) => (

@@ -32,7 +32,7 @@ CASES = [
     ('smith-brochure', 'Brochure', {'group': 'print', 'category': 'Brochure', 'year': '2019 – 2021', 'featured': True,
                                     'client': 'Secular Male Institute of the Two Hearts of Jesus and Mary (SMITH)'}),
     ('banana-thins', 'Packaging-Design/Banana-Thins', {'featured': True}),
-    ('nenas-herald-herbal-coffee', f'{HC}/Herbal-Coffee', {**HERALD, 'featured': True}),
+    ('nenas-herald-herbal-coffee', f'{HC}/Herbal-Coffee', {**HERALD}),
     ('wilmark-marivic-wedding', 'Wedding-Invitation/wilmark-marivic-wedding-invitation-aplus',
      {'group': 'invitations', 'category': 'Wedding Invitation', 'client': 'Private client', 'featured': True}),
     ('peanut-butter', 'Packaging-Design/Peanut-Butter', NOOR),

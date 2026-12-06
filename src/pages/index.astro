@@ -6,6 +6,9 @@ import WorkGrid from '../components/WorkGrid.astro';
 import { site } from '../data/site';
 import { projects } from '../data/projects';
 
+// Home shows the owner's six featured projects (a range across categories); /work/ has all of them.
+const featured = projects.filter((p) => p.featured);
+
 const facts = [
   { value: '12+', label: 'years in print & digital design' },
   { value: '156', label: 'newspaper issues a year' },
@@ -59,7 +62,10 @@ const strengths = [
       <p class="hero__open"><span class="dot" aria-hidden="true"></span>Open to full-time remote roles (US hours) and freelance projects</p>
     </section>
 
-    <WorkGrid sections={[{ id: 'all', items: projects }]} />
+    <div class="featured">
+      <WorkGrid sections={[{ id: 'featured', items: featured }]} chips={false} />
+      <a href="/work/" class="btn all-work">See all {projects.length} projects →</a>
+    </div>
 
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="about__head">
@@ -267,6 +273,25 @@ const strengths = [
     .hero__side :global(.avatar) {
       width: 88px;
       height: 88px;
+    }
+  }
+
+  /* Featured work on home, then one way through to the full list */
+  .featured {
+    margin-top: 10px;
+  }
+
+  .all-work {
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    min-height: 48px;
+    margin: 40px auto 0;
+  }
+
+  @media (max-width: 560px) {
+    .all-work {
+      width: 100%;
     }
   }
 
