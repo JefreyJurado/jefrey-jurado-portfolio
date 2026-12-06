@@ -286,7 +286,7 @@ def lead(group: str, product: dict, tail: str = '', intro: str = '') -> str:
     if tail:
         return f'{hl}. {tail}'
     if group == 'packaging':
-        return f"{hl}. A+ content modules built to Amazon's specs, the print-ready die-line and product renders."
+        return f"{hl}. A+ content for Amazon sellers, plus the print-ready die-line and product renders."
     return f'{hl}. Print-ready artwork and styled mockups.'
 
 
