@@ -1,0 +1,127 @@
+{
+  "title": "Facebook Cover Banners (3 Brands)",
+  "group": "social",
+  "featured": false,
+  "order": 34,
+  "client": "MCEarly Auto · LifePeaks Heaven · SHInsures",
+  "category": "Facebook Covers",
+  "year": "",
+  "summary": "Facebook covers for three businesses, with nothing hidden behind the profile photo or cut off on phones. The cover graphics, plus laptop mockups of each live page.",
+  "products": [
+    {
+      "name": "Facebook Business Cover Banners (3 Brands)",
+      "format": "3 Client Pages · Desktop 820×312 & Mobile Safe-Zone",
+      "highlights": [
+        "MacBook Pro studio photography showing each cover deployed above authentic page profiles",
+        "Zero text obstruction behind the circular avatar or mobile vertical edge cropping"
+      ],
+      "specs": [
+        {
+          "label": "Desktop Ratio",
+          "value": "820 × 312 px / Wide Retouched Cover"
+        },
+        {
+          "label": "Mobile Safe Zone",
+          "value": "16:9 Centered Legibility Check"
+        },
+        {
+          "label": "Client Pages",
+          "value": "MCEarly Auto, LifePeaks Heaven, SHInsures"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/facebook-cover-banners/01-fb-banners-desk-hero.jpg",
+          "title": "Multi-Device Facebook Suite Workstation",
+          "subtitle": "Laptop & Smartphone Responsive Pairing · Studio Travertine Desk",
+          "role": "Multi-Device Studio Overview",
+          "dimensions": "16:9 Studio Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Demonstrates cross-device responsive composition across both wide desktop browsers and vertical mobile feeds.",
+          "alt": "Aluminum laptop and smartphone on a travertine studio desk showing LifePeaks Heaven on desktop and SHInsures on mobile Facebook pages",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/facebook-cover-banners/02-mcearly-laptop-mockup.jpg",
+          "title": "MCEarly Auto Trading · Studio MacBook",
+          "subtitle": "Automotive Dealership Facebook Page Header",
+          "role": "Desktop Studio Mockup",
+          "dimensions": "16:9 MacBook Studio Shot",
+          "stack": true,
+          "craft": "",
+          "pitch": "Frames the Mustang and Honda SUV dealership trade-in banner on charcoal slate alongside tactile automotive keys.",
+          "alt": "Open silver MacBook Pro on dark charcoal slate showing the MCEarly Auto Trading Facebook Business Page cover banner beside a car key fob",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/facebook-cover-banners/03-lifepeaks-heaven-laptop-mockup.jpg",
+          "title": "LifePeaks Heaven · Studio MacBook",
+          "subtitle": "Corporate Financial Agency Facebook Page Header",
+          "role": "Desktop Studio Mockup",
+          "dimensions": "16:9 MacBook Studio Shot",
+          "stack": true,
+          "craft": "",
+          "pitch": "Balances the dotted world map silhouettes and glass skyscraper typography inside a clean executive workspace.",
+          "alt": "Sleek aluminum laptop on warm sunlit travertine stone displaying the LifePeaks Heaven Facebook Business Page header",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/facebook-cover-banners/04-shinsures-laptop-mockup.jpg",
+          "title": "SHInsures · Studio MacBook",
+          "subtitle": "Health & Investment Advisory Facebook Page Header",
+          "role": "Desktop Studio Mockup",
+          "dimensions": "16:9 MacBook Studio Shot",
+          "stack": true,
+          "craft": "",
+          "pitch": "Pairs the warm advisory lifestyle photo and bold Health & Investment promise inside a sunlit oak office.",
+          "alt": "Silver laptop on warm oak tabletop beside a ceramic coffee cup displaying the SHInsures Health & Investment Facebook cover photo",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/facebook-cover-banners/05-mcearly-auto-cover.jpg",
+          "title": "MCEarly Auto Trading · Trade-In & Financing Cover",
+          "subtitle": "0927 733 4190 / 0991 204 3922 · Master Cover File",
+          "role": "Master Cover Graphic",
+          "dimensions": "Facebook Cover Graphic",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Offsets the MCEarly Auto Trading circular emblem right of center so the Mustang grille and phone numbers breathe clearly.",
+          "alt": "Facebook cover banner for MCEarly Auto Trading reading OPEN for TRADE IN & FINANCING with black Mustang, white Honda CR-V, and contact numbers",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/facebook-cover-banners/06-lifepeaks-heaven-cover.jpg",
+          "title": "LifePeaks Heaven · Experience the Difference Cover",
+          "subtitle": "Team, Security, Investment & Career · Master Cover File",
+          "role": "Master Cover Graphic",
+          "dimensions": "Facebook Cover Graphic",
+          "stack": false,
+          "craft": "",
+          "pitch": "Diagonal split separates light dotted keyword typography from the dark corporate skyscraper backdrop behind the brand title.",
+          "alt": "Facebook Business Cover Banners (3 Brands) — LifePeaks Heaven · Experience the Difference Cover",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/facebook-cover-banners/07-shinsures-health-cover.jpg",
+          "title": "SHInsures · Health & Investment Cover",
+          "subtitle": "It's all about you! · Master Cover File",
+          "role": "Master Cover Graphic",
+          "dimensions": "Facebook Cover Graphic",
+          "stack": false,
+          "craft": "",
+          "pitch": "Strong high-contrast typographic column anchored on dark architecture beside warm candid consultation photography.",
+          "alt": "Facebook cover banner reading HEALTH & INVESTMENT It’s all about you! with heartbeat and money icons beside smiling young professionals",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

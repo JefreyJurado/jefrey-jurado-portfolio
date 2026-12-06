@@ -54,7 +54,40 @@ CASES = [
     ('brown-cane-sugar', 'Packaging-Design/Sugar-Cane', NOOR),
     ('roana-debut', 'Wedding-Invitation/roana-18-debut-invitation-aplus',
      {'group': 'invitations', 'category': 'Debut Invitation', 'client': 'Private client'}),
+    # Added 6 Dec 2026 (owner's 8 new folders). Same case layout as above; one filter group each.
+    ('southern-tagalog-herald', 'Newspaper-Publication', {'group': 'print', 'category': 'Newspaper', 'seq': True,
+      'title': 'The Southern Tagalog Herald: Laguna, Batangas & Cavite Editions',
+      'intro': 'Three provincial editions of a weekly broadsheet (Laguna, Batangas and Cavite), four pages each',
+      'tail': 'Every page as laid out for press, plus studio photos of each edition.'}),
+    ('sofias-rice-sack', 'Sack-Packaging/sofia-s-rice-denorado-25-kg-sack-aplus',
+     {'category': 'Sack Packaging', 'client': 'WGomez Vegetables & Grain Trading'}),
+    ('wencys-rice-sack', 'Sack-Packaging/wency-s-rice-maharlika-25-kg-sack-aplus',
+     {'category': 'Sack Packaging', 'client': 'WGomez Vegetables & Grain Trading'}),
+    ('birds-calendar', 'Calendar-Design', {'group': 'print', 'category': 'Calendar', 'client': 'Maratelcoms', 'year': '2022', 'seq': True}),
+    ('logo-design', 'Logo-Design', {'group': 'branding', 'category': 'Logo Design', 'client': '8 clients', 'seq': True, 'title': 'Client Logos (8 Brands)',
+      'intro': 'Eight logos for brands in food, cars, education and government',
+      'tail': 'Master files for every mark and one styled mockup per brand.'}),
+    ('calling-cards', 'Calling-Card', {'group': 'branding', 'category': 'Business Cards', 'seq': True, 'title': 'Business Cards (4 Brands)',
+                                       'client': "Elmer Gravel & Sand · Noor Halal · MC Luxe PhotoBooth · Nena's-Herald"}),
+    ('cisco-proxy-statement', 'Sample-Annual-Report',
+     {'group': 'print', 'category': 'Annual Report', 'client': 'Concept / design study', 'seq': True,
+      'title': 'Proxy Statement & Annual Meeting Notice (Cisco, design study)',
+      'intro': 'A seven-page proxy statement and annual meeting notice, laid out as a design study in corporate reporting',
+      'tail': 'Self-initiated sample; not affiliated with or commissioned by Cisco.'}),
+    ('pare-ko-yan-flyer', 'Flyers/pare-ko-yan-ulam-rice-sarap-promo-flyer-aplus', {'group': 'print', 'category': 'Flyer',
+      'intro': 'A tall rack-card promo for a ₱69 rice meal, with the full rice-bowl menu on the back'}),
+    ('ordination-stampita', 'Flyers/presbyteral-ordination-stampita-rev-errol-salcedo-cjm-aplus',
+     {'group': 'print', 'category': 'Keepsake Card', 'client': 'Private client',
+      'intro': 'A 2 × 5 in ordination keepsake card, with the Prayer for Vocation by St. John Eudes on the back'}),
+    ('facebook-cover-banners', 'Facebook-Banner',
+     {'group': 'social', 'category': 'Facebook Covers', 'seq': True, 'title': 'Facebook Cover Banners (3 Brands)', 'client': 'MCEarly Auto · LifePeaks Heaven · SHInsures',
+      'intro': 'Facebook covers for three businesses, with nothing hidden behind the profile photo or cut off on phones',
+      'tail': 'The cover graphics, plus laptop mockups of each live page.'}),
 ]
+
+# The source folders describe interactive viewers (3D flips, simulators) that the site doesn't have,
+# so those lines are left out for every project.
+NOT_ON_SITE = re.compile(r'interactive|simulator|3D (front|flip)|flipper|source brief', re.I)
 
 # Social media (no instruction files): 9 folders grouped into 5 campaigns, per Marites' owner-approved addendum.
 # posts: folder -> [(file stem, title, full words for the alt text, English gloss or '' , lang)]
@@ -222,8 +255,8 @@ def import_product(slug: str, folder: Path) -> dict:
     return {
         'name': data['productName'],
         'format': data['packageFormat'],
-        'highlights': data['highlights'],
-        'specs': data['specs'],
+        'highlights': [h for h in data['highlights'] if not NOT_ON_SITE.search(h)],
+        'specs': [s for s in data['specs'] if not NOT_ON_SITE.search(f"{s['label']} {s['value']}")],
         'modules': modules,
         '_brand': data['brandName'],
     }
@@ -233,10 +266,12 @@ def write(slug: str, entry: dict) -> None:
     (CONTENT / f'{slug}.json').write_text(json.dumps(entry, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 
-def lead(group: str, product: dict) -> str:
+def lead(group: str, product: dict, tail: str = '', intro: str = '') -> str:
     """One client-facing line (the folders' own lead copy is addressed to Jefrey). Client and format sit in the specs."""
-    hl = product['highlights'][0].rstrip('.')
+    hl = (intro or product['highlights'][0]).rstrip('.')
     hl = hl[0].upper() + hl[1:]
+    if tail:
+        return f'{hl}. {tail}'
     if group == 'packaging':
         return f"{hl}. A+ content modules built to Amazon's specs, the print-ready die-line and product renders."
     return f'{hl}. Print-ready artwork and styled mockups.'
@@ -253,19 +288,23 @@ def main() -> None:
     for slug, folder, page in CASES:
         order += 1
         product = import_product(slug, SRC / folder)
+        if page.get('seq'):  # page/month/brand sets: keep the source order (its 'studio' tag is arbitrary there)
+            for m in product['modules']:
+                if m['craft'] == 'studio':
+                    m['craft'] = ''
         brand = product.pop('_brand')
         group = page.get('group', 'packaging')
         # One spelling for the Noor's range (the source folders spell it three ways).
         client = page.get('client', "Noor's Gourmet Food" if brand.lower().startswith('noor') else brand)
         write(slug, {
-            'title': product['name'],
+            'title': page.get('title', product['name']),
             'group': group,
             'featured': page.get('featured', False),
             'order': order,
             'client': client,
             'category': page.get('category', 'Packaging · A+ Content'),
             'year': page.get('year', ''),
-            'summary': lead(group, product),
+            'summary': lead(group, product, page.get('tail', ''), page.get('intro', '')),
             'products': [product],
         })
 

@@ -1,0 +1,119 @@
+{
+  "title": "Sofia's Rice — Denorado 25 kg Sack",
+  "group": "packaging",
+  "featured": false,
+  "order": 26,
+  "client": "WGomez Vegetables & Grain Trading",
+  "category": "Sack Packaging",
+  "year": "",
+  "summary": "Own farm produced Denorado variety milled in Brgy. Kaliwanagan, San Jose City, Nueva Ecija. A+ content modules built to Amazon's specs, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Sofia's Rice — Denorado 25 kg Sack",
+      "format": "25 kg Gusseted Woven PP Sack · Front & Back",
+      "highlights": [
+        "Own farm produced Denorado variety milled in Brgy. Kaliwanagan, San Jose City, Nueva Ecija",
+        "Folded side-gusset typography (“DENORADO Net 25 kg”) mapped cleanly to pinched 3D sack creases",
+        "Dedicated export-quality back mill panel featuring Crop Year, Date of Milling, Moisture, Class & Grade"
+      ],
+      "specs": [
+        {
+          "label": "Brand & Mill",
+          "value": "WGomez Rice · Sofia's Rice (Est. 2020)"
+        },
+        {
+          "label": "Bag Construction",
+          "value": "25 kg Stitched Woven Polypropylene + Side Gussets"
+        },
+        {
+          "label": "Origin & Variety",
+          "value": "Nueva Ecija · Denorado · Own Farm Export Quality"
+        },
+        {
+          "label": "Press Artwork",
+          "value": "Front & Back Press Sheets + 4 Studio A+ Scenes"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/sofias-rice-sack/01-sofia-rice-studio-front-back-pair.jpg",
+          "title": "Front & Back 25 kg Woven Sack Studio Pair",
+          "subtitle": "Module 01 · Dual-Angle Cyclorama Sack Render",
+          "role": "Studio 3D Bag Pair",
+          "dimensions": "16:9 Studio Cyclorama",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Presents both spring-green front brand presence and export traceability back panel simultaneously with realistic crimped top stitching and pinched side gussets.",
+          "alt": "Clean commercial studio photography of two filled standing 25 kg Sofia's Rice woven polypropylene sacks side-by-side showing the spring-green WGomez Rice burlap sack medallion front graphic and the Nueva Ecija Export Quality back panel with folded DENORADO Net 25 kg side gusset",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/sofias-rice-sack/02-sofia-rice-lifestyle-mill-counter.jpg",
+          "title": "Farmer's Field Denorado & Burlap Scoop Display",
+          "subtitle": "Module 02 · Sunlit Barn Counter & Open Grain Pouch",
+          "role": "Lifestyle Retail Hero",
+          "dimensions": "16:9 Editorial Counter",
+          "stack": true,
+          "craft": "",
+          "pitch": "Echoes the front medallion motif in real three-dimensional space with a burlap pouch and wooden scoop full of glossy milled Denorado rice.",
+          "alt": "Filled 25 kg Sofia's Rice woven polypropylene sack resting on a weathered timber market counter beside an open rustic burlap grain pouch and carved dark wood scoop filled with long-grain white Denorado rice kernels",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/sofias-rice-sack/03-sofia-rice-back-export-quality-detail.jpg",
+          "title": "Export Quality & Milling Traceability Back Panel",
+          "subtitle": "Module 03 · Side Gusset Crease & Grade Lot Stamp",
+          "role": "Quality & Gusset Detail",
+          "dimensions": "16:9 Close-Up Studio",
+          "stack": true,
+          "craft": "",
+          "pitch": "Confirms sharp legibility across textured polypropylene weave for the milling stamp grid and repeating DENORADO Net 25 kg folded side band.",
+          "alt": "Close-up three-quarter studio shot spotlighting Sofia's Rice backlit green Nueva Ecija Rice Own Farm Produced Export Quality back panel and Crop Year to Grade spec grid beside a stoneware rice tasting bowl and brass caliper on pale travertine",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/sofias-rice-sack/04-sofia-rice-wholesale-pallet-stack.jpg",
+          "title": "Wholesale & Retailer Mill Warehouse Pallet Stack",
+          "subtitle": "Module 04 · Interlocking 25 kg Pallet Stacking Proof",
+          "role": "Wholesale Pallet Context",
+          "dimensions": "16:9 Warehouse Pallet",
+          "stack": true,
+          "craft": "composite",
+          "pitch": "Demonstrates high pallet visibility across warehouse aisles where sideways-stacked sacks expose crisp repeating DENORADO Net 25 kg side stripes.",
+          "alt": "Commercial grain warehouse showcase displaying two neat interlocking columns of 25 kg Sofia's Rice woven sacks stacked five high on a blonde pine pallet showing both front emerald graphics and repeating DENORADO Net 25 kg side gussets",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/sofias-rice-sack/05-sofia-rice-front-press-artwork.jpg",
+          "title": "Flat Front Press Artwork & Side Gussets",
+          "subtitle": "Print Master · WGomez Rice Seal & Burlap Grain Oval",
+          "role": "Front Press Artwork",
+          "dimensions": "Full 25 kg Sack Press Front",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Original flat flexographic/gravure front artwork complete with cropped gusset borders and San Jose City mill imprint.",
+          "alt": "Flat front press sheet for Sofia's Rice 25 kg sack featuring curved WGomez Rice seal, 100% Natural banner, emerald Sofia's Rice headline, burlap rice bag oval medallion, and left/right DENORADO Net 25 kg side gusset strips",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/sofias-rice-sack/06-sofia-rice-back-press-artwork.jpg",
+          "title": "Flat Back Press Artwork & Export Spec Grid",
+          "subtitle": "Print Master · Nueva Ecija Origin & Mill Log Table",
+          "role": "Back Press Artwork",
+          "dimensions": "Full 25 kg Sack Press Back",
+          "stack": false,
+          "craft": "",
+          "pitch": "Reverse-side press artwork calibrated over sunlit green rice stalks with clean stamp alignment for harvest dates and moisture grades.",
+          "alt": "Sofia's Rice — Denorado 25 kg Sack — Flat Back Press Artwork & Export Spec Grid",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

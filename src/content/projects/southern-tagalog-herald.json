@@ -1,0 +1,249 @@
+{
+  "title": "The Southern Tagalog Herald: Laguna, Batangas & Cavite Editions",
+  "group": "print",
+  "featured": false,
+  "order": 25,
+  "client": "The Southern Tagalog Herald",
+  "category": "Newspaper",
+  "year": "",
+  "summary": "Three provincial editions of a weekly broadsheet (Laguna, Batangas and Cavite), four pages each. Every page as laid out for press, plus studio photos of each edition.",
+  "products": [
+    {
+      "name": "Regional Broadsheet · Laguna, Batangas & Cavite",
+      "format": "Broadsheet Weekly · 3 Provincial Editions · 12 Press Sheets",
+      "highlights": [
+        "Laguna (ISSN 2599-3992), Batangas (ISSN 2599-4018), and Cavite (ISSN 2599-400X) localized mastheads",
+        "4 full broadsheet pages per province (Front Cover, Editorial Board, Legal Notices, Back Features)",
+        "Dedicated 16:9 newsstand & editorial desk studio photography paired one-to-one per edition"
+      ],
+      "specs": [
+        {
+          "label": "Publication Issue",
+          "value": "Vol. XXXII No. 19 · Nov 29–Dec 5, 2026"
+        },
+        {
+          "label": "Provincial Editions",
+          "value": "Laguna · Batangas · Cavite (4 pp each)"
+        },
+        {
+          "label": "Studio Mockup Scenes",
+          "value": "3 Edition Desks + 1 Open Linen Spread"
+        },
+        {
+          "label": "Publisher / Layout",
+          "value": "Nena Estrellado-Mallari / Jefrey T. Jurado"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/01-tsth-laguna-studio-mockup.jpg",
+          "title": "Laguna Province Edition · Morning Café Broadsheet",
+          "subtitle": "16:9 Studio Tabletop Scene · ISSN 2599-3992",
+          "role": "Studio Edition Scene · Laguna",
+          "dimensions": "16:9 Editorial Scene",
+          "stack": true,
+          "craft": "composite",
+          "pitch": "Frames the Laguna Tourism Summit cover inside a morning coffeehouse ritual so clients immediately feel the tactile weight and authority of print journalism.",
+          "alt": "Studio tabletop photograph of The Southern Tagalog Herald Laguna Province edition folded on a warm travertine cafe table beside espresso and reading spectacles",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/02-tsth-batangas-studio-mockup.jpg",
+          "title": "Batangas Edition · Walnut Editorial Desk & Loupe",
+          "subtitle": "16:9 Studio Desk Scene · ISSN 2599-4018",
+          "role": "Studio Edition Scene · Batangas",
+          "dimensions": "16:9 Editorial Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights the Shell–Chemrez biodiesel front cover and folded back-sheet features over a dark walnut desk built for business and civic stakeholders.",
+          "alt": "Overhead three-quarter studio photography of The Southern Tagalog Herald Batangas edition resting on dark walnut beside a brass fountain pen and silver printer loupe",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/03-tsth-cavite-studio-mockup.jpg",
+          "title": "Cavite Edition · Pale Limestone Newsstand Stack",
+          "subtitle": "16:9 Architectural Bundle Scene · ISSN 2599-400X",
+          "role": "Studio Edition Scene · Cavite",
+          "dimensions": "16:9 Editorial Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases freshly distributed Cavite provincial copies bundled cleanly with authentic half-fold crease and crisp Expressways front-page headline.",
+          "alt": "Minimal flat-lay photograph of The Southern Tagalog Herald Cavite edition newsstand stack resting diagonally on brushed limestone next to a slate notebook and black mug",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/04-tsth-open-spread-studio-mockup.jpg",
+          "title": "Open Inside Broadsheet Spread · Linen Flat-Lay",
+          "subtitle": "16:9 Two-Page Center Gutter Photograph",
+          "role": "Studio Open Spread Proof",
+          "dimensions": "16:9 Open Spread Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Proves crisp column alignment, readable legal notice typography, and natural center-gutter fold physics across both inside broadsheet pages.",
+          "alt": "Editorial overhead photograph of an open two-page newsprint spread across dark charcoal linen showing Editorial Board column rules on left and Data Privacy and RTC legal notices on right",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/05-tsth-laguna-p1-front.jpg",
+          "title": "Laguna Province · Page 1 Front Cover",
+          "subtitle": "Laguna Tourism Summit · Expressways · Bay Hospital",
+          "role": "Laguna Front Press Sheet",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Balances banner emerald masthead authority with three visual tiers—Tourism Summit lead photo, Expressways infrastructure brief, PHINMA Youth Leaders, DENR El Niño callout, and Bay Hospital.",
+          "alt": "The Southern Tagalog Herald Laguna Province Page 1 Front Cover featuring Laguna Tourism Summit Boosts Industry Partnerships and Expressways linking Cavite, Laguna to open in December",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/06-tsth-laguna-p2-editorial.jpg",
+          "title": "Laguna Province · Page 2 Editorial & Inside",
+          "subtitle": "Editorial Board Masthead · Continuations · NEM Press Ad",
+          "role": "Laguna Inside Left",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Clean modular column continuation grid anchored by the framed Editorial Board box and high-visibility house commercial placement.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Laguna Province · Page 2 Editorial & Inside",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/07-tsth-laguna-p3-legal.jpg",
+          "title": "Laguna Province · Page 3 Community & Legal",
+          "subtitle": "Data Privacy Seminar · HSAC & RTC San Pablo Notices",
+          "role": "Laguna Inside Right",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Pairs provincial governance reporting cleanly with dense statutory court and property notices while preserving column breathing room.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Laguna Province · Page 3 Community & Legal",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/08-tsth-laguna-p4-back.jpg",
+          "title": "Laguna Province · Page 4 Back Cover",
+          "subtitle": "Pila LGU Free Transparent Bags · Cabuyao El Niño Crops",
+          "role": "Laguna Back Press Sheet",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Delivers community-first human interest photography at the top of the back sheet alongside agricultural updates and municipal legal notices.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Laguna Province · Page 4 Back Cover",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/09-tsth-batangas-p1-front.jpg",
+          "title": "Batangas · Page 1 Front Cover",
+          "subtitle": "Shell & Chemrez Biodiesel · E-Bike Rules · Lipa Guadalupe",
+          "role": "Batangas Front Press Sheet",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Tailors the identical Southern Tagalog Herald grid to Batangas industrial, environmental, and diocese headlines with localized ISSN indexing.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Batangas · Page 1 Front Cover",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/10-tsth-batangas-p2-editorial.jpg",
+          "title": "Batangas · Page 2 Editorial & Inside",
+          "subtitle": "Editorial Board · Extra-Judicial Settlements & Notices",
+          "role": "Batangas Inside Left",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Maintains strict legal readability for Extra-Judicial Settlement blocks right beside clean editorial continuations and masthead credits.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Batangas · Page 2 Editorial & Inside",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/11-tsth-batangas-p3-legal.jpg",
+          "title": "Batangas · Page 3 Benchmarking & Court",
+          "subtitle": "Santa Maria Officials in Lipa · RTC Batangas Notices",
+          "role": "Batangas Inside Right",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Organizes multi-municipality judicial publication notices below an anchored civic benchmarking photo block.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Batangas · Page 3 Benchmarking & Court",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/12-tsth-batangas-p4-back.jpg",
+          "title": "Batangas · Page 4 Back Cover Features",
+          "subtitle": "$87M Plant Pledge · AI Data Center Hub · Smart Satellite",
+          "role": "Batangas Back Press Sheet",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Closes the Batangas issue with a forward-looking economic and technology spread covering investment pledges, AI data hubs, and telecom tests.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Batangas · Page 4 Back Cover Features",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/13-tsth-cavite-p1-front.jpg",
+          "title": "Cavite · Page 1 Front Cover",
+          "subtitle": "Cavite-Laguna Expressways · DOLE Child Labor Aid · Amadeo",
+          "role": "Cavite Front Press Sheet",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Positions regional expressway infrastructure front and center alongside balanced labor, agriculture, and municipal policy coverage across Cavite.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Cavite · Page 1 Front Cover",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/14-tsth-cavite-p2-editorial.jpg",
+          "title": "Cavite · Page 2 Editorial & Inside",
+          "subtitle": "Cavite Editorial Board · Expressways & Coffee Features",
+          "role": "Cavite Inside Left",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Anchors Cavite circulation operations (Mambog 4, Bacoor) cleanly inside the multi-column editorial frame.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Cavite · Page 2 Editorial & Inside",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/15-tsth-cavite-p3-legal.jpg",
+          "title": "Cavite · Page 3 Procurement & Courts",
+          "subtitle": "New Procurement Law · RTC Trece Martires Foreclosures",
+          "role": "Cavite Inside Right",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Pairs provincial government procurement training with crisp boxed foreclosure notices for Trece Martires courts.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Cavite · Page 3 Procurement & Courts",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/southern-tagalog-herald/16-tsth-cavite-p4-back.jpg",
+          "title": "Cavite · Page 4 Back Cover",
+          "subtitle": "Bacoor Free WiFi · 966 Seniors · Train LOKAL & Scholarships",
+          "role": "Cavite Back Press Sheet",
+          "dimensions": "Broadsheet Full Page",
+          "stack": false,
+          "craft": "",
+          "pitch": "Delivers a cohesive five-story civic roundup spotlighting Bacoor digital access, senior welfare, immunization partners, and scholarships.",
+          "alt": "Regional Broadsheet · Laguna, Batangas & Cavite — Cavite · Page 4 Back Cover",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

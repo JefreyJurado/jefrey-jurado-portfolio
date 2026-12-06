@@ -24,7 +24,8 @@ export function getStaticPaths() {
 
 const { project, prev, next } = Astro.props;
 const product = project.products[0];
-const social = project.group === 'social';
+// Post campaigns get the feed layout; social work with its own specs (Facebook covers) uses the standard case layout.
+const social = project.group === 'social' && product.specs.length === 0;
 const specs = [
   { label: 'Client', value: project.client },
   ...product.specs,
@@ -68,7 +69,7 @@ const pager = [
         }
       </header>
 
-      {social ? <SocialCampaign product={product} /> : <AplusShowcase product={product} highlights={highlights} />}
+      {social ? <SocialCampaign product={product} /> : <AplusShowcase product={product} highlights={highlights} aplus={project.group === 'packaging'} />}
 
       <nav class="pager" aria-label="More projects">
         {

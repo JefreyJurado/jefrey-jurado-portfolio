@@ -1,0 +1,119 @@
+{
+  "title": "Wency's Rice — Maharlika 25 kg Sack",
+  "group": "packaging",
+  "featured": false,
+  "order": 27,
+  "client": "WGomez Vegetables & Grain Trading",
+  "category": "Sack Packaging",
+  "year": "",
+  "summary": "Own farm produced Maharlika rice from Brgy. Kaliwanagan, San Jose City, Nueva Ecija. A+ content modules built to Amazon's specs, the print-ready die-line and product renders.",
+  "products": [
+    {
+      "name": "Wency's Rice — Maharlika 25 kg Sack",
+      "format": "25 kg Gusseted Woven PP Sack · Front & Back",
+      "highlights": [
+        "Own farm produced Maharlika rice from Brgy. Kaliwanagan, San Jose City, Nueva Ecija",
+        "Folded side-gusset typography (“MAHARLIKA Net 25 kg”) mapped faithfully to pinched 3D sack creases",
+        "Dedicated export-quality back mill table featuring Crop Year, Date of Milling, Moisture, Class & Grade"
+      ],
+      "specs": [
+        {
+          "label": "Brand & Mill",
+          "value": "WGomez Rice · Wency's Rice (Est. 2020)"
+        },
+        {
+          "label": "Bag Construction",
+          "value": "25 kg Stitched Woven Polypropylene + Side Gussets"
+        },
+        {
+          "label": "Origin & Grade",
+          "value": "Nueva Ecija · Own Farm Produced · Export Quality"
+        },
+        {
+          "label": "Press Artwork",
+          "value": "Front & Back Press Sheets + 4 Studio A+ Scenes"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/wencys-rice-sack/01-wency-rice-studio-front-back-pair.jpg",
+          "title": "Front & Back 25 kg Woven Sack Studio Pair",
+          "subtitle": "Module 01 · Dual-Angle Cyclorama Sack Render",
+          "role": "Studio 3D Bag Pair",
+          "dimensions": "16:9 Studio Cyclorama",
+          "stack": true,
+          "craft": "studio",
+          "pitch": "Presents both front brand authority and back export traceability simultaneously with realistic crimped top stitching and pinched side gussets.",
+          "alt": "Clean commercial studio photography of two filled standing 25 kg Wency's Rice woven polypropylene sacks side-by-side showing the front WGomez Rice wooden rice bowl graphic and the back Nueva Ecija Export Quality panel with folded MAHARLIKA Net 25 kg side gusset",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/wencys-rice-sack/02-wency-rice-lifestyle-mill-counter.jpg",
+          "title": "Farmer's Field Harvest & Milled Grain Showcase",
+          "subtitle": "Module 02 · Sunlit Timber Counter & Bamboo Bilao",
+          "role": "Lifestyle Retail Hero",
+          "dimensions": "16:9 Editorial Counter",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the 100% Natural harvest positioning in warm Philippine mill light beside real milled long-grain Maharlika rice.",
+          "alt": "Filled 25 kg Wency's Rice woven polypropylene sack resting on a seasoned timber counter beside a woven bamboo bilao tray and acacia wood scoop filled with raw white Maharlika rice grains and golden palay stalks",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/wencys-rice-sack/03-wency-rice-back-export-quality-detail.jpg",
+          "title": "Export Quality & Milling Traceability Back Panel",
+          "subtitle": "Module 03 · Side Gusset Crease & Grade Lot Stamp",
+          "role": "Quality & Gusset Detail",
+          "dimensions": "16:9 Close-Up Studio",
+          "stack": true,
+          "craft": "",
+          "pitch": "Proves high print legibility on textured woven polypropylene across the back mill log table and folded MAHARLIKA Net 25 kg side stripe.",
+          "alt": "Close-up three-quarter studio shot spotlighting the Nueva Ecija Rice Own Farm Produced Export Quality back panel and Crop Year to Grade spec table beside a ceramic rice tasting bowl and brass caliper on pale limestone",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/wencys-rice-sack/04-wency-rice-wholesale-pallet-stack.jpg",
+          "title": "Wholesale & Retailer Mill Warehouse Pallet Stack",
+          "subtitle": "Module 04 · Interlocking 25 kg Pallet Stacking Proof",
+          "role": "Wholesale Pallet Context",
+          "dimensions": "16:9 Warehouse Pallet",
+          "stack": true,
+          "craft": "composite",
+          "pitch": "Demonstrates why repeating MAHARLIKA Net 25 kg side gussets matter on real warehouse pallets—making stacked sacks identifiable from every aisle.",
+          "alt": "Commercial grain warehouse showcase displaying two neat interlocking columns of 25 kg Wency's Rice woven sacks stacked on a pine pallet showing both front graphics and repeating MAHARLIKA Net 25 kg side gussets along the stack edges",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/wencys-rice-sack/05-wency-rice-front-press-artwork.jpg",
+          "title": "Flat Front Press Artwork & Side Gussets",
+          "subtitle": "Print Master · WGomez Rice Seal & Wency’s Rice Script",
+          "role": "Front Press Artwork",
+          "dimensions": "Full 25 kg Sack Press Front",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Original flat flexographic/gravure press file complete with cropped gusset borders and San Jose City mill imprint.",
+          "alt": "Flat front press sheet for Wency's Rice 25 kg sack featuring curved WGomez Rice seal, 100% Natural banner, wooden bowl of milled rice, green paddy field border, and left/right MAHARLIKA Net 25 kg side gusset strips",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/wencys-rice-sack/06-wency-rice-back-press-artwork.jpg",
+          "title": "Flat Back Press Artwork & Export Spec Grid",
+          "subtitle": "Print Master · Nueva Ecija Origin & Mill Log Table",
+          "role": "Back Press Artwork",
+          "dimensions": "Full 25 kg Sack Press Back",
+          "stack": false,
+          "craft": "",
+          "pitch": "Clean reverse-side press file engineered with open white-out stamping zone for lot harvest dates and moisture grading.",
+          "alt": "Wency's Rice — Maharlika 25 kg Sack — Flat Back Press Artwork & Export Spec Grid",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

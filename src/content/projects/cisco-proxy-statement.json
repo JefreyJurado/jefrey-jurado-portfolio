@@ -1,0 +1,180 @@
+{
+  "title": "Proxy Statement & Annual Meeting Notice (Cisco, design study)",
+  "group": "print",
+  "featured": false,
+  "order": 31,
+  "client": "Concept / design study",
+  "category": "Annual Report",
+  "year": "",
+  "summary": "A seven-page proxy statement and annual meeting notice, laid out as a design study in corporate reporting. Self-initiated sample; not affiliated with or commissioned by Cisco.",
+  "products": [
+    {
+      "name": "Cisco 2025 Proxy Statement & Annual Notice",
+      "format": "Perfect-Bound Proxy Book · 8.5 × 11 in · 7 Pages + 4 Scenes",
+      "highlights": [
+        "Halftone cyan-navy cover system featuring Cisco bridge mark & generative wave field",
+        "Structured financial tables ($53.8B FY24 revenue, 0.56 CPF), governance matrix & diversity donuts",
+        "Four 16:9 corporate editorial book scenes pairing matte cover, white oak, slate linen & limestone"
+      ],
+      "specs": [
+        {
+          "label": "Document Scope",
+          "value": "Notice of 2025 Annual Meeting & Proxy Statement"
+        },
+        {
+          "label": "Studio Book Mockups",
+          "value": "Softcover + 3 Two-Page Open Book Spreads"
+        },
+        {
+          "label": "Key Governance Data",
+          "value": "9 Board Nominees · 3 Proposals · $53.8B FY24 Rev"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/01-cisco-proxy-cover-studio.jpg",
+          "title": "Cisco 2025 Proxy Softcover · Architectural Concrete Desk",
+          "subtitle": "16:9 Studio Cover Book Scene · Perfect-Bound Spine",
+          "role": "Studio Book Cover Scene",
+          "dimensions": "16:9 Softcover Scene",
+          "stack": true,
+          "craft": "composite",
+          "pitch": "Elevates the minimalist halftone wave cover into a weighty, institutional-grade printed disclosure object.",
+          "alt": "Minimalist corporate studio photograph of the matte white softcover Cisco Notice of 2025 Annual Meeting and Proxy Statement book resting beside an aluminum laptop edge on pale concrete",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/02-cisco-proxy-ceo-notice-spread.jpg",
+          "title": "CEO Letter & Annual Meeting Notice · Oak Boardroom Spread",
+          "subtitle": "16:9 Open Pages 2–3 Book Gutter Photograph",
+          "role": "Studio Spread 01 · P2–P3",
+          "dimensions": "16:9 Open Book Spread",
+          "stack": true,
+          "craft": "",
+          "pitch": "Proves smooth facing-page alignment between Chuck Robbins’ executive message portrait and the 4-column stockholder logistics grid.",
+          "alt": "Overhead photograph of the open Cisco 2025 Proxy Statement displaying the Chair and CEO Letter on the left and the Notice of Annual Meeting of Stockholders on the right over pale white oak",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/03-cisco-proxy-board-diversity-spread.jpg",
+          "title": "Proxy Summary & Board Diversity Matrix · Charcoal Linen Spread",
+          "subtitle": "16:9 Open Pages 4–5 Governance & Chart Spread",
+          "role": "Studio Spread 02 · P4–P5",
+          "dimensions": "16:9 Open Book Spread",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases clean scannability of complex multi-column board committee icons and cyan/navy diversity charts on uncoated stock.",
+          "alt": "Three-quarter studio photograph on dark charcoal linen of open pages showing Proxy Summary proposals beside the 10-director Board Highlights table and diversity donut charts",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/04-cisco-proxy-nominees-comp-spread.jpg",
+          "title": "Nominee Bio & Compensation Summary · Honed Limestone Spread",
+          "subtitle": "16:9 Open Pages 6–7 Directors & Financial Table Spread",
+          "role": "Studio Spread 03 · P6–P7",
+          "dimensions": "16:9 Open Book Spread",
+          "stack": true,
+          "craft": "",
+          "pitch": "Demonstrates crisp typographic hierarchy between executive narrative columns and FY24 compensation threshold/target/result tables.",
+          "alt": "Overhead studio photo on pale limestone beside a black fountain pen displaying Proposal 1 Election of Directors on left and Compensation Discussion and Analysis financial goals table on right",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/05-cisco-proxy-page-1-cover.jpg",
+          "title": "Page 1 · Proxy Statement Front Cover",
+          "subtitle": "Cyan Cisco Bridge Mark · Navy-Cyan Halftone Dot Field",
+          "role": "Cover Press Sheet · P1",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Spacious minimalist corporate typography anchored by a rhythmic generative data-wave base.",
+          "alt": "Crisp full-page proof of Cisco Notice of 2025 Annual Meeting and Proxy Statement cover with cyan logo above navy-cyan halftone wave pattern",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/06-cisco-proxy-page-2-ceo-letter.jpg",
+          "title": "Page 2 · Message from our Chair & CEO",
+          "subtitle": "Charles H. Robbins Letter · $53.8B Revenue & 1.1B Lives ESG Goal",
+          "role": "Executive Letter · P2",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "",
+          "pitch": "Integrates executive portrait framing cleanly over an ice-blue header tint while grounding the footer with Cisco’s architectural wave mark.",
+          "alt": "Cisco 2025 Proxy Statement & Annual Notice — Page 2 · Message from our Chair & CEO",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/07-cisco-proxy-page-3-notice.jpg",
+          "title": "Page 3 · Notice of Annual Meeting of Stockholders",
+          "subtitle": "4-Column Logistics Strip · Items of Business · Evan Sloves Sig",
+          "role": "Meeting Notice · P3",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "",
+          "pitch": "Turns dense SEC meeting instructions into an effortless four-column top scannable header followed by structured bullet disclosures.",
+          "alt": "Cisco 2025 Proxy Statement & Annual Notice — Page 3 · Notice of Annual Meeting of Stockholders",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/08-cisco-proxy-page-4-summary.jpg",
+          "title": "Page 4 · Proxy Summary & Board Recommendations",
+          "subtitle": "Proposals 1–3 Matrix · Governance & Executive Pay Highlights",
+          "role": "Proxy Summary · P4",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "",
+          "pitch": "Prioritizes stockholder voting decisions above the fold via a soft slate-blue summary band linking straight to proposal sections.",
+          "alt": "Cisco 2025 Proxy Statement & Annual Notice — Page 4 · Proxy Summary & Board Recommendations",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/09-cisco-proxy-page-5-board-matrix.jpg",
+          "title": "Page 5 · Board of Directors Highlights & Diversity",
+          "subtitle": "10-Director Committee Matrix · Gender, Race & LGBTQ+ Donuts",
+          "role": "Governance Matrix · P5",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "",
+          "pitch": "Signature information-design centerpiece pairing vertical committee matrix icons with three clean percentage donut charts.",
+          "alt": "Cisco 2025 Proxy Statement & Annual Notice — Page 5 · Board of Directors Highlights & Diversity",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/10-cisco-proxy-page-6-nominees.jpg",
+          "title": "Page 6 · Proposal No. 1 — Election of Directors",
+          "subtitle": "9 Nominees Table · Michael D. Capellas Lead Independent Bio",
+          "role": "Director Profiles · P6",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "",
+          "pitch": "Pairs a clean zebra-tinted nominee roster with an asymmetric two-column executive biography grid.",
+          "alt": "Cisco 2025 Proxy Statement & Annual Notice — Page 6 · Proposal No. 1 — Election of Directors",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/cisco-proxy-statement/11-cisco-proxy-page-7-compensation.jpg",
+          "title": "Page 7 · Compensation Discussion & Analysis",
+          "subtitle": "Company Performance · FY24 Revenue ($52.4B) & Operating Income Table",
+          "role": "Financial Performance · P7",
+          "dimensions": "8.5 × 11 in PDF Render",
+          "stack": false,
+          "craft": "",
+          "pitch": "Distills fiscal year performance metrics and Annual Executive Incentive Plan payout bands into an accessible investor readout.",
+          "alt": "Cisco 2025 Proxy Statement & Annual Notice — Page 7 · Compensation Discussion & Analysis",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

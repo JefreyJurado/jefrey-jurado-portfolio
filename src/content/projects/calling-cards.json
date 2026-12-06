@@ -1,0 +1,154 @@
+{
+  "title": "Business Cards (4 Brands)",
+  "group": "branding",
+  "featured": false,
+  "order": 30,
+  "client": "Elmer Gravel & Sand · Noor Halal · MC Luxe PhotoBooth · Nena's-Herald",
+  "category": "Business Cards",
+  "year": "",
+  "summary": "Four distinct single-sided client identities: Elmer Gravel & Sand, Noor Halal, MC Luxe PhotoBooth, and Nena’s-Herald. Print-ready artwork and styled mockups.",
+  "products": [
+    {
+      "name": "Client Calling Cards Collection (4 Brands)",
+      "format": "4 Client Identities · 3.5 × 2 in Matte Cardstock",
+      "highlights": [
+        "Four distinct single-sided client identities: Elmer Gravel & Sand, Noor Halal, MC Luxe PhotoBooth, and Nena’s-Herald",
+        "Paired 3.5×2 sharp print inspection beside bespoke cardstock stack studio photography",
+        "Curated material staging: slate pebbles, midnight walnut + gold pen, DSLR optics, and botanical travertine"
+      ],
+      "specs": [
+        {
+          "label": "Trim Format",
+          "value": "3.5 × 2 in US Standard Single-Sided"
+        },
+        {
+          "label": "Paper Stock",
+          "value": "350gsm Silk Matte Laminate"
+        },
+        {
+          "label": "Client Roster",
+          "value": "4 Complete Business Identities"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/calling-cards/01-cards-suite-flatlay.jpg",
+          "title": "Travertine Identity Suite Flat-Lay",
+          "subtitle": "Studio Collection · Multi-Brand Editorial Overview",
+          "role": "Studio Collection Flat-Lay",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Establishes immediate studio quality by presenting client identities side-by-side on warm natural travertine.",
+          "alt": "Overhead flat-lay of stacked calling cards on warm travertine stone for Noor Halal, MC Luxe PhotoBooth, and Nena’s-Herald",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/02-elmer-stack-mockup.jpg",
+          "title": "Elmer T. Masambique · Charcoal Slate Stack",
+          "subtitle": "Gravel & Sand Supply · 350gsm Matte Stack",
+          "role": "Brand Studio Stack",
+          "dimensions": "16:9 Studio Stack",
+          "stack": true,
+          "craft": "",
+          "pitch": "Grounds the aggregate supply identity against charcoal slate and crushed stone textures.",
+          "alt": "Angled stack of Elmer T. Masambique Gravel and Sand business cards on dark charcoal slate beside river pebbles",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/03-noor-halal-stack-mockup.jpg",
+          "title": "Ruby Allen · Noor Halal Executive Stack",
+          "subtitle": "Dark Walnut & Brass Pen Editorial Mockup",
+          "role": "Brand Studio Stack",
+          "dimensions": "16:9 Studio Stack",
+          "stack": true,
+          "craft": "",
+          "pitch": "Elevates the midnight navy and brushed-gold flame emblem with warm walnut and brass pen accents.",
+          "alt": "Deep navy and gold Noor Halal business cards for Ruby Allen F. Leonor stacked on dark walnut beside a gold fountain pen",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/04-luxe-photobooth-stack-mockup.jpg",
+          "title": "MC Luxe PhotoBooth · Matte Black Stack",
+          "subtitle": "@ Mc Trading LLC · DSLR Lens Table Staging",
+          "role": "Brand Studio Stack",
+          "dimensions": "16:9 Studio Stack",
+          "stack": true,
+          "craft": "",
+          "pitch": "Reinforces the luxury event photography positioning alongside low-key glass lens reflections.",
+          "alt": "Matte black MC Luxe PhotoBooth calling cards with gold MC script monogram stacked beside a black camera lens",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/05-nena-herald-stack-mockup.jpg",
+          "title": "Nena's-Herald · Botanical Travertine Stack",
+          "subtitle": "Health & Beauty Shop · Eucalyptus Staging",
+          "role": "Brand Studio Stack",
+          "dimensions": "16:9 Studio Stack",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights the \"Live Natural with Herbal\" positioning using sunlit stone and natural foliage.",
+          "alt": "Green and white Nena’s-Herald Health and Beauty Products Shop calling cards for Nena E. Mallari on travertine stone with eucalyptus leaf",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/06-elmer-masambique-print.jpg",
+          "title": "Elmer T. Masambique · Gravel and Sand",
+          "subtitle": "0912 932 4356 · Calauan, Laguna · Print File",
+          "role": "Print Card Artwork",
+          "dimensions": "3.5 × 2 in Print Artwork",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Diagonal red divider separates crisp contact typography on stone texture from bold gold aggregate inventory.",
+          "alt": "Flat single-sided calling card print artwork for Elmer T. Masambique Gravel and Sand listing gravel grades, sand types, and Laguna address",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/07-noor-halal-print.jpg",
+          "title": "Ruby Allen F. Leonor · Noor Halal",
+          "subtitle": "Owner · +63917 156 1089 · Print File",
+          "role": "Print Card Artwork",
+          "dimensions": "3.5 × 2 in Print Artwork",
+          "stack": false,
+          "craft": "",
+          "pitch": "High-contrast gold emblem balanced against structured contact icons on deep navy stock.",
+          "alt": "Client Calling Cards Collection (4 Brands) — Ruby Allen F. Leonor · Noor Halal",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/08-mc-luxe-photobooth-print.jpg",
+          "title": "MC Luxe PhotoBooth · @ Mc Trading LLC",
+          "subtitle": "Gold MC Script Monogram · Print File",
+          "role": "Print Card Artwork",
+          "dimensions": "3.5 × 2 in Print Artwork",
+          "stack": false,
+          "craft": "",
+          "pitch": "Minimalist event luxury layout blending realistic optical barrel photography with serif and script gold lettering.",
+          "alt": "Client Calling Cards Collection (4 Brands) — MC Luxe PhotoBooth · @ Mc Trading LLC",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/calling-cards/09-nenas-herald-print.jpg",
+          "title": "Nena E. Mallari · Nena's-Herald CEO",
+          "subtitle": "San Pablo City, Laguna · Live Natural with Herbal",
+          "role": "Print Card Artwork",
+          "dimensions": "3.5 × 2 in Print Artwork",
+          "stack": false,
+          "craft": "",
+          "pitch": "Curved forest-green silhouette emblem paired cleanly with readable address, Globe/Smart mobile, landline, and email contact lines.",
+          "alt": "Flat botanical calling card artwork for Nena E. Mallari CEO of Nena’s-Herald Health and Beauty Products Shop in San Pablo City, Laguna",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

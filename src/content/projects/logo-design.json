@@ -1,0 +1,248 @@
+{
+  "title": "Client Logos (8 Brands)",
+  "group": "branding",
+  "featured": false,
+  "order": 29,
+  "client": "8 clients",
+  "category": "Logo Design",
+  "year": "",
+  "summary": "Eight logos for brands in food, cars, education and government. Master files for every mark and one styled mockup per brand.",
+  "products": [
+    {
+      "name": "Client Brand Logos & Individual Mockup Suite",
+      "format": "8 Vector & Emblem Marks · 8 Dedicated Studio Mockups",
+      "highlights": [
+        "One dedicated real-world studio mockup per brand—never combined or crowded",
+        "Verified production legibility across foil packaging, book linen, frosted acrylic, burlap, embroidery, and cotton print"
+      ],
+      "specs": [
+        {
+          "label": "Client Roster",
+          "value": "8 Original Brand & Institutional Marks"
+        },
+        {
+          "label": "Studio Mockups",
+          "value": "8 Individual Material Scenes (1-to-1)"
+        },
+        {
+          "label": "Surface Contrast",
+          "value": "Light Cotton Paper + Dark Carbon Testing"
+        },
+        {
+          "label": "Deliverable Roles",
+          "value": "Monogram, Heraldic Crest, Mascot & Seal"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/logo-design/01-logo-rubiya-mockup.jpg",
+          "title": "Rubiya Velvet Keepsake Box & Cotton Card",
+          "subtitle": "Luxury Packaging Mockup · Embossed Foil & Cotton Cardstock",
+          "role": "Luxury Packaging Mockup",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Demonstrates how the warm prismatic facet gradient and calligraphic R ligature hold elegance on obsidian velvet boxes and textured cream cotton.",
+          "alt": "Obsidian jewelry keepsake box and heavy cream cotton stationery card embossed exclusively with the faceted Rubiya R monogram on warm walnut",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/02-logo-arabella-mockup.jpg",
+          "title": "Arabella Institute Linen Portfolio & Welcome Card",
+          "subtitle": "Academic Crest Mockup · Ivory Book Linen & Cotton Cardstock",
+          "role": "Academic Identity Mockup",
+          "dimensions": "16:9 Travertine Desk Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Proves institutional gravitas on woven ivory linen and textured cotton cardstock tailored for hospitality and culinary graduates.",
+          "alt": "Warm ivory linen-bound academic portfolio and deckle-edged cotton welcome card branded exclusively with the Arabella Institute crest on travertine",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/03-logo-bir-mockup.jpg",
+          "title": "Bureau of Internal Revenue Civic Desk Plaque",
+          "subtitle": "Government Office Mockup · Frosted Acrylic & Aluminum Base",
+          "role": "Civic Plaque Mockup",
+          "dimensions": "16:9 Executive Desk Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases sharp civic crest typography, torch warmth, and keyhole handshake clarity UV-printed onto architectural frosted acrylic.",
+          "alt": "Freestanding frosted acrylic office plaque in a brushed silver base displaying the Bureau of Internal Revenue shield logo beside a navy leather folio on travertine",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/04-logo-honest-farm-mockup.jpg",
+          "title": "Rubiyah Honest Farm Burlap Tote & Produce Pouch",
+          "subtitle": "Agribusiness Packaging · Woven Jute Tote & Kraft Stand Pouch",
+          "role": "Farm Packaging Mockup",
+          "dimensions": "16:9 Butcher-Block Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Tests coarse jute weave and kraft retail bag printing to verify crisp barn silhouette and typography readability at both large and pouch sizes.",
+          "alt": "Unbleached woven burlap harvest tote bag and natural kraft produce pouch printed exclusively with the circular green Rubiyah Honest Farm logo on butcher block wood",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/05-logo-pcx-mockup.jpg",
+          "title": "PCX Cebu Xclusive Embroidered Jacket & Vinyl Decal",
+          "subtitle": "Motorsport Club Gear · Carbon Patch & Die-Cut Sticker",
+          "role": "Motorsport Apparel & Decal Mockup",
+          "dimensions": "16:9 Dark Charcoal Studio Scene",
+          "stack": true,
+          "craft": "",
+          "pitch": "Confirms high-contrast chrome typography, crimson scooter fairing detail, and wing geometry hold up cleanly in dense thread embroidery and gloss vinyl.",
+          "alt": "Matte black riders jacket sleeve embroidered with the PCX Cebu Xclusive Est. 2020 shield beside a glossy die-cut vinyl club sticker and leather fob on dark slate",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/06-logo-mcearly-mockup.jpg",
+          "title": "MCEarly Auto Trading Executive Dealership Folder",
+          "subtitle": "Automotive Collateral · Crisp Matte White Folder on Dark Slate",
+          "role": "Dealership Collateral Mockup",
+          "dimensions": "16:9 Dark Slate Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Highlights precision negative-space coupe lines and sharp alloy-wheel O typography across clean showroom handoff folders.",
+          "alt": "Matte white dealership presentation folder branded exclusively with the MCEarly Auto Trading coupe mark resting on dark charcoal slate stone",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/07-logo-suave-mockup.jpg",
+          "title": "Mr. Suave Auto Trading Crew Pocket & Lanyard Badge",
+          "subtitle": "Dealership Apparel · Heavyweight Cotton Pocket & Navy Pass",
+          "role": "Apparel & Lanyard Mockup",
+          "dimensions": "16:9 Walnut Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Proves the vintage Beetle mascot, salakot hat illustration, and brush script read crisply on both woven cream apparel and dark navy credentials.",
+          "alt": "Cream heavyweight cotton pocket tee and matte navy lanyard badge printed exclusively with the Mr. Suave Auto Trading vintage Beetle mascot on warm walnut",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/08-logo-kusina-mockup.jpg",
+          "title": "Kusina ni Ineng Canvas Apron & Kraft Takeout Bag",
+          "subtitle": "Hospitality Merchandise · Unbleached Canvas & Takeout Kraft",
+          "role": "Restaurant Merchandise Mockup",
+          "dimensions": "16:9 Acacia Kitchen Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Brings appetizing grilled specialty colors to life across everyday restaurant uniforms and takeaway packaging.",
+          "alt": "Folded unbleached canvas kitchen tote/apron and brown kraft takeout bag printed vividly with the Kusina ni Ineng illustrated grill crest on acacia wood",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/09-rubiya-jewel-monogram.jpg",
+          "title": "Rubiya Geometric Jewel Monogram",
+          "subtitle": "Faceted Decagon Gem · Serif Calligraphic R",
+          "role": "Monogram Logo Artwork",
+          "dimensions": "Transparent PNG Master",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Balanced geometric facet lines anchor an expressive calligraphic R stem built for luxury keepsake packaging and wax seals.",
+          "alt": "Rubiya brand mark featuring a faceted polygonal jewel gradient from lime green through amber orange to deep plum centered with a stylized gold serif letter R",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/10-arabella-institute-logo.jpg",
+          "title": "Arabella Institute Crest",
+          "subtitle": "Fleur-de-Lis Crown · 4-Quadrant Hospitality Shield",
+          "role": "Academic Crest Artwork",
+          "dimensions": "1:1 Square Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "Communicates accredited culinary, Halal certification, and international hospitality training inside a formal gold-bordered crest.",
+          "alt": "Client Brand Logos & Individual Mockup Suite — Arabella Institute Crest",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/11-bir-philippines-logo.jpg",
+          "title": "Bureau of Internal Revenue (BIR)",
+          "subtitle": "Civic Shield · Torch & Handshake Keyhole Identity",
+          "role": "Civic Contest Identity",
+          "dimensions": "1:1 Square Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "Combines public trust, transparency, and service integrity via a torch-crowned shield housing a human profile keyhole and handshake.",
+          "alt": "Client Brand Logos & Individual Mockup Suite — Bureau of Internal Revenue (BIR)",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/12-rubiyah-honest-farm-logo.jpg",
+          "title": "Rubiyah Honest Farm",
+          "subtitle": "Circular Farm Seal · Barn, Sun & Terraced Rows",
+          "role": "Agricultural Seal Artwork",
+          "dimensions": "Transparent PNG Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "Clean botanical green vectors and terraced hill contours scale effortlessly from tiny jar neck seals to large burlap harvest sacks.",
+          "alt": "Client Brand Logos & Individual Mockup Suite — Rubiyah Honest Farm",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/13-pcx-cebu-xclusive-logo.jpg",
+          "title": "PCX Cebu Xclusive (Est. 2020)",
+          "subtitle": "Carbon-Mesh Shield · Winged Scooter Club Badge",
+          "role": "Motorsport Club Emblem",
+          "dimensions": "Dark Ground Square Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "High-contrast metallic chrome, carbon mesh texture, and crimson fairing lines built specifically for motorcycle decals and club jerseys.",
+          "alt": "Client Brand Logos & Individual Mockup Suite — PCX Cebu Xclusive (Est. 2020)",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/14-mcearly-auto-logo.jpg",
+          "title": "MCEarly Auto Trading",
+          "subtitle": "Dual-Tone Sports Coupe · Alloy Wheel O Typography",
+          "role": "Auto Dealership Logo",
+          "dimensions": "1:1 Square Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "Negative-space sports car silhouette paired with rising chart wheels and crisp navy sans-serif lettering gives instant dealership credibility.",
+          "alt": "Client Brand Logos & Individual Mockup Suite — MCEarly Auto Trading",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/15-mr-suave-auto-logo.jpg",
+          "title": "Mr. Suave Auto Trading",
+          "subtitle": "Vintage Beetle Mascot · Salakot Hat & Brush Script",
+          "role": "Character Mascot Logo",
+          "dimensions": "1:1 Square Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "Memorable Filipino-inspired retro Beetle mascot pairing friendly storytelling charm with bold brush script tailored for signage and shirts.",
+          "alt": "Client Brand Logos & Individual Mockup Suite — Mr. Suave Auto Trading",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/logo-design/16-kusina-ni-ineng-logo.jpg",
+          "title": "Kusina ni Ineng",
+          "subtitle": "Illustrated Filipino Grill & Carinderia Crest",
+          "role": "Restaurant Crest Artwork",
+          "dimensions": "Transparent PNG Master",
+          "stack": false,
+          "craft": "",
+          "pitch": "Appetizing hand-illustrated grilled specialties and vivid market colors make the crest pop across aprons, takeaway bags, and storefront tarpaulins.",
+          "alt": "Kusina ni Ineng vibrant food emblem featuring grilled chicken inasal, steamed rice, liempo, garlic, chili pepper, and tropical leaves framed by green banner lettering and a red ribbon",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

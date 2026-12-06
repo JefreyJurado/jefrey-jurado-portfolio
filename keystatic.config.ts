@@ -26,7 +26,8 @@ export default config({
           description: 'Which Work page filter this project appears under.',
           options: [
             { label: 'Packaging', value: 'packaging' },
-            { label: 'Brochure', value: 'print' },
+            { label: 'Print', value: 'print' },
+            { label: 'Branding', value: 'branding' },
             { label: 'Invitations', value: 'invitations' },
             { label: 'Social', value: 'social' },
           ],

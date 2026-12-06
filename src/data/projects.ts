@@ -61,7 +61,8 @@ function rgbToHsl(r: number, g: number, b: number): [number, number, number] {
 // Filter buttons on the Work page, in display order.
 export const groups = {
   packaging: 'Packaging',
-  print: 'Brochure',
+  print: 'Print',
+  branding: 'Branding',
   invitations: 'Invitations',
   social: 'Social',
 } as const;

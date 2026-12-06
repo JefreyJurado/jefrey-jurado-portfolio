@@ -14,19 +14,15 @@ const redirects = {
   // Work pages retired in the v2 refresh (Dec 2026), sent to their nearest replacement.
   '/work/asean-times-magazine': '/work/',
   '/work/balwik-magazine': '/work/',
-  '/work/birds-calendar': '/work/',
-  '/work/calling-cards': '/work/',
   '/work/kcd-technical-institute': '/work/',
-  '/work/logo-design': '/work/',
   '/work/noors-gourmet-food': '/work/?c=packaging',
   '/work/ordination-album': '/work/',
   '/work/paper-ph-magazine': '/work/',
   '/work/product-labels': '/work/?c=packaging',
   '/work/nenas-herald-coffee': '/work/nenas-herald-herbal-coffee/',
   '/work/social-media-posters': '/work/?c=social',
-  '/work/southern-tagalog-herald': '/work/',
   '/work/two-hearts-institute': '/work/smith-liturgical/',
-  '/work/wgomez-rice': '/work/?c=packaging',
+  '/work/wgomez-rice': '/work/sofias-rice-sack/',
 };
 const redirected = Object.keys(redirects);
 

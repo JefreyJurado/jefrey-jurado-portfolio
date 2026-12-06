@@ -1,0 +1,92 @@
+{
+  "title": "Presbyteral Ordination Stampita (Rev. Errol Salcedo, CJM)",
+  "group": "print",
+  "featured": false,
+  "order": 33,
+  "client": "Private client",
+  "category": "Keepsake Card",
+  "year": "",
+  "summary": "A 2 × 5 in ordination keepsake card, with the Prayer for Vocation by St. John Eudes on the back. Print-ready artwork and styled mockups.",
+  "products": [
+    {
+      "name": "Presbyteral Ordination Stampita (Rev. Errol Salcedo, CJM)",
+      "format": "2.0 × 5.0 in Double-Sided Matte Keepsake",
+      "highlights": [
+        "Preserves intricate illuminated initial caps (\"Vocation\", \"Send\", \"Enkindle\") at 100% print sharpness",
+        "Photorealistic linen missal ribbon flat-lay and travertine cardstock stack staging"
+      ],
+      "specs": [
+        {
+          "label": "Trim Size",
+          "value": "2.0 × 5.0 inches Bookmark Keepsake"
+        },
+        {
+          "label": "Stock",
+          "value": "300gsm Uncoated Textured Cream Matte"
+        },
+        {
+          "label": "Front Cover",
+          "value": "Christ the High Priest + Ordination Details"
+        },
+        {
+          "label": "Back Reverse",
+          "value": "Prayer for Vocation by St. John Eudes"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/ordination-stampita/01-stampita-linen-flatlay.jpg",
+          "title": "Missal & Linen Front/Back Keepsake Flat-Lay",
+          "subtitle": "Natural Oatmeal Linen · Ribbon Bookmark Editorial Scene",
+          "role": "Studio Flat-Lay Mockup",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Pairs both sides of the keepsake bookmark in authentic liturgical linen lighting beside a ribboned missal.",
+          "alt": "Overhead flat-lay of the front and back 2x5 Priestly Ordination Stampita cards resting on cream linen beside a burgundy missal ribbon",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/ordination-stampita/02-stampita-travertine-stack.jpg",
+          "title": "Travertine & Beeswax Keepsake Stack",
+          "subtitle": "Thick Matte 300gsm Print Run Mockup",
+          "role": "Studio Card Stack",
+          "dimensions": "16:9 Studio Stack",
+          "stack": true,
+          "craft": "",
+          "pitch": "Showcases finished stack thickness, clean square corners, and warm ivory paper stock contrast.",
+          "alt": "Neatly stacked 2x5 Priestly Ordination Stampita cards resting on warm travertine stone beside a beeswax taper candle and eucalyptus leaves",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/ordination-stampita/03-stampita-front.jpg",
+          "title": "Presbyteral Ordination Cover (Front)",
+          "subtitle": "March 1, 2025 · Good Shepherd Convent · 2×5 Print",
+          "role": "Front Print Artwork",
+          "dimensions": "2.0 × 5.0 in (1200 × 3000 px)",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Soft vignette transitions the golden liturgical High Priest illustration seamlessly into formal ordination typography.",
+          "alt": "Front artwork of 2x5 Priestly Ordination Stampita featuring Christ the High Priest, illuminated Presbyteral Ordination title, and details for Rev. Errol Sumagpao Salcedo, CJM",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/ordination-stampita/04-stampita-back.jpg",
+          "title": "Prayer for Vocation by St. John Eudes (Back)",
+          "subtitle": "Illuminated Drops & Portrait · 2×5 Print",
+          "role": "Back Print Artwork",
+          "dimensions": "2.0 × 5.0 in (1200 × 3000 px)",
+          "stack": false,
+          "craft": "studio",
+          "pitch": "Balances readable devotion prose with calligraphic gold-bronze initials and an archival portrait medallion.",
+          "alt": "Back artwork of Priestly Ordination Stampita featuring Prayer for Vocation by St. John Eudes with ornate drop caps and portrait vignette",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}

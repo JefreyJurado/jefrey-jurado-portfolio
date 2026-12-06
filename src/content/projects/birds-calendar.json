@@ -1,0 +1,232 @@
+{
+  "title": "2022 Philippine Birds Desk Calendar",
+  "group": "print",
+  "featured": false,
+  "order": 28,
+  "client": "Maratelcoms",
+  "category": "Calendar",
+  "year": "2022",
+  "summary": "Complete 13-page landscape calendar system featuring 12 Philippine endemic birds + Eagle cover. Print-ready artwork and styled mockups.",
+  "products": [
+    {
+      "name": "2022 Philippine Birds Desk Calendar",
+      "format": "11×8.5 in Landscape · 13 Sheets + Black Wire-O Tent Stand",
+      "highlights": [
+        "Complete 13-page landscape calendar system featuring 12 Philippine endemic birds + Eagle cover",
+        "Consistent arched split composition pairing color-matched typography with bird watermark art",
+        "Includes species taxonomy notes, full monthly date grids, and Maratelcoms contact banner"
+      ],
+      "specs": [
+        {
+          "label": "Sheet Dimensions",
+          "value": "11 × 8.5 in Landscape (13 Sheets Total)"
+        },
+        {
+          "label": "Binding & Stand",
+          "value": "Black Twin-Wire O-Ring + 400gsm White Tent Base"
+        },
+        {
+          "label": "Paper Stock",
+          "value": "250gsm Matte Coated Cardstock"
+        }
+      ],
+      "modules": [
+        {
+          "image": "/src/assets/work/birds-calendar/calendar-desk-easel-mockup.jpg",
+          "title": "Wire-O Spiral Desk Easel Mockup",
+          "subtitle": "Walnut Office Tabletop Presentation",
+          "role": "Editorial Hero Mockup",
+          "dimensions": "16:9 Desk Easel",
+          "stack": true,
+          "craft": "",
+          "pitch": "Proves how the A-frame tent stand, twin-wire O-rings, and June crimson sunbird spread command presence on a real desk.",
+          "alt": "Two twin-wire spiral desk calendars standing on a warm walnut desk displaying the June 2022 Magnificent Sunbird page beside the Twin Bald Eagles CALENDAR 2022 cover",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/calendar-year-flatlay-mockup.jpg",
+          "title": "Multi-Month Travertine Flat-Lay",
+          "subtitle": "Full-Year Color & Typography System",
+          "role": "Year System Mockup",
+          "dimensions": "16:9 Studio Flat-Lay",
+          "stack": true,
+          "craft": "",
+          "pitch": "Shows how each month adapts its header, weekday labels, and curved contact footer to match the featured bird plumage.",
+          "alt": "Overhead flat-lay on cream travertine displaying the Calendar 2022 Bald Eagles cover fanned beside the March 2022 Blue Naped Parrot and December 2022 PH Hawk Eagle pages",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/00-calendar-2022-cover.jpg",
+          "title": "Calendar 2022 Cover · Bald Eagles",
+          "subtitle": "Cover Artwork · Twin Bald Eagles",
+          "role": "Cover Print Sheet",
+          "dimensions": "11×8.5 Print Cover",
+          "stack": false,
+          "craft": "dieline",
+          "pitch": "Sets a dramatic symmetrical opening with crisp bald eagle portraits and balanced central title typography.",
+          "alt": "2022 Calendar cover featuring twin bald eagle portraits flanking a white circular CALENDAR 2022 badge and introductory bird-of-prey caption",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/01-january-2022.jpg",
+          "title": "January 2022 · Black Naped Monarch",
+          "subtitle": "Month 01 · Hypothymis azurea",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Pairs slate-navy calendar headers with the azure crown of the Black Naped Monarch.",
+          "alt": "2022 Philippine Birds Desk Calendar — January 2022 · Black Naped Monarch",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/02-february-2022.jpg",
+          "title": "February 2022 · Blue Caped Kingfisher",
+          "subtitle": "Month 02 · Actenoides hombroni",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Matches deep forest-teal accents to the Hombron’s kingfisher plumage.",
+          "alt": "2022 Philippine Birds Desk Calendar — February 2022 · Blue Caped Kingfisher",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/03-march-2022.jpg",
+          "title": "March 2022 · Blue Naped Parrot",
+          "subtitle": "Month 03 · Tanygnathus lucionensis",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Highlights the vibrant emerald pikoy parrot paired with moss-green headers.",
+          "alt": "2022 Philippine Birds Desk Calendar — March 2022 · Blue Naped Parrot",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/04-april-2022.jpg",
+          "title": "April 2022 · Elegant Tit",
+          "subtitle": "Month 04 · Periparus elegans",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Echoes the sunlit yellow chest of the Philippine Elegant Tit with warm olive typography.",
+          "alt": "2022 Philippine Birds Desk Calendar — April 2022 · Elegant Tit",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/05-may-2022.jpg",
+          "title": "May 2022 · Green Raquet Tail",
+          "subtitle": "Month 05 · Prioniturus luconensis",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Contrasts sky-cyan photography against charcoal pine calendar typography.",
+          "alt": "2022 Philippine Birds Desk Calendar — May 2022 · Green Raquet Tail",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/06-june-2022.jpg",
+          "title": "June 2022 · Magnificent Sunbird",
+          "subtitle": "Featured Month 06 · Aethopyga magnifica",
+          "role": "Featured Monthly Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Pairs bold crimson accents and crisp species notes with the nectar-feeding Magnificent Sunbird.",
+          "alt": "June 2022 calendar page featuring deep crimson palette and the red-breasted Magnificent Sunbird on torch ginger blossom",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/07-july-2022.jpg",
+          "title": "July 2022 · Magpie Robin",
+          "subtitle": "Month 07 · Copsychus saularis",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Reflects the black-and-white contrast of the Magpie Robin against bright lime foliage.",
+          "alt": "2022 Philippine Birds Desk Calendar — July 2022 · Magpie Robin",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/08-august-2022.jpg",
+          "title": "August 2022 · Nightjar",
+          "subtitle": "Month 08 · Caprimulgidae",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Matches dusk-plum typography to the nocturnal feathers of the Nightjar.",
+          "alt": "2022 Philippine Birds Desk Calendar — August 2022 · Nightjar",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/09-september-2022.jpg",
+          "title": "September 2022 · Philippine Talking Myan",
+          "subtitle": "Month 09 · Gracula religiosa",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Picks up the bright orange beak of the Palawan Hill Mynah in terracotta calendar headers.",
+          "alt": "2022 Philippine Birds Desk Calendar — September 2022 · Philippine Talking Myan",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/10-october-2022.jpg",
+          "title": "October 2022 · PH Hawk Owl",
+          "subtitle": "Month 10 · Ninox philippensis",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Frames warm umber typography beside the golden-eyed Philippine Hawk Owl.",
+          "alt": "2022 Philippine Birds Desk Calendar — October 2022 · PH Hawk Owl",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/11-november-2022.jpg",
+          "title": "November 2022 · Philippine Trogon",
+          "subtitle": "Month 11 · Harpactes ardens",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Harmonizes mustard-ochre accents with the back plumage of the Philippine Trogon.",
+          "alt": "2022 Philippine Birds Desk Calendar — November 2022 · Philippine Trogon",
+          "gloss": "",
+          "lang": ""
+        },
+        {
+          "image": "/src/assets/work/birds-calendar/12-december-2022.jpg",
+          "title": "December 2022 · PH Hawk Eagle",
+          "subtitle": "Month 12 · Nisaetus philippensis",
+          "role": "Monthly Print Sheet",
+          "dimensions": "11×8.5 Print Sheet",
+          "stack": false,
+          "craft": "",
+          "pitch": "Closes the year with a regal endemic Philippine Hawk Eagle portrait.",
+          "alt": "2022 Philippine Birds Desk Calendar — December 2022 · PH Hawk Eagle",
+          "gloss": "",
+          "lang": ""
+        }
+      ]
+    }
+  ]
+}
