@@ -3,6 +3,7 @@
   "group": "social",
   "featured": false,
   "order": 102,
+  "cover": "/src/assets/work/shinsures-investing/cover.jpg",
   "client": "SHInsures",
   "category": "Social",
   "year": "",

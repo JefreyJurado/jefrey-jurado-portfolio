@@ -45,6 +45,12 @@ export default config({
         client: fields.text({ label: 'Client' }),
         year: fields.text({ label: 'Year', description: 'Optional, e.g. "2023" or "2021 – 2024".' }),
         summary: fields.text({ label: 'Summary', description: 'One sentence, shown under the title.', multiline: true }),
+        cover: fields.image({
+          label: 'Card cover (optional)',
+          description: 'A 16:9 image for the Work page card. Leave empty to use the first A+ banner.',
+          directory: 'src/assets/work',
+          publicPath: '/src/assets/work/',
+        }),
         products: fields.array(
           fields.object({
             name: fields.text({ label: 'Product name' }),

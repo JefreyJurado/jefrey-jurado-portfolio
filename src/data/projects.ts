@@ -102,6 +102,8 @@ interface ProjectEntry {
   category: string;
   year: string;
   summary: string;
+  // Optional card cover made for the Work grid (social: phones at one size); otherwise picked from the modules.
+  cover?: string | null;
   products: ProductEntry[];
 }
 
@@ -162,8 +164,14 @@ async function toProject(file: string, entry: ProjectEntry): Promise<Project & {
         return { ...m, img, alt: m.alt?.trim() || `${p.name} — ${m.title}`, gloss: m.gloss ?? '', lang: m.lang ?? '' };
       }),
   }));
+  const picked = picks(products);
+  const own = entry.cover && files[entry.cover] ? entry.cover : undefined;
+  if (own && picked[0]) {
+    keys.set(files[own].default, own);
+    picked[0] = { ...picked[0], img: files[own].default };
+  }
   const images = await Promise.all(
-    picks(products).map(async (m) => ({ img: m.img, caption: m.title, alt: m.alt, tint: await tintOf(keys.get(m.img)!) })),
+    picked.map(async (m) => ({ img: m.img, caption: m.title, alt: m.alt, tint: await tintOf(keys.get(m.img)!) })),
   );
   // One short line under the card title: the format (e.g. "200g Clear Jar"), or "6 posts" for social.
   const kicker = entry.products[0]?.format.split(' · ')[0] ?? '';

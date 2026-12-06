@@ -3,6 +3,7 @@
   "group": "social",
   "featured": false,
   "order": 101,
+  "cover": "/src/assets/work/shinsures-why-insure/cover.jpg",
   "client": "SHInsures",
   "category": "Social",
   "year": "",

@@ -165,6 +165,33 @@ def save_master(src: Path, dest: Path) -> None:
     im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)  # no EXIF carried over
 
 
+def phone_box(im: Image.Image, thresh: int = 55, frac: float = 0.02) -> tuple:
+    """Bounding box of the dark phone bezels in a 3-phone mockup (columns/rows with enough near-black pixels)."""
+    mask = im.convert('L').point(lambda v: 255 if v < thresh else 0)
+    w, h = mask.size
+    cols = list(mask.resize((w, 1), Image.BOX).getdata())
+    rows = list(mask.resize((1, h), Image.BOX).getdata())
+    xs = [x for x, v in enumerate(cols) if v > 255 * frac]
+    ys = [y for y, v in enumerate(rows) if v > 255 * frac]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def save_social_cover(src: Path, dest: Path, size=(1600, 900), phone_h=0.78) -> None:
+    """A 16:9 card cover where the three phones are the same height and centred in every campaign: the 1:1 and
+    16:9 mockups are scaled so the phone band is 78% of the height, then placed on their own background colour."""
+    im = Image.open(src).convert('RGB')
+    x0, y0, x1, y1 = phone_box(im)
+    w, h = im.size
+    corners = [im.getpixel((x, y)) for x in (5, w - 6) for y in (5, h // 2, h - 6)]
+    bg = tuple(sorted(c[k] for c in corners)[len(corners) // 2] for k in range(3))
+    k = size[1] * phone_h / (y1 - y0)
+    scaled = im.resize((round(w * k), round(h * k)), Image.LANCZOS)
+    canvas = Image.new('RGB', size, bg)
+    canvas.paste(scaled, (round(size[0] / 2 - (x0 + x1) / 2 * k), round(size[1] / 2 - (y0 + y1) / 2 * k)))
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
+
+
 def alts_from_html(path: Path) -> dict:
     text = path.read_text(encoding='utf-8')
     return {m[0]: html.unescape(m[1]) for m in re.findall(r'<img src="\./assets/([^"]+)" alt="([^"]*)"', text)}
@@ -254,6 +281,7 @@ def main() -> None:
                  'alt': f'{title}: three phones showing the posts on Facebook, Instagram and X.', 'gloss': '', 'lang': ''}
             if hero is None:
                 hero = m
+                save_social_cover(SRC / 'Social-Media-Post' / str(j) / f'S{j}.jpg', ASSETS / slug / 'cover.jpg')
             else:
                 feed.append(m)
             for stem, ptitle, words, gloss, lang in POSTS[i]:
@@ -264,6 +292,7 @@ def main() -> None:
                               'alt': words + (f' (In English: {gloss})' if gloss else ''), 'gloss': gloss, 'lang': lang})
         write(slug, {
             'title': title, 'group': 'social', 'featured': n == 0, 'order': 100 + n,
+            'cover': f'/src/assets/work/{slug}/cover.jpg',
             'client': SOCIAL_CLIENT[folders[0]], 'category': 'Social', 'year': '',
             'summary': context,
             'products': [{'name': title, 'format': f'{len(posts)} posts', 'highlights': [], 'specs': [],

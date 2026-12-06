@@ -3,6 +3,7 @@
   "group": "social",
   "featured": true,
   "order": 100,
+  "cover": "/src/assets/work/shinsures-mindset/cover.jpg",
   "client": "SHInsures",
   "category": "Social",
   "year": "",
