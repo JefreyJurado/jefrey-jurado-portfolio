@@ -37,7 +37,7 @@ const strengths = [
     <section class="hero">
       <h1>Graphic designer &amp; layout artist <span class="accent">for print, packaging and social.</span></h1>
       <div class="hero__side">
-        <Picture src={me} alt={`${site.name}`} formats={['avif', 'webp']} width={72} height={72} densities={[1, 2]} class="avatar" fetchpriority="low" />
+        <Picture src={me} alt={`${site.name}`} formats={['avif', 'webp']} width={160} height={160} densities={[1, 2]} class="avatar" fetchpriority="low" />
         <p class="hero__lead">
           12+ years designing newspapers, magazines, packaging and social media content. Based in {site.location}.
         </p>
@@ -63,7 +63,7 @@ const strengths = [
 
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="about__head">
-        <Picture src={me} alt="" formats={['avif', 'webp']} width={120} height={120} densities={[1, 2]} class="avatar avatar--about" loading="lazy" />
+        <Picture src={me} alt="" formats={['avif', 'webp']} width={220} height={220} densities={[1, 2]} class="avatar avatar--about" loading="lazy" />
         <h2 id="about-title">I make dense content clear, and I get it to the press on time.</h2>
       </div>
       <div class="about__body">
@@ -125,9 +125,9 @@ const strengths = [
   /* Owner photo: a round crop with a thin navy ring */
   .avatar {
     display: block;
-    width: 72px;
-    height: 72px;
-    margin-bottom: 18px;
+    width: 160px;
+    height: 160px;
+    margin-bottom: 20px;
     border-radius: 50%;
     object-fit: cover;
     object-position: 50% 28%;
@@ -135,8 +135,8 @@ const strengths = [
   }
 
   .avatar--about {
-    width: 120px;
-    height: 120px;
+    width: 220px;
+    height: 220px;
     margin-bottom: 24px;
   }
 
@@ -213,14 +213,25 @@ const strengths = [
   @media (max-width: 560px) {
     .hero__side {
       display: grid;
-      grid-template-columns: 56px minmax(0, 1fr);
+      grid-template-columns: 112px minmax(0, 1fr);
       align-items: center;
-      gap: 0 14px;
+      gap: 0 16px;
     }
     .hero__side :global(.avatar) {
-      width: 56px;
-      height: 56px;
+      width: 112px;
+      height: 112px;
       margin: 0;
+    }
+    .about :global(.avatar--about) {
+      width: 160px;
+      height: 160px;
+    }
+  }
+
+  /* Very small phones (under 375px): the photo goes above the intro so the text keeps a comfortable width */
+  @media (max-width: 374px) {
+    .hero__side {
+      grid-template-columns: minmax(0, 1fr);
     }
     .hero__actions {
       grid-column: 1 / -1;

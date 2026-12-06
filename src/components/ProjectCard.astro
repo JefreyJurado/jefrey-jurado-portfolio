@@ -81,8 +81,10 @@ const sizesFor = (img: ImageMetadata) => {
     }
   }
 
+  /* Touch screens: no hover, so the second piece is never shown and never downloaded.
+     (.card__frame img sets display:block, so this needs the same specificity to win.) */
   @media (hover: none) {
-    .card__second {
+    .card__frame .card__second {
       display: none;
     }
   }

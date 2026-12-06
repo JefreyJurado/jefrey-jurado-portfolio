@@ -56,7 +56,7 @@ const pager = [
         {social && <p class="kicker platforms">Facebook · Instagram · X</p>}
         {
           !social && (
-            <dl class="strip" aria-label="Project details">
+            <dl class="strip" aria-label="Project details" style={`--cols: ${specs.length <= 5 ? specs.length : Math.ceil(specs.length / 2)}`}>
               {specs.map((s) => (
                 <div>
                   <dt>{s.label}</dt>
@@ -237,10 +237,17 @@ const pager = [
   /* Specs in one row (auto columns), two columns on phones */
   .strip {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
     gap: 0 24px;
     margin: 24px 0 0;
     border-top: 1px solid var(--line);
+  }
+
+  /* No lone cell on its own row: as many columns as fit evenly, 2 on phones */
+  @media (max-width: 1023px) {
+    .strip {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
 
   .strip div {
@@ -261,13 +268,15 @@ const pager = [
     font-size: 15px;
     font-weight: 500;
     line-height: 1.4;
-    font-variant-numeric: tabular-nums;
   }
 
   @media (max-width: 639px) {
     .strip {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0 16px;
+    }
+    .strip div:last-child:nth-child(odd) {
+      grid-column: span 2;
     }
   }
 

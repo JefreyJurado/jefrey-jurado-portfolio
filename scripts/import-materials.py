@@ -238,7 +238,7 @@ def lead(group: str, product: dict) -> str:
     hl = product['highlights'][0].rstrip('.')
     hl = hl[0].upper() + hl[1:]
     if group == 'packaging':
-        return f'{hl}. Amazon A+ listing modules, the print-ready die-line and product renders.'
+        return f"{hl}. A+ content modules built to Amazon's specs, the print-ready die-line and product renders."
     return f'{hl}. Print-ready artwork and styled mockups.'
 
 
@@ -263,7 +263,7 @@ def main() -> None:
             'featured': page.get('featured', False),
             'order': order,
             'client': client,
-            'category': page.get('category', 'Packaging · Amazon A+'),
+            'category': page.get('category', 'Packaging · A+ Content'),
             'year': page.get('year', ''),
             'summary': lead(group, product),
             'products': [product],
