@@ -50,12 +50,11 @@ const person = {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline>
-      // Theme before first paint (no flash): the visitor's saved choice, else the device setting.
+      // Theme before first paint (no flash): the visitor's saved choice, else dark (the owner's default).
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark';
       } catch {
-        document.documentElement.dataset.theme = 'light';
+        document.documentElement.dataset.theme = 'dark';
       }
     </script>
     <title>{pageTitle}</title>

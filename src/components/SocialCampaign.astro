@@ -16,7 +16,7 @@ const feed = rest.filter((m) => m.craft === 'composite');
 const square = hero.img.width / hero.img.height < 1.2;
 
 const full = async (m: Module) =>
-  (await getImage({ src: m.img, width: Math.min(2000, m.img.width), format: 'webp', quality: 82 })).src;
+  (await getImage({ src: m.img, width: Math.min(2400, m.img.width), format: 'webp', quality: 82 })).src;
 const zoom = new Map(await Promise.all(product.modules.map(async (m) => [m, await full(m)] as const)));
 const caption = (m: Module) => [m.title, m.subtitle].filter(Boolean).join(' — ');
 // Posts are 320px tall on desktop, 260 on tablets, 82vw wide on phones.

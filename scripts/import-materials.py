@@ -70,6 +70,7 @@ SOCIAL = [
     ('smith-liturgical', 'SMITH · Feasts & events', [7, 8, 9],
      "Feast-day graphics and event posts for a religious institute, using the Church calendar's own colours."),
 ]
+MOCKUP_FROM = {4: 5, 5: 4}
 SOCIAL_CLIENT = {1: 'SHInsures', 4: 'SHInsures', 2: 'SHInsures', 3: 'SHInsures', 5: 'SHInsures',
                  6: 'LifePeaks Heaven · AXA Philippines', 7: 'Secular Male Institute of the Two Hearts of Jesus and Mary (SMITH)'}
 POSTS = {
@@ -245,8 +246,9 @@ def main() -> None:
         hero, posts, feed = None, [], []
         for i in folders:
             folder = SRC / 'Social-Media-Post' / str(i)
-            mock = f'S{i}'
-            save_master(folder / f'{mock}.jpg', ASSETS / slug / f's{i}-mockup.jpg')
+            # S4.jpg and S5.jpg are swapped in the source: S4 shows set 5's posts and S5 shows set 4's (Marites' UX check).
+            j = MOCKUP_FROM.get(i, i)
+            save_master(SRC / 'Social-Media-Post' / str(j) / f'S{j}.jpg', ASSETS / slug / f's{i}-mockup.jpg')
             m = {'image': f'/src/assets/work/{slug}/s{i}-mockup.jpg', 'title': 'Facebook, Instagram and X preview',
                  'subtitle': 'In the feed', 'role': '', 'dimensions': '', 'stack': False, 'craft': 'composite', 'pitch': '',
                  'alt': f'{title}: three phones showing the posts on Facebook, Instagram and X.', 'gloss': '', 'lang': ''}

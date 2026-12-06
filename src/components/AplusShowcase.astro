@@ -2,7 +2,7 @@
 // One A+ case study body, the Astro port of each material folder's ShowcaseComponent.tsx / index.html, laid out per
 // Marites' v2 spec §4: the Amazon A+ banners stacked edge to edge at 970px on a stage (Desktop / Mobile preview),
 // then the print die-line beside the studio render, then the asset pitches folded away. Every piece is a button that
-// opens the page's zoom viewer (class "zoom", data-full = a 2000px WebP, never the original file).
+// opens the page's zoom viewer (class "zoom", data-full = an up-to-2400px WebP, never the original file).
 import { Image, getImage } from 'astro:assets';
 import type { Module, Product } from '../data/projects';
 
@@ -14,8 +14,9 @@ const { product } = Astro.props;
 const mods = product.modules;
 const stack = mods.filter((m) => m.stack);
 const rank = { dieline: 0, studio: 1, '': 2, composite: 3 } as const;
-// Under the stack: die-lines, then the studio/3D render (even when it is also a banner), other pieces, the sheet last.
-const craft = mods.filter((m) => !m.stack || m.craft === 'studio').sort((a, b) => rank[a.craft] - rank[b.craft]);
+// Under the stack: die-lines, then the studio/3D render, other pieces, the sheet last. Pieces already shown in the
+// stack are not repeated (7 folders use their studio render as A+ module 03).
+const craft = mods.filter((m) => !m.stack).sort((a, b) => rank[a.craft] - rank[b.craft]);
 const ratio = (m: Module) => m.img.width / m.img.height;
 // Full width: a wide die-line (over 2:1), the presentation sheet, the die-line when the folder has no studio
 // render (spec §4.5), and a piece that would otherwise sit alone on its row.
@@ -32,7 +33,7 @@ craft.forEach((m, i) => {
 const pitches = mods.filter((m, i) => m.pitch && mods.findIndex((o) => o.title === m.title) === i);
 
 const full = async (m: Module) =>
-  (await getImage({ src: m.img, width: Math.min(2000, m.img.width), format: 'webp', quality: 82 })).src;
+  (await getImage({ src: m.img, width: Math.min(2400, m.img.width), format: 'webp', quality: 82 })).src;
 const zoom = new Map(await Promise.all(mods.map(async (m) => [m, await full(m)] as const)));
 const caption = (m: Module) => [m.title, m.subtitle].filter(Boolean).join(' — ');
 // Stack: 970px column inside the stage (1040 page - 2 x 24 padding). Craft: half or all of ~1000px.
