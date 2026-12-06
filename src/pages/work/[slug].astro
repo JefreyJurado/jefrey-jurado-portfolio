@@ -68,17 +68,7 @@ const pager = [
         }
       </header>
 
-      {
-        !social && highlights.length > 0 && (
-          <ul class="highlights" aria-label="Highlights" style={`--n: ${highlights.length}`}>
-            {highlights.map((h) => (
-              <li>{h}</li>
-            ))}
-          </ul>
-        )
-      }
-
-      {social ? <SocialCampaign product={product} /> : <AplusShowcase product={product} />}
+      {social ? <SocialCampaign product={product} /> : <AplusShowcase product={product} highlights={highlights} />}
 
       <nav class="pager" aria-label="More projects">
         {
@@ -278,40 +268,6 @@ const pager = [
     .strip {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0 16px;
-    }
-  }
-
-  /* The three highlights, one short row just above the A+ stack */
-  .highlights {
-    display: grid;
-    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
-    gap: 8px 24px;
-    margin: 0 0 24px;
-    padding: 0;
-    list-style: none;
-    font-size: 15px;
-    line-height: 1.5;
-  }
-
-  .highlights li {
-    position: relative;
-    padding-left: 18px;
-  }
-
-  .highlights li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.6em;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--brand-text);
-  }
-
-  @media (max-width: 767px) {
-    .highlights {
-      grid-template-columns: 1fr;
     }
   }
 

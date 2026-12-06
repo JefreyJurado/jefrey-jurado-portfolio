@@ -8,9 +8,11 @@ import type { Module, Product } from '../data/projects';
 
 interface Props {
   product: Product;
+  // Key selling points, shown right under the stack (so the page opens on the first banner).
+  highlights: string[];
 }
 
-const { product } = Astro.props;
+const { product, highlights } = Astro.props;
 const mods = product.modules;
 const stack = mods.filter((m) => m.stack);
 const rank = { dieline: 0, studio: 1, '': 2, composite: 3 } as const;
@@ -70,6 +72,16 @@ const craftSizes = (m: Module) => (wide.has(m) ? '(max-width: 1040px) 92vw, 1000
 }
 
 {
+  highlights.length > 0 && (
+    <ul class="highlights" aria-label="Highlights" style={`--n: ${highlights.length}`}>
+      {highlights.map((h) => (
+        <li>{h}</li>
+      ))}
+    </ul>
+  )
+}
+
+{
   craft.length > 0 && (
     <div class="craft">
       {craft.map((m) => (
@@ -104,6 +116,40 @@ const craftSizes = (m: Module) => (wide.has(m) ? '(max-width: 1040px) 92vw, 1000
 }
 
 <style>
+  /* The three highlights, one short row right under the A+ stack */
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    gap: 8px 24px;
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .highlights li {
+    position: relative;
+    padding-left: 18px;
+  }
+
+  .highlights li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--brand-text);
+  }
+
+  @media (max-width: 767px) {
+    .highlights {
+      grid-template-columns: 1fr;
+    }
+  }
+
   .zoom {
     display: block;
     width: 100%;

@@ -1,4 +1,5 @@
 ---
+import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
 import type { Project } from '../data/projects';
 
@@ -9,12 +10,14 @@ interface Props {
 }
 
 const { project, eager } = Astro.props;
-const cover = project.images[0];
-// A 4:5 frame filled edge to edge (object-fit: cover), so a wide image needs (5/4 x its ratio) of the frame's width.
-// Frame width: 92vw on phones (1 column), ~46vw at 2 columns, ~31vw at 3 columns (max ~420px past 1360).
-const ratio = cover.img.width / cover.img.height;
-const k = Math.max(1, 1.25 * ratio);
-const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) ${Math.round(46 * k)}vw, ${Math.round(420 * k)}px`;
+const [cover, second] = project.images;
+// Every tile is 16:9, the A+ banners' own shape, so their headlines are never cut; filled edge to edge
+// (object-fit: cover), so a wider-than-16:9 image needs (its ratio / 1.78)
+// of the frame's width. Frame width: 92vw on phones (1 column), ~46vw at 2 columns, ~420px at 3 columns.
+const sizesFor = (img: ImageMetadata) => {
+  const k = Math.max(1, img.width / img.height / (16 / 9));
+  return `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) ${Math.round(46 * k)}vw, ${Math.round(420 * k)}px`;
+};
 ---
 
 <a href={`/work/${project.slug}/`} class="card" data-group={project.group}>
@@ -23,10 +26,16 @@ const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) $
       src={cover.img}
       alt={cover.alt}
       widths={[360, 540, 720, 960, 1280]}
-      sizes={sizes}
+      sizes={sizesFor(cover.img)}
       loading={eager ? 'eager' : 'lazy'}
       fetchpriority={eager ? 'high' : undefined}
     />
+    {
+      second && (
+        // Desktop hover/focus only: a second piece (the die-line) fades in. Hidden on touch screens, so it never loads there.
+        <Image class="card__second" src={second.img} alt="" widths={[540, 960]} sizes="(max-width: 1023px) 46vw, 420px" loading="lazy" />
+      )
+    }
   </div>
   <h3>{project.title}</h3>
   <p class="card__kicker">{project.kicker}</p>
@@ -39,7 +48,8 @@ const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) $
   }
 
   .card__frame {
-    aspect-ratio: 4 / 5;
+    position: relative;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
     background: var(--stage);
     border-radius: 12px;
@@ -50,11 +60,35 @@ const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) $
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1);
+    object-position: center;
+    transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1), opacity 300ms ease;
   }
 
-  .card:hover .card__frame img,
-  .card:focus-visible .card__frame img {
+  /* The hover piece is shown whole (contain) on the stage colour, as die-lines are long and thin */
+  .card__second {
+    position: absolute;
+    inset: 0;
+    padding: 6%;
+    background: var(--stage);
+    object-fit: contain !important;
+    opacity: 0;
+  }
+
+  @media (hover: hover) {
+    .card:hover .card__second,
+    .card:focus-visible .card__second {
+      opacity: 1;
+    }
+  }
+
+  @media (hover: none) {
+    .card__second {
+      display: none;
+    }
+  }
+
+  .card:hover .card__frame img:first-child,
+  .card:focus-visible .card__frame img:first-child {
     transform: scale(1.03);
   }
 
@@ -62,8 +96,8 @@ const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) $
     .card__frame img {
       transition: none;
     }
-    .card:hover .card__frame img,
-    .card:focus-visible .card__frame img {
+    .card:hover .card__frame img:first-child,
+    .card:focus-visible .card__frame img:first-child {
       transform: none;
     }
   }
@@ -82,10 +116,7 @@ const sizes = `(max-width: 639px) ${Math.round(92 * k)}vw, (max-width: 1023px) $
 
   .card__kicker {
     margin-top: 4px;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 14px;
     color: var(--muted);
   }
 </style>

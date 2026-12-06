@@ -133,16 +133,20 @@ export interface Project {
   year: string;
   summary: string;
   products: Product[];
-  // Card line under the title, e.g. "Packaging · 200g Clear Jar" or "Social · 6 posts".
+  // Card line under the title, e.g. "200g Clear Jar" or "6 posts".
   kicker: string;
-  // The card cover (index 0); also the share-preview image.
+  // The card cover (index 0, also the share-preview image), then the hover image when there is one.
   images: WorkImage[];
 }
 
-// Card cover: the presentation sheet (master composite) if there is one, else the first A+ banner (spec §3).
-function cover(products: Product[]): Module | undefined {
+// Card cover (owner's rule, 6 Dec): one clean hero per project, never the master sheet. That is the first A+ banner
+// (packaging: the lifestyle shot; brochure: the standing mockup; invitations: the flat-lay), or for social the
+// 3-phone mockup. The second image is shown on hover (desktop): the die-line, or for social the first post.
+function picks(products: Product[]): Module[] {
   const all = products.flatMap((p) => p.modules);
-  return all.find((m) => m.craft === 'composite') ?? all.find((m) => m.stack) ?? all[0];
+  const hero = all.find((m) => m.stack) ?? all[0];
+  const second = all.find((m) => m.craft === 'dieline') ?? all.find((m) => m !== hero && m.craft === '');
+  return [hero, second].filter((m): m is Module => !!m);
 }
 
 async function toProject(file: string, entry: ProjectEntry): Promise<Project & { order: number }> {
@@ -158,10 +162,11 @@ async function toProject(file: string, entry: ProjectEntry): Promise<Project & {
         return { ...m, img, alt: m.alt?.trim() || `${p.name} — ${m.title}`, gloss: m.gloss ?? '', lang: m.lang ?? '' };
       }),
   }));
-  const c = cover(products);
-  const images = c ? [{ img: c.img, caption: c.title, alt: c.alt, tint: await tintOf(keys.get(c.img)!) }] : [];
-  const format = entry.products[0]?.format.split(' · ')[0] ?? '';
-  const kicker = `${groups[entry.group]} · ${format}`;
+  const images = await Promise.all(
+    picks(products).map(async (m) => ({ img: m.img, caption: m.title, alt: m.alt, tint: await tintOf(keys.get(m.img)!) })),
+  );
+  // One short line under the card title: the format (e.g. "200g Clear Jar"), or "6 posts" for social.
+  const kicker = entry.products[0]?.format.split(' · ')[0] ?? '';
   return { ...entry, slug, order: entry.order ?? 100, products, images, kicker };
 }
 
