@@ -32,8 +32,8 @@ const sizesFor = (img: ImageMetadata) => {
     />
     {
       second && (
-        // Desktop hover/focus only: a second piece (the die-line) fades in. Hidden on touch screens, so it never loads there.
-        <Image class="card__second" src={second.img} alt="" widths={[540, 960]} sizes="(max-width: 1023px) 46vw, 420px" loading="lazy" />
+        // Desktop hover/focus only: a second piece (the die-line) fades in. Hidden on touch and narrow screens, so it never loads there.
+        <Image class="card__second" src={second.img} alt="" widths={[540, 960]} sizes="420px" loading="lazy" />
       )
     }
   </div>
@@ -81,9 +81,9 @@ const sizesFor = (img: ImageMetadata) => {
     }
   }
 
-  /* Touch screens: no hover, so the second piece is never shown and never downloaded.
-     (.card__frame img sets display:block, so this needs the same specificity to win.) */
-  @media (hover: none) {
+  /* Touch screens and anything under 1024px wide never show the second piece, so it is never downloaded
+     (a lazy image with display:none is not fetched). .card__frame img sets display:block, so match its specificity. */
+  @media (hover: none), (max-width: 1023px) {
     .card__frame .card__second {
       display: none;
     }
