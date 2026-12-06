@@ -239,6 +239,20 @@ const filters = Object.entries(groups)
     }
   }
 
+  /* Small phones: one row of chips that scrolls sideways, edge to edge, the next chip peeking in */
+  @media (max-width: 560px) {
+    .filters {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin-inline: calc(-1 * var(--gutter));
+      padding-inline: var(--gutter);
+      scroll-padding-inline: var(--gutter);
+    }
+    .filters > :global(*) {
+      flex: none;
+    }
+  }
+
   .grid :global([hidden]) {
     display: none;
   }
