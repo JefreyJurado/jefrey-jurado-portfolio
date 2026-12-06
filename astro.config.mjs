@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import react from '@astrojs/react';
 import keystatic from '@keystatic/astro';
 import vercel from '@astrojs/vercel';
+import fs from 'node:fs';
 
 // Old links that keep working. The About page is now the home page.
 const redirects = {
@@ -27,6 +28,25 @@ const redirects = {
 };
 const redirected = Object.keys(redirects);
 
+// Vercel matches redirect paths exactly (^/work/balwik-magazine$), but v1's links, sitemap and search results all
+// end in a slash, so after the adapter writes its routes, let each redirect also match the trailing-slash form.
+const slashTolerantRedirects = {
+  name: 'slash-tolerant-redirects',
+  hooks: {
+    'astro:build:done': () => {
+      const file = '.vercel/output/config.json';
+      if (!fs.existsSync(file)) throw new Error('slash-tolerant-redirects: run after the Vercel adapter');
+      const config = JSON.parse(fs.readFileSync(file, 'utf8'));
+      for (const route of config.routes) {
+        if (route.status >= 300 && route.status < 400 && /^\^\/[^()]*[^/]\$$/.test(route.src)) {
+          route.src = route.src.replace(/\$$/, '/?$');
+        }
+      }
+      fs.writeFileSync(file, JSON.stringify(config, null, 2));
+    },
+  },
+};
+
 // https://astro.build/config
 export default defineConfig({
   // Used to build absolute URLs for link previews (og:image, canonical) and the sitemap.
@@ -39,6 +59,7 @@ export default defineConfig({
     react(),
     keystatic(),
     // Lists every page for search engines at /sitemap-index.xml (redirects and the admin are left out).
+    slashTolerantRedirects,
     sitemap({ filter: (page) => !redirected.some((r) => page.endsWith(`${r}/`)) && !page.includes('/keystatic') }),
   ],
 });
