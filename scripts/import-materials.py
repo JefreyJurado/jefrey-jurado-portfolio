@@ -65,7 +65,11 @@ CASES = [
      {'category': 'Sack Packaging', 'client': 'WGomez Vegetables & Grain Trading'}),
     ('wencys-rice-sack', 'Sack-Packaging/wency-s-rice-maharlika-25-kg-sack-aplus',
      {'category': 'Sack Packaging', 'client': 'WGomez Vegetables & Grain Trading'}),
-    ('birds-calendar', 'Calendar-Design', {'group': 'print', 'category': 'Calendar', 'client': 'Maratelcoms', 'year': '2022', 'seq': True}),
+    ('birds-calendar', 'Calendar-Design', {'group': 'print', 'category': 'Calendar', 'client': 'Maratelcoms', 'year': '2022', 'seq': True,
+      # Site copy only (owner, 6 Dec 2026); the same typos are printed inside 05-may and 09-september, left as is.
+      # The cover photo shows bald eagles, so it is called 'Eagles' (as printed on it), not 'Philippine Eagle'.
+      'retitle': [('Twin Bald Eagles', 'Twin Eagles'), ('Bald Eagles', 'Eagles'), ('bald eagle', 'eagle'),
+                  ('Green Raquet Tail', 'Green Racket-tail'), ('Philippine Talking Myan', 'Philippine Talking Myna')]}),
     ('logo-design', 'Logo-Design', {'group': 'branding', 'category': 'Logo Design', 'client': '7 clients + 1 contest entry', 'seq': True,
       'title': 'Logo Design (8 Marks)',
       'intro': 'Seven logos for brands in food, cars and education, plus a design contest entry for the BIR',
@@ -83,14 +87,15 @@ CASES = [
       'intro': 'A seven-page proxy statement and annual meeting notice, laid out as a design study in corporate reporting',
       'tail': 'Self-initiated sample; not affiliated with or commissioned by Cisco.'}),
     ('pare-ko-yan-flyer', 'Flyers/pare-ko-yan-ulam-rice-sarap-promo-flyer-aplus', {'group': 'print', 'category': 'Flyer',
-      'intro': 'A tall rack-card promo for a ₱69 rice meal, with the full rice-bowl menu on the back'}),
+      'intro': 'A tall rack-card promo for a ₱69 rice meal, with the full rice-bowl menu on the back',
+      'gloss': {'front': 'Ulam Rice Sarap = tasty rice meals'}}),
     ('ordination-stampita', 'Flyers/presbyteral-ordination-stampita-rev-errol-salcedo-cjm-aplus',
      {'group': 'print', 'category': 'Keepsake Card', 'client': 'Private client',
       'intro': 'A 2 × 5 in ordination keepsake card, with the Prayer for Vocation by St. John Eudes on the back'}),
     ('facebook-cover-banners', 'Facebook-Banner',
      {'group': 'social', 'category': 'Facebook Covers', 'seq': True, 'title': 'Facebook Cover Banners (3 Brands)', 'client': 'MCEarly Auto · LifePeaks Heaven · SHInsures',
       'intro': 'Facebook covers for three businesses, with nothing hidden behind the profile photo or cut off on phones',
-      'tail': 'The cover graphics, plus laptop mockups of each live page.'}),
+      'tail': 'The cover graphics, plus laptop mockups of each live page.', 'skip_specs': ['Client Pages']}),
 ]
 
 # The source folders describe interactive viewers (3D flips, simulators) that the site doesn't have,
@@ -309,8 +314,17 @@ def main() -> None:
                 if k in key(m):
                     m['subtitle'], m['stack'] = note, False
                     m['alt'] = f"{m['alt']}. {note}"
+            for k, gloss in page.get('gloss', {}).items():
+                if k in key(m):
+                    m['gloss'] = gloss
         if 'specs' in page:
             product['specs'] = page['specs']
+        product['specs'] = [x for x in product['specs'] if x['label'] not in page.get('skip_specs', [])]
+        if 'retitle' in page:  # spelling fixes across every text field of the case
+            text = json.dumps(product, ensure_ascii=False)
+            for old, new in page['retitle']:
+                text = text.replace(old, new)
+            product = json.loads(text)
         brand = product.pop('_brand')
         group = page.get('group', 'packaging')
         # One spelling for the Noor's range (the source folders spell it three ways).

@@ -50,10 +50,13 @@ const craftSizes = (m: Module) => (wide.has(m) ? '(max-width: 1040px) 92vw, 1000
     <div class="stage" data-view="desktop">
       <div class="stage__bar">
         <span class="stage__label">{aplus ? `A+ Content · ${stack.length} modules · 970px` : `Mockups · ${stack.length}`}</span>
-        <div class="toggle" role="radiogroup" aria-label="Preview size">
-          <button type="button" role="radio" data-view-set="desktop" aria-checked="true">Desktop</button>
-          <button type="button" role="radio" data-view-set="mobile" aria-checked="false" tabindex="-1">Mobile</button>
-        </div>
+        {aplus && (
+          // The Mobile view is Amazon's 375px A+ phone preview, so only A+ stacks get the switch.
+          <div class="toggle" role="radiogroup" aria-label="Preview size">
+            <button type="button" role="radio" data-view-set="desktop" aria-checked="true">Desktop</button>
+            <button type="button" role="radio" data-view-set="mobile" aria-checked="false" tabindex="-1">Mobile</button>
+          </div>
+        )}
       </div>
       <div class="stack">
         {stack.map((m, i) => (
@@ -94,6 +97,7 @@ const craftSizes = (m: Module) => (wide.has(m) ? '(max-width: 1040px) 92vw, 1000
           <figcaption>
             <strong>{m.title}</strong>
             {m.subtitle && <span>{m.subtitle}</span>}
+            {m.gloss && <span lang="en">In English: {m.gloss}</span>}
           </figcaption>
         </figure>
       ))}
